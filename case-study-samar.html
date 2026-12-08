@@ -1,0 +1,1062 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO -->
+    <title>Samar — Personal Financial Management App | Charlie Mohammadi</title>
+    <meta name="description"
+        content="End-to-end UX research, product design, and UI style guide for Samar—an Android personal finance app helping salaried users reach financial goals." />
+    <meta name="theme-color" content="#f6f4ef" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Samar — Personal Financial Management App Case Study" />
+    <meta property="og:description"
+        content="6-week Android product design case study covering qualitative research, competitor analysis, persona, IA, wireframes, and 30+ UI screens." />
+
+    <!-- Global Design Tokens & Case Study Stylesheet -->
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./styles/case-study.css" />
+</head>
+
+<body data-page="case-study">
+    <a class="skip-link" href="#main-content">Skip to case study content</a>
+
+    <!-- Simplified Global Header -->
+    <header id="site-header" class="cs-header">
+        <div class="container cs-header__inner">
+            <div class="cs-header__left">
+                <a class="cs-header__brand" href="./index.html">Charlie Mohammadi</a>
+                <span class="cs-header__divider" aria-hidden="true">/</span>
+                <a class="cs-header__back" href="./index.html#work">
+                    <span class="cs-header__back-arrow" aria-hidden="true">&#8592;</span>
+                    <span>All Projects</span>
+                </a>
+            </div>
+
+            <button type="button" class="cs-header__toggle" data-nav-toggle aria-expanded="false"
+                aria-controls="cs-primary-navigation">
+                <span class="cs-header__toggle-label cs-header__toggle-label--open">Menu</span>
+                <span class="cs-header__toggle-label cs-header__toggle-label--close">Close</span>
+            </button>
+
+            <nav id="cs-primary-navigation" class="cs-header__nav" aria-label="Primary" data-nav-menu data-open="false">
+                <ul class="cs-header__list">
+                    <li class="cs-header__item">
+                        <a class="cs-header__link" href="./index.html#work">Work</a>
+                    </li>
+                    <li class="cs-header__item">
+                        <a class="cs-header__link" href="./index.html#design-system">Design Systems</a>
+                    </li>
+                    <li class="cs-header__item">
+                        <a class="cs-header__link" href="./index.html#about">About</a>
+                    </li>
+                    <li class="cs-header__item">
+                        <a class="cs-header__link" href="./index.html#contact">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="cs-main" tabindex="-1">
+        <article class="cs-article">
+            <!-- ==================================================================
+                 01 — PROJECT HERO
+                 ================================================================== -->
+            <header id="project-hero" class="cs-hero">
+                <div class="container cs-hero__container">
+                    <div class="cs-hero__top">
+                        <p class="eyebrow cs-eyebrow">CASE STUDY &middot; FINTECH &amp; MOBILE UX</p>
+                        <span class="cs-hero__year">Sep 2023</span>
+                    </div>
+
+                    <h1 class="cs-hero__title">Samar &mdash; Personal Finance App</h1>
+
+                    <p class="cs-hero__intro">
+                        Designed an Android personal financial management app tailored for salaried individuals—helping
+                        users track daily expenses effortlessly, manage shared costs, and break down ambitious savings
+                        goals into achievable monthly milestones.
+                    </p>
+
+                    <!-- Project Metadata Grid -->
+                    <dl class="cs-meta" aria-label="Project details">
+                        <div class="cs-meta__item">
+                            <dt class="cs-meta__label">My Role</dt>
+                            <dd class="cs-meta__value">Product Designer (End-to-End UX/UI)</dd>
+                        </div>
+                        <div class="cs-meta__item">
+                            <dt class="cs-meta__label">Duration</dt>
+                            <dd class="cs-meta__value">6 Weeks (Launched Sep 2023)</dd>
+                        </div>
+                        <div class="cs-meta__item">
+                            <dt class="cs-meta__label">Deliverables</dt>
+                            <dd class="cs-meta__value">30+ Screens &middot; UX Research &middot; Style Guide</dd>
+                        </div>
+                        <div class="cs-meta__item">
+                            <dt class="cs-meta__label">Platform</dt>
+                            <dd class="cs-meta__value">Android Mobile Application</dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <!-- Wide Editorial Cover Visual (IMAGE 01) -->
+                <div class="container container--wide cs-hero__cover-wrap">
+                    <figure class="cs-figure cs-figure--hero">
+                        <div class="cs-media cs-media--hero">
+                            <!-- IMAGE 01: Uncomment the <img> below and remove .cs-placeholder
+                            -->
+                            <img
+                                class="cs-media__img"
+                                src="./assets/images/samar-cover.jpg"
+                                alt="Samar Android personal financial management app showcasing dashboard, savings goals, and expense tracking"
+                            /> 
+                            <div class="cs-placeholder cs-placeholder--cover" role="img"
+                                aria-label="Wide hero preview placeholder for Samar Android app">
+                                <div class="cs-mock cs-mock--app">
+                                    <div class="cs-mock__chrome">
+                                        <span class="cs-mock__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                                        <span class="cs-mock__chrome-label">COVER VISUAL &middot;
+                                            ./assets/images/samar-cover.jpg</span>
+                                        <span class="cs-mock__chrome-tag">16 : 9</span>
+                                    </div>
+                                    <div class="cs-mock__layout">
+                                        <div class="cs-mock__sidebar" aria-hidden="true">
+                                            <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                            <span class="cs-mock__bar cs-mock__bar--accent"></span>
+                                            <span class="cs-mock__bar"></span>
+                                            <span class="cs-mock__bar"></span>
+                                        </div>
+                                        <div class="cs-mock__canvas" aria-hidden="true">
+                                            <div class="cs-mock__canvas-head">
+                                                <span class="cs-mock__title-bar"></span>
+                                                <span class="cs-mock__pill"></span>
+                                            </div>
+                                            <div class="cs-mock__cards">
+                                                <div class="cs-mock__card">
+                                                    <span class="cs-mock__bar cs-mock__bar--accent"></span>
+                                                    <span class="cs-mock__block"></span>
+                                                </div>
+                                                <div class="cs-mock__card">
+                                                    <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                                    <span class="cs-mock__block cs-mock__block--subtle"></span>
+                                                </div>
+                                                <div class="cs-mock__card">
+                                                    <span class="cs-mock__bar"></span>
+                                                    <span class="cs-mock__block cs-mock__block--subtle"></span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <figcaption class="cs-figcaption">
+                            <span class="cs-figcaption__index">FIG. 01</span>
+                            <span class="cs-figcaption__text">Samar Android experience—combining goal-oriented
+                                savings, budget alerts, and frictionless daily expense tracking.</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </header>
+
+            <!-- Editorial Chapter Navigation -->
+            <nav class="cs-toc" aria-label="Case study sections">
+                <div class="container">
+                    <ol class="cs-toc__list">
+                        <li><a class="cs-toc__link" href="#overview"><span>02</span> Overview</a></li>
+                        <li><a class="cs-toc__link" href="#challenge"><span>03</span> Challenge</a></li>
+                        <li><a class="cs-toc__link" href="#research"><span>04</span> Research &amp; Persona</a></li>
+                        <li><a class="cs-toc__link" href="#strategy"><span>05</span> Strategy &amp; Features</a></li>
+                        <li><a class="cs-toc__link" href="#exploration"><span>06</span> IA, Flows &amp; Wireframes</a>
+                        </li>
+                        <li><a class="cs-toc__link" href="#solution"><span>07</span> Final Solution</a></li>
+                        <li><a class="cs-toc__link" href="#design-system-contribution"><span>08</span> UI Style
+                                Guide</a></li>
+                        <li><a class="cs-toc__link" href="#outcomes"><span>09</span> Outcomes</a></li>
+                    </ol>
+                </div>
+            </nav>
+
+            <!-- ==================================================================
+                 02 — OVERVIEW
+                 ================================================================== -->
+            <section id="overview" class="cs-section" aria-labelledby="overview-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">02</span>
+                        <h2 id="overview-heading" class="cs-section__title">Overview</h2>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <p class="cs-lead">
+                            Samar is a mobile financial companion built for salaried users who want to transform
+                            everyday spending habits into purposeful, consistent savings.
+                        </p>
+
+                        <div class="cs-overview-grid">
+                            <div class="cs-overview-card">
+                                <h3 class="cs-sublabel">The Product</h3>
+                                <p class="cs-copy">
+                                    An Android personal finance app enabling users to define personal or group savings
+                                    projects, categorize income and expenses, set payment reminders, and monitor budget
+                                    limits in real time.
+                                </p>
+                            </div>
+
+                            <div class="cs-overview-card">
+                                <h3 class="cs-sublabel">Target Audience</h3>
+                                <p class="cs-copy">
+                                    Salaried individuals earning under 15M Toman/month—including independent students,
+                                    newly independent young adults, young couples, and heads of households motivated to
+                                    reach financial goals.
+                                </p>
+                            </div>
+
+                            <div class="cs-overview-card">
+                                <h3 class="cs-sublabel">Design Process</h3>
+                                <p class="cs-copy">
+                                    Executed across five structured phases over 6 weeks: <strong>Discover</strong>
+                                    (interviews, competitive audit), <strong>Define</strong> (persona, empathy map),
+                                    <strong>Ideate</strong> (IA, flows), <strong>Design</strong> (wireframes, 30+ Hi-Fi
+                                    screens), and <strong>Test</strong> (usability &amp; refinements).
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 03 — THE CHALLENGE
+                 ================================================================== -->
+            <section id="challenge" class="cs-section" aria-labelledby="challenge-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">03</span>
+                        <h2 id="challenge-heading" class="cs-section__title">The Challenge</h2>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <blockquote class="cs-statement">
+                            <p>
+                                &ldquo;How might we help salaried users overcome stress, forgetfulness, and unorganized
+                                spending so they can track daily expenses effortlessly and save consistently toward
+                                long-term goals?&rdquo;
+                            </p>
+                        </blockquote>
+
+                        <div class="cs-two-col">
+                            <div class="cs-block">
+                                <h3 class="cs-block__title">User Pain Points</h3>
+                                <p class="cs-copy">
+                                    Existing finance apps felt cluttered and tedious to update every day. Users
+                                    frequently forgot installment and bill deadlines, struggled to mentally categorize
+                                    necessary vs. impulse spending, and lacked a crisis buffer—forcing them to dip into
+                                    previous savings during unexpected emergencies.
+                                </p>
+                            </div>
+
+                            <div class="cs-block">
+                                <h3 class="cs-block__title">Market &amp; Usability Gap</h3>
+                                <p class="cs-copy">
+                                    Local competitors offered deep accounting features (SMS parsing, multi-account
+                                    ledgers) but often sacrificed ease of use, visual clarity, and collaborative
+                                    goal-setting—leaving everyday salaried users overwhelmed rather than empowered.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="cs-constraints">
+                            <h3 class="cs-sublabel">Core Problem Pillars Identified</h3>
+                            <ul class="cs-list cs-list--grid">
+                                <li>
+                                    <strong class="cs-list__heading">Consistent Habit Formation</strong>
+                                    <span>Logging daily expenses had to take seconds so forgetfulness and fatigue
+                                        wouldn&rsquo;t cause users to abandon the app.</span>
+                                </li>
+                                <li>
+                                    <strong class="cs-list__heading">Shared Financial Realities</strong>
+                                    <span>Users often supported family members or shared costs with partners, yet lacked
+                                        permission-based tools to track shared expenses cleanly.</span>
+                                </li>
+                                <li>
+                                    <strong class="cs-list__heading">Simplicity Over Accounting Bloat</strong>
+                                    <span>The Android UI needed to prioritize approachable language, clear visual
+                                        hierarchy, and proactive budget notifications over dense spreadsheets.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 04 — RESEARCH, COMPETITOR ANALYSIS & PERSONA
+                 ================================================================== -->
+            <section id="research" class="cs-section" aria-labelledby="research-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">04</span>
+                        <h2 id="research-heading" class="cs-section__title">Research &amp; Define</h2>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <p class="cs-lead">
+                            Qualitative interviews with salaried participants aged 21&ndash;48—paired with a 25-criteria
+                            audit of three direct competitors—uncovered the behavioral patterns behind overspending and
+                            abandoned budgets.
+                        </p>
+
+                        <!-- Qualitative Interviews & Competitive Audit -->
+                        <div class="cs-two-col">
+                            <div class="cs-panel">
+                                <h3 class="cs-sublabel">User Interviews (Ages 21&ndash;48)</h3>
+                                <ul class="cs-list">
+                                    <li>Explored fixed vs. discretionary expense ratios and outing/entertainment spend
+                                    </li>
+                                    <li>Investigated loan experiences, installment tracking, and missed payment
+                                        deadlines</li>
+                                    <li>Assessed emergency fund habits and causes of overspending beyond monthly income
+                                    </li>
+                                    <li>Identified mental friction around categorizing and remembering daily
+                                        transactions</li>
+                                </ul>
+                            </div>
+
+                            <div class="cs-panel">
+                                <h3 class="cs-sublabel">Competitor Analysis (Parmis, Gheyas, Dakhl o Kharj)</h3>
+                                <p class="cs-copy">
+                                    Auditing <strong>Parmis</strong>, <strong>Gheyas</strong>, and <strong>Dakhl o
+                                        Kharj</strong> across 25 features showed that while all three covered basic
+                                    income
+                                    logging, SMS sync, budgeting, and reports, major gaps remained: <em>Parmis</em> and
+                                    <em>Dakhl o Kharj</em> lacked modern visual appeal and ease of use, while
+                                    <em>Gheyas</em> lacked fast data entry, installment/check tracking, and shared
+                                    expense management.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Key Insights -->
+                        <div class="cs-findings">
+                            <h3 class="cs-sublabel">Key Research Insights</h3>
+                            <ol class="cs-findings__grid">
+                                <li class="cs-finding-card">
+                                    <span class="cs-finding-card__num">01</span>
+                                    <h4 class="cs-finding-card__title">Lack of Mental Organization</h4>
+                                    <p class="cs-finding-card__copy">
+                                        Users struggled to separate essential fixed costs from impulse spending,
+                                        causing stress and a loss of motivation to record daily expenses.
+                                    </p>
+                                </li>
+                                <li class="cs-finding-card">
+                                    <span class="cs-finding-card__num">02</span>
+                                    <h4 class="cs-finding-card__title">No Crisis Forecasting</h4>
+                                    <p class="cs-finding-card__copy">
+                                        Without a dedicated emergency buffer or clear saving plan, unexpected expenses
+                                        repeatedly wiped out users&rsquo; prior savings progress.
+                                    </p>
+                                </li>
+                                <li class="cs-finding-card">
+                                    <span class="cs-finding-card__num">03</span>
+                                    <h4 class="cs-finding-card__title">Shared Expense Blind Spots</h4>
+                                    <p class="cs-finding-card__copy">
+                                        Supporting family or splitting costs with friends was difficult to track
+                                        transparently in single-user finance apps.
+                                    </p>
+                                </li>
+                            </ol>
+                        </div>
+
+                        <!-- Primary Persona & Empathy Map Summary -->
+                        <div class="cs-needs">
+                            <h3 class="cs-sublabel">Primary Persona &amp; Empathy Map &mdash; Amir Hossein (32, Teacher,
+                                Tehran)</h3>
+                            <ul class="cs-needs__list">
+                                <li><strong>Scenario:</strong> Lives independently in Tehran with a fixed monthly salary
+                                    and an active 3-year housing loan. Wants to save for a car without taking another
+                                    loan, while also tracking occasional financial support sent to his family.</li>
+                                <li><strong>Thinking &amp; Goals:</strong> Focused on prioritizing necessary expenses,
+                                    building a regular monthly saving habit, and eventually purchasing a car and home.
+                                </li>
+                                <li><strong>Saying, Doing &amp; Pains:</strong> Frequently eats out or buys snacks with
+                                    friends; worried about declining cash value over time, forgetting payment
+                                    deadlines, and losing track of unnecessary spending.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Competitor / Persona Visual (IMAGE 02) -->
+                        <figure class="cs-figure">
+                            <div class="cs-media cs-media--landscape">
+                                <!-- IMAGE 02: Uncomment the <img> below and remove .cs-placeholder
+                                <img
+                                    class="cs-media__img"
+                                    src="./assets/images/samar-research.jpg"
+                                    alt="Samar UX research artifacts including competitor analysis matrix, user persona Amir Hossein, and empathy map"
+                                    loading="lazy"
+                                /> -->
+                                <div class="cs-placeholder cs-placeholder--audit" role="img"
+                                    aria-label="Competitor analysis, persona, and empathy map artifact placeholder">
+                                    <div class="cs-mock cs-mock--audit">
+                                        <div class="cs-mock__chrome">
+                                            <span class="cs-mock__chrome-label">RESEARCH, PERSONA &amp; EMPATHY MAP
+                                                &middot; ./assets/images/samar-research.jpg</span>
+                                            <span class="cs-mock__chrome-tag">DEFINE</span>
+                                        </div>
+                                        <div class="cs-mock__audit-cols" aria-hidden="true">
+                                            <div class="cs-mock__audit-col">
+                                                <span class="cs-mock__bar cs-mock__bar--accent"></span>
+                                                <span class="cs-mock__note"></span>
+                                                <span class="cs-mock__note"></span>
+                                            </div>
+                                            <div class="cs-mock__audit-col">
+                                                <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                                <span class="cs-mock__note"></span>
+                                                <span class="cs-mock__note cs-mock__note--short"></span>
+                                            </div>
+                                            <div class="cs-mock__audit-col">
+                                                <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                                <span class="cs-mock__note"></span>
+                                                <span class="cs-mock__note"></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <figcaption class="cs-figcaption">
+                                <span class="cs-figcaption__index">FIG. 02</span>
+                                <span class="cs-figcaption__text">Synthesis of the 25-point competitor analysis (Parmis,
+                                    Gheyas, Dakhl o Kharj), Amir Hossein&rsquo;s persona, and empathy map.</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 05 — STRATEGY & FEATURE ARCHITECTURE
+                 ================================================================== -->
+            <section id="strategy" class="cs-section" aria-labelledby="strategy-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">05</span>
+                        <h2 id="strategy-heading" class="cs-section__title">Strategy &amp; Features</h2>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <p class="cs-lead">
+                            Samar&rsquo;s value proposition centers on four pillars: conscious goal-driven savings,
+                            effortless daily tracking, crisis preparedness, and transparent shared-expense management.
+                        </p>
+
+                        <!-- Key Differentiating Features vs. Basic Features -->
+                        <div class="cs-two-col">
+                            <div class="cs-block">
+                                <h3 class="cs-block__title">Key Differentiating Features</h3>
+                                <ol class="cs-numbered-list">
+                                    <li><strong>Individual &amp; Group Financial Projects:</strong> Create dedicated
+                                        savings projects (e.g., car, home) solo or collaboratively.</li>
+                                    <li><strong>Small Milestones for Big Goals:</strong> Break ambitious targets into
+                                        motivating, achievable mini-goals.</li>
+                                    <li><strong>Permission-Based Sharing:</strong> Grant controlled visibility to family
+                                        or friends for shared budgets and expenses.</li>
+                                    <li><strong>Proactive Budget Alerts:</strong> Timely notifications when spending
+                                        approaches or exceeds category limits.</li>
+                                </ol>
+                            </div>
+
+                            <div class="cs-block">
+                                <h3 class="cs-block__title">Core Foundation Features</h3>
+                                <ul class="cs-list">
+                                    <li><strong>Automated Classification:</strong> Clean categorization of incomes and
+                                        daily expenses (fixed vs. discretionary).</li>
+                                    <li><strong>Category Budgeting:</strong> Flexible monthly spending caps tailored to
+                                        salaried cash flow.</li>
+                                    <li><strong>Payment Reminders:</strong> Reliable alerts for loan installments,
+                                        bills, and recurring deadlines.</li>
+                                    <li><strong>Visual Reports:</strong> Clear monthly and yearly income-vs.-expense
+                                        breakdowns to highlight spending habits.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- UX Principles -->
+                        <div class="cs-principles">
+                            <h3 class="cs-sublabel">Information Architecture &mdash; 7 Core Modules</h3>
+                            <ol class="cs-principles__list">
+                                <li class="cs-principle">
+                                    <span class="cs-principle__num">01</span>
+                                    <div class="cs-principle__content">
+                                        <h4 class="cs-principle__title">Main Dashboard &amp; Financial Projects</h4>
+                                        <p class="cs-principle__copy">Surfaces active savings milestones, current
+                                            budget health, and one-tap expense logging right on launch.</p>
+                                    </div>
+                                </li>
+                                <li class="cs-principle">
+                                    <span class="cs-principle__num">02</span>
+                                    <div class="cs-principle__content">
+                                        <h4 class="cs-principle__title">Expense Management &amp; Visual Reports</h4>
+                                        <p class="cs-principle__copy">Pairs fast daily categorization with scannable
+                                            monthly and annual charts comparing income against expenditure.</p>
+                                    </div>
+                                </li>
+                                <li class="cs-principle">
+                                    <span class="cs-principle__num">03</span>
+                                    <div class="cs-principle__content">
+                                        <h4 class="cs-principle__title">Shared Expenses, Reminders &amp; Settings</h4>
+                                        <p class="cs-principle__copy">Centralizes permission-based family/group
+                                            tracking, deadline notifications, and linked account preferences.</p>
+                                    </div>
+                                </li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 06 — DESIGN EXPLORATION (IA, USER FLOW, WIREFRAMES)
+                 ================================================================== -->
+            <section id="exploration" class="cs-section" aria-labelledby="exploration-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">06</span>
+                        <h2 id="exploration-heading" class="cs-section__title">Design Exploration</h2>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <p class="cs-lead">
+                            Translating research insights into a clear mobile structure began with Information
+                            Architecture, task-focused User Flows, and rapid low-fidelity wireframes.
+                        </p>
+
+                        <!-- Row 01: Information Architecture (IMAGE 03) -->
+                        <div class="cs-split">
+                            <div class="cs-split__text">
+                                <span class="cs-sublabel">01 &middot; Information Architecture</span>
+                                <h3 class="cs-block__title">Organizing Seven Core App Areas</h3>
+                                <p class="cs-copy">
+                                    I structured Samar&rsquo;s navigation around seven clear pillars—Main Dashboard,
+                                    Financial Projects, Expense Management, Income &amp; Expense Reports, Reminders
+                                    &amp; Notifications, Shared Expenses, and Settings—ensuring every frequent action
+                                    stays within one or two taps.
+                                </p>
+                            </div>
+
+                            <figure class="cs-figure cs-split__media">
+                                <div class="cs-media cs-media--4x3">
+                                    <!-- IMAGE 03: Uncomment the <img> below and remove .cs-placeholder
+                                    <img
+                                        class="cs-media__img"
+                                        src="./assets/images/samar-ia.jpg"
+                                        alt="Samar Android app Information Architecture diagram covering 7 core modules"
+                                        loading="lazy"
+                                    /> -->
+                                    <div class="cs-placeholder cs-placeholder--flow" role="img"
+                                        aria-label="Information Architecture diagram placeholder for Samar">
+                                        <div class="cs-mock cs-mock--flow">
+                                            <div class="cs-mock__chrome">
+                                                <span class="cs-mock__chrome-label">INFORMATION ARCHITECTURE &middot;
+                                                    ./assets/images/samar-ia.jpg</span>
+                                            </div>
+                                            <div class="cs-mock__flow-stage" aria-hidden="true">
+                                                <span class="cs-mock__node">IA</span>
+                                                <span class="cs-mock__connector"></span>
+                                                <span class="cs-mock__node cs-mock__node--accent">01</span>
+                                                <span class="cs-mock__connector"></span>
+                                                <span class="cs-mock__node">02</span>
+                                                <span class="cs-mock__connector"></span>
+                                                <span class="cs-mock__node">03</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <figcaption class="cs-figcaption">
+                                    <span class="cs-figcaption__index">FIG. 03</span>
+                                    <span class="cs-figcaption__text">Complete Information Architecture mapping
+                                        dashboard widgets, financial projects, budgets, and shared permissions.</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+
+                        <!-- Row 02: User Flow (IMAGE 04) -->
+                        <div class="cs-split cs-split--reversed">
+                            <div class="cs-split__text">
+                                <span class="cs-sublabel">02 &middot; User Flow</span>
+                                <h3 class="cs-block__title">Eliminating Friction in Daily Tasks</h3>
+                                <p class="cs-copy">
+                                    Mapping task flows from the user&rsquo;s perspective exposed unnecessary steps early
+                                    on—streamlining how users log a new expense, create a personal or group savings
+                                    project, and respond to budget threshold alerts.
+                                </p>
+                            </div>
+
+                            <figure class="cs-figure cs-split__media">
+                                <div class="cs-media cs-media--4x3">
+                                    <!-- IMAGE 04: Uncomment the <img> below and remove .cs-placeholder
+                                    <img
+                                        class="cs-media__img"
+                                        src="./assets/images/samar-user-flow.jpg"
+                                        alt="Samar user flow diagram detailing expense logging and financial goal creation"
+                                        loading="lazy"
+                                    /> -->
+                                    <div class="cs-placeholder cs-placeholder--flow" role="img"
+                                        aria-label="User flow diagram placeholder for Samar">
+                                        <div class="cs-mock cs-mock--flow">
+                                            <div class="cs-mock__chrome">
+                                                <span class="cs-mock__chrome-label">USER FLOW &middot;
+                                                    ./assets/images/samar-user-flow.jpg</span>
+                                            </div>
+                                            <div class="cs-mock__flow-stage" aria-hidden="true">
+                                                <span class="cs-mock__node">01</span>
+                                                <span class="cs-mock__connector"></span>
+                                                <span class="cs-mock__node cs-mock__node--accent">02</span>
+                                                <span class="cs-mock__connector"></span>
+                                                <span class="cs-mock__node">03</span>
+                                                <span class="cs-mock__connector"></span>
+                                                <span class="cs-mock__node">04</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <figcaption class="cs-figcaption">
+                                    <span class="cs-figcaption__index">FIG. 04</span>
+                                    <span class="cs-figcaption__text">End-to-end user flows validating entry points,
+                                        decision states, and fast transaction recording.</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+
+                        <!-- Row 03: Wireframes (IMAGE 05) -->
+                        <div class="cs-split">
+                            <div class="cs-split__text">
+                                <span class="cs-sublabel">03 &middot; Wireframes</span>
+                                <h3 class="cs-block__title">Testing Mobile Hierarchy Before Visual Polish</h3>
+                                <p class="cs-copy">
+                                    Low-fidelity wireframes established clear Android ergonomics—placing primary actions
+                                    within comfortable thumb reach, simplifying chart readability on compact screens,
+                                    and validating information density before moving into high-fidelity UI.
+                                </p>
+                            </div>
+
+                            <figure class="cs-figure cs-split__media">
+                                <div class="cs-media cs-media--4x3">
+                                    <!-- IMAGE 05: Uncomment the <img> below and remove .cs-placeholder
+                                    <img
+                                        class="cs-media__img"
+                                        src="./assets/images/samar-wireframes.jpg"
+                                        alt="Low-fidelity Android wireframes for Samar dashboard, goals, and expense logging"
+                                        loading="lazy"
+                                    /> -->
+                                    <div class="cs-placeholder cs-placeholder--wireframe" role="img"
+                                        aria-label="Wireframes placeholder for Samar mobile screens">
+                                        <div class="cs-mock cs-mock--wireframe">
+                                            <div class="cs-mock__chrome">
+                                                <span class="cs-mock__chrome-label">WIREFRAMES &middot;
+                                                    ./assets/images/samar-wireframes.jpg</span>
+                                            </div>
+                                            <div class="cs-mock__wire-grid" aria-hidden="true">
+                                                <div class="cs-mock__wire-sheet">
+                                                    <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                                    <span class="cs-mock__wire-box"></span>
+                                                    <span class="cs-mock__bar"></span>
+                                                    <span class="cs-mock__bar cs-mock__bar--short"></span>
+                                                </div>
+                                                <div class="cs-mock__wire-sheet cs-mock__wire-sheet--selected">
+                                                    <span class="cs-mock__bar cs-mock__bar--accent"></span>
+                                                    <div class="cs-mock__wire-split">
+                                                        <span class="cs-mock__wire-box"></span>
+                                                        <span class="cs-mock__wire-box"></span>
+                                                    </div>
+                                                    <span class="cs-mock__bar"></span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <figcaption class="cs-figcaption">
+                                    <span class="cs-figcaption__index">FIG. 05</span>
+                                    <span class="cs-figcaption__text">Early Android wireframes testing navigation
+                                        patterns, goal progress cards, and expense entry ergonomics.</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 07 — FINAL SOLUTION (30+ ANDROID SCREENS)
+                 ================================================================== -->
+            <section id="solution" class="cs-section cs-section--solution" aria-labelledby="solution-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">07</span>
+                        <h2 id="solution-heading" class="cs-section__title">Final Solution</h2>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <p class="cs-lead">
+                            Across 30+ high-fidelity Android screens, Samar turns personal finance from a stressful
+                            chore into an approachable, motivating daily routine.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Full-Width Primary Solution Showcase (IMAGE 06) -->
+                <div class="container container--wide cs-solution__stage">
+                    <figure class="cs-figure">
+                        <div class="cs-media cs-media--wide">
+                            <!-- IMAGE 06: Uncomment the <img> below and remove .cs-placeholder
+                            <img
+                                class="cs-media__img"
+                                src="./assets/images/samar-final-screens.jpg"
+                                alt="Showcase of Samar high-fidelity Android screens including dashboard, financial projects, and reports"
+                                loading="lazy"
+                            /> -->
+                            <div class="cs-placeholder cs-placeholder--final" role="img"
+                                aria-label="Full-width showcase placeholder of Samar Android UI screens">
+                                <div class="cs-mock cs-mock--app">
+                                    <div class="cs-mock__chrome">
+                                        <span class="cs-mock__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                                        <span class="cs-mock__chrome-label">FINAL ANDROID SCREENS (30+) &middot;
+                                            ./assets/images/samar-final-screens.jpg</span>
+                                        <span class="cs-mock__chrome-tag cs-mock__chrome-tag--accent">HI-FI UI</span>
+                                    </div>
+                                    <div class="cs-mock__layout">
+                                        <div class="cs-mock__sidebar" aria-hidden="true">
+                                            <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                            <span class="cs-mock__bar"></span>
+                                            <span class="cs-mock__bar cs-mock__bar--accent"></span>
+                                        </div>
+                                        <div class="cs-mock__canvas" aria-hidden="true">
+                                            <div class="cs-mock__canvas-head">
+                                                <span class="cs-mock__title-bar"></span>
+                                                <span class="cs-mock__pill"></span>
+                                            </div>
+                                            <div class="cs-mock__final-grid">
+                                                <span class="cs-mock__block cs-mock__block--tall"></span>
+                                                <div class="cs-mock__final-stack">
+                                                    <span class="cs-mock__block cs-mock__block--subtle"></span>
+                                                    <span class="cs-mock__block cs-mock__block--accent"></span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <figcaption class="cs-figcaption cs-figcaption--detailed">
+                            <span class="cs-figcaption__index">FIG. 06</span>
+                            <span class="cs-figcaption__text">
+                                <strong>Core Android Experience</strong> &mdash; Clean visual hierarchy surfacing
+                                monthly budget status, active savings goals, and instant expense tracking.
+                            </span>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <!-- Feature Highlights Comparison (IMAGE 07 & IMAGE 08) -->
+                <div class="container container--wide cs-solution__comparison">
+                    <div class="cs-comparison__header">
+                        <h3 class="cs-sublabel">Key Flows in Detail</h3>
+                        <p class="cs-comparison__note">
+                            Highlighting how Samar simplifies goal-based saving projects alongside clear income,
+                            expense, and shared-budget tracking.
+                        </p>
+                    </div>
+
+                    <div class="cs-comparison__grid">
+                        <figure class="cs-figure">
+                            <div class="cs-media cs-media--4x3">
+                                <!-- IMAGE 07: Uncomment the <img> below and remove .cs-placeholder
+                                <img
+                                    class="cs-media__img"
+                                    src="./assets/images/samar-goals-flow.jpg"
+                                    alt="Samar financial projects and milestone savings screens on Android"
+                                    loading="lazy"
+                                /> -->
+                                <div class="cs-placeholder cs-placeholder--compare" role="img"
+                                    aria-label="Financial projects and savings goals screens placeholder">
+                                    <div class="cs-mock cs-mock--compare">
+                                        <div class="cs-mock__chrome">
+                                            <span class="cs-mock__chrome-label">FINANCIAL PROJECTS &middot;
+                                                ./assets/images/samar-goals-flow.jpg</span>
+                                            <span class="cs-mock__chrome-tag cs-mock__chrome-tag--accent">GOALS</span>
+                                        </div>
+                                        <div class="cs-mock__compare-body" aria-hidden="true">
+                                            <span class="cs-mock__bar cs-mock__bar--accent"></span>
+                                            <span class="cs-mock__block cs-mock__block--tall"></span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <figcaption class="cs-figcaption">
+                                <span class="cs-figcaption__index">GOALS</span>
+                                <span class="cs-figcaption__text">Personal and group financial projects broken into
+                                    small, trackable milestones with progress indicators.</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="cs-figure">
+                            <div class="cs-media cs-media--4x3">
+                                <!-- IMAGE 08: Uncomment the <img> below and remove .cs-placeholder
+                                <img
+                                    class="cs-media__img"
+                                    src="./assets/images/samar-reports-flow.jpg"
+                                    alt="Samar expense categorization, budget alerts, and visual income-vs-expense reports"
+                                    loading="lazy"
+                                /> -->
+                                <div class="cs-placeholder cs-placeholder--compare" role="img"
+                                    aria-label="Expense tracking and visual reports screens placeholder">
+                                    <div class="cs-mock cs-mock--compare cs-mock--compare-after">
+                                        <div class="cs-mock__chrome">
+                                            <span class="cs-mock__chrome-label">REPORTS &amp; BUDGETS &middot;
+                                                ./assets/images/samar-reports-flow.jpg</span>
+                                            <span class="cs-mock__chrome-tag">INSIGHTS</span>
+                                        </div>
+                                        <div class="cs-mock__compare-body" aria-hidden="true">
+                                            <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                            <span class="cs-mock__wire-box"></span>
+                                            <span class="cs-mock__wire-box"></span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <figcaption class="cs-figcaption">
+                                <span class="cs-figcaption__index">REPORTS</span>
+                                <span class="cs-figcaption__text">Categorized daily spending, budget limit alerts,
+                                    payment reminders, and monthly/yearly visual reports.</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 08 — UI STYLE GUIDE (COLOR, TYPOGRAPHY & COMPONENTS)
+                 ================================================================== -->
+            <section id="design-system-contribution" class="cs-section cs-section--system"
+                aria-labelledby="system-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">08</span>
+                        <h2 id="system-heading" class="cs-section__title">UI Style Guide</h2>
+                        <p class="cs-section__note">Visual consistency across all 30+ Android screens.</p>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <p class="cs-lead">
+                            To keep every screen cohesive and developer-ready, I created a dedicated UI Style Guide
+                            defining Samar&rsquo;s color palette, typography scale, and reusable mobile components.
+                        </p>
+
+                        <div class="cs-system-grid">
+                            <div class="cs-system-card">
+                                <span class="cs-system-card__index">01</span>
+                                <h3 class="cs-system-card__title">Color System</h3>
+                                <p class="cs-system-card__copy">
+                                    Calibrated primary brand tones, neutral surfaces, and semantic feedback colors
+                                    (income, expense, budget warning) for instant visual comprehension.
+                                </p>
+                            </div>
+
+                            <div class="cs-system-card">
+                                <span class="cs-system-card__index">02</span>
+                                <h3 class="cs-system-card__title">Typography Scale</h3>
+                                <p class="cs-system-card__copy">
+                                    Structured mobile typographic hierarchy optimized for scannable financial figures,
+                                    category labels, and comfortable reading on Android devices.
+                                </p>
+                            </div>
+
+                            <div class="cs-system-card">
+                                <span class="cs-system-card__index">03</span>
+                                <h3 class="cs-system-card__title">Reusable Components</h3>
+                                <p class="cs-system-card__copy">
+                                    Standardized Android UI components—buttons, input fields, category chips, goal
+                                    progress cards, navigation bars, and alert banners.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- UI Style Guide Visual (IMAGE 09) -->
+                        <figure class="cs-figure">
+                            <div class="cs-media cs-media--landscape">
+                                <!-- IMAGE 09: Uncomment the <img> below and remove .cs-placeholder
+                                <img
+                                    class="cs-media__img"
+                                    src="./assets/images/samar-style-guide.jpg"
+                                    alt="Samar UI Style Guide showing color palette, typography hierarchy, and Android UI components"
+                                    loading="lazy"
+                                /> -->
+                                <div class="cs-placeholder cs-placeholder--system" role="img"
+                                    aria-label="Samar UI Style Guide placeholder for color, typography, and components">
+                                    <div class="cs-mock cs-mock--system">
+                                        <div class="cs-mock__chrome">
+                                            <span class="cs-mock__chrome-label">UI STYLE GUIDE (COLOR, TYPE &amp;
+                                                COMPONENTS) &middot; ./assets/images/samar-style-guide.jpg</span>
+                                            <span class="cs-mock__chrome-tag">STYLE GUIDE</span>
+                                        </div>
+                                        <div class="cs-mock__system-grid" aria-hidden="true">
+                                            <div class="cs-mock__system-cell">
+                                                <span class="cs-mock__bar cs-mock__bar--accent"></span>
+                                                <div class="cs-mock__swatch-row">
+                                                    <i class="is-ink"></i><i class="is-accent"></i><i
+                                                        class="is-mid"></i>
+                                                </div>
+                                            </div>
+                                            <div class="cs-mock__system-cell">
+                                                <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                                <div class="cs-mock__btn-row">
+                                                    <span class="cs-mock__pill"></span>
+                                                    <span class="cs-mock__pill cs-mock__pill--outline"></span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <figcaption class="cs-figcaption">
+                                <span class="cs-figcaption__index">FIG. 07</span>
+                                <span class="cs-figcaption__text">Samar UI Style Guide unifying color tokens,
+                                    typography rules, and reusable Android components.</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 09 — OUTCOMES & LEARNINGS
+                 ================================================================== -->
+            <section id="outcomes" class="cs-section" aria-labelledby="outcomes-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">09</span>
+                        <h2 id="outcomes-heading" class="cs-section__title">Outcomes &amp; Learnings</h2>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <p class="cs-lead">
+                            Delivered in 6 weeks, Samar demonstrated how grounding every UI decision in real user
+                            interviews and competitive gaps produces a simpler, more empowering personal finance
+                            experience.
+                        </p>
+
+                        <!-- Verified Project Highlights -->
+                        <div class="cs-outcomes-metrics">
+                            <h3 class="cs-sublabel">Project Scope &amp; Deliverables</h3>
+                            <dl class="cs-metrics-grid">
+                                <div class="cs-metric">
+                                    <dt class="cs-metric__label">Timeline</dt>
+                                    <dd class="cs-metric__value">6 Weeks</dd>
+                                    <dd class="cs-metric__context">Full end-to-end execution from qualitative discovery
+                                        through usability testing and UI handoff.</dd>
+                                </div>
+                                <div class="cs-metric">
+                                    <dt class="cs-metric__label">Design Scope</dt>
+                                    <dd class="cs-metric__value">30+ Screens</dd>
+                                    <dd class="cs-metric__context">Complete Android UI covering 7 IA modules,
+                                        interactive prototypes, and a cohesive Style Guide.</dd>
+                                </div>
+                                <div class="cs-metric">
+                                    <dt class="cs-metric__label">Market Audit</dt>
+                                    <dd class="cs-metric__value">3 Competitors</dd>
+                                    <dd class="cs-metric__context">Benchmarked Parmis, Gheyas, and Dakhl o Kharj across
+                                        25 criteria to pinpoint usability and feature gaps.</dd>
+                                </div>
+                            </dl>
+                        </div>
+
+                        <!-- Lessons Learned & Future Opportunities -->
+                        <div class="cs-reflection-grid">
+                            <div class="cs-block">
+                                <h3 class="cs-block__title">Lessons Learned</h3>
+                                <ul class="cs-list">
+                                    <li>Financial apps rarely fail from a lack of features—they fail when daily logging
+                                        creates mental friction. Prioritizing speed and clarity drove higher usability.
+                                    </li>
+                                    <li>Breaking long-term savings (like a car or home) into small, trackable milestones
+                                        helps salaried users stay motivated despite tight monthly budgets.</li>
+                                </ul>
+                            </div>
+
+                            <div class="cs-block">
+                                <h3 class="cs-block__title">Future Opportunities</h3>
+                                <ul class="cs-list">
+                                    <li>Integrating automated banking SMS parsing to eliminate manual entry while
+                                        preserving Samar&rsquo;s clean, stress-free categorization.</li>
+                                    <li>Adding personalized micro-investment guidance tailored to users&rsquo; monthly
+                                        surplus and risk comfort.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 10 — NEXT PROJECT NAVIGATION
+                 ================================================================== -->
+            <nav id="next-project" class="cs-pager" aria-label="Case study pagination">
+                <div class="container cs-pager__container">
+                    <div class="cs-pager__top">
+                        <span class="eyebrow cs-eyebrow">CONTINUE READING</span>
+                        <a class="link cs-pager__all" href="./index.html#work">
+                            <span aria-hidden="true">&#8592;</span>
+                            <span>Back to All Projects</span>
+                        </a>
+                    </div>
+
+                    <div class="cs-pager__grid">
+                        <a class="cs-pager__card cs-pager__card--prev" href="./case-study-ai-model-farm.html">
+                            <span class="cs-pager__direction">
+                                <span class="cs-pager__arrow" aria-hidden="true">&#8592;</span>
+                                <span>Previous Project</span>
+                            </span>
+                            <span class="cs-pager__name">AI Model Farm</span>
+                            <span class="cs-pager__meta">AI Product &middot; Moon Design System &middot; Nov 2024</span>
+                        </a>
+
+                        <a class="cs-pager__card cs-pager__card--next" href="./case-study-streamline-icons.html">
+                            <span class="cs-pager__direction">
+                                <span>Next Project</span>
+                                <span class="cs-pager__arrow" aria-hidden="true">&#8594;</span>
+                            </span>
+                            <span class="cs-pager__name">Streamline Icons</span>
+                            <span class="cs-pager__meta">Figma Community &middot; Sep 2024</span>
+                        </a>
+                    </div>
+                </div>
+            </nav>
+        </article>
+    </main>
+
+    <!-- Minimal Global Footer -->
+    <footer id="site-footer" class="cs-footer">
+        <div class="container cs-footer__inner">
+            <div class="cs-footer__identity">
+                <p class="cs-footer__name">Charlie Mohammadi</p>
+                <p class="cs-footer__role">Product Designer &amp; Design Systems Specialist</p>
+            </div>
+
+            <div class="cs-footer__actions">
+                <a class="cs-footer__link" href="./index.html#work">All Projects</a>
+                <a class="cs-footer__link" href="./index.html#contact">Contact</a>
+                <a class="cs-footer__top" href="#site-header" data-back-to-top>
+                    <span>Back to Top</span>
+                    <span class="cs-footer__top-arrow" aria-hidden="true">&#8593;</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+</body>
+
+</html>

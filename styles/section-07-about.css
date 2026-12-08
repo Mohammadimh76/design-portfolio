@@ -1,8 +1,8 @@
 /* ==========================================================================
    SECTION 07 — ABOUT ME
-   Scope: Editorial two-column biography layout, swappable portrait frame,
-          design philosophy callout, supporting details, and typographic
-          professional interests index.
+   Scope: Editorial two-column biography layout, portrait frame, design
+          philosophy callout, career trajectory timeline, toolkit matrix,
+          and education/credentials ledger.
    ========================================================================== */
 
 .about {
@@ -13,7 +13,7 @@
 .about__container {
     display: flex;
     flex-direction: column;
-    gap: clamp(2.5rem, 5vw, 4.5rem);
+    gap: clamp(3rem, 6vw, 5.5rem);
 }
 
 /* --------------------------------------------------------------------------
@@ -56,8 +56,53 @@
     color: var(--color-accent);
 }
 
+/* Shared Sub-section Header */
+.about__section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: var(--space-3) var(--space-6);
+    padding-bottom: var(--space-4);
+    border-bottom: 1px solid var(--color-border-strong);
+}
+
+.about__section-head-main {
+    display: inline-flex;
+    align-items: baseline;
+    gap: var(--space-4);
+}
+
+.about__section-index {
+    font-family: var(--font-mono);
+    font-size: var(--text-sm);
+    font-weight: var(--weight-medium);
+    line-height: var(--leading-none);
+    letter-spacing: var(--tracking-wider);
+    color: var(--color-accent);
+}
+
+.about__section-title {
+    font-family: var(--font-display);
+    font-size: var(--text-xl);
+    font-weight: var(--weight-medium);
+    line-height: var(--leading-snug);
+    letter-spacing: var(--tracking-snug);
+    color: var(--color-text-primary);
+}
+
+.about__section-meta {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    font-weight: var(--weight-medium);
+    line-height: var(--leading-none);
+    letter-spacing: var(--tracking-wider);
+    color: var(--color-text-muted);
+    max-width: none;
+}
+
 /* --------------------------------------------------------------------------
-   Two-Column Editorial Grid
+   Part 01 — Two-Column Editorial Narrative & Portrait
    -------------------------------------------------------------------------- */
 .about__grid {
     display: grid;
@@ -66,10 +111,10 @@
     align-items: start;
 }
 
-/* --------------------------------------------------------------------------
-   Column One — Portrait Frame & Editorial Detail
-   -------------------------------------------------------------------------- */
 .about__visual {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
     min-width: 0;
 }
 
@@ -88,133 +133,12 @@
     background-color: var(--color-bg-secondary);
 }
 
-/* Ready-to-use styling when the placeholder is swapped for a real <img> */
 .about__portrait-img {
+    display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
     object-position: center top;
-}
-
-.about__portrait-placeholder {
-    width: 100%;
-    height: 100%;
-    padding: clamp(1rem, 2.5vw, 1.5rem);
-    display: flex;
-}
-
-.about__portrait-frame {
-    position: relative;
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    border: 1px solid var(--color-border);
-    background-color: var(--color-bg-primary);
-    padding: var(--space-5);
-}
-
-/* Subtle Swiss crop / registration corner ticks */
-.about__portrait-corner {
-    position: absolute;
-    width: 0.75rem;
-    height: 0.75rem;
-    pointer-events: none;
-}
-
-.about__portrait-corner--tl {
-    top: -1px;
-    left: -1px;
-    border-top: 1.5px solid var(--color-accent);
-    border-left: 1.5px solid var(--color-accent);
-}
-
-.about__portrait-corner--tr {
-    top: -1px;
-    right: -1px;
-    border-top: 1.5px solid var(--color-border-strong);
-    border-right: 1.5px solid var(--color-border-strong);
-}
-
-.about__portrait-corner--bl {
-    bottom: -1px;
-    left: -1px;
-    border-bottom: 1.5px solid var(--color-border-strong);
-    border-left: 1.5px solid var(--color-border-strong);
-}
-
-.about__portrait-corner--br {
-    bottom: -1px;
-    right: -1px;
-    border-bottom: 1.5px solid var(--color-accent);
-    border-right: 1.5px solid var(--color-accent);
-}
-
-.about__portrait-guides {
-    position: relative;
-    flex: 1;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.about__portrait-axis {
-    position: absolute;
-    background-color: var(--color-border);
-    opacity: 0.65;
-}
-
-.about__portrait-axis--v {
-    width: 1px;
-    height: 100%;
-}
-
-.about__portrait-axis--h {
-    height: 1px;
-    width: 100%;
-}
-
-/* Minimal geometric portrait proportion marker */
-.about__portrait-silhouette {
-    position: relative;
-    z-index: 1;
-    width: 4.5rem;
-    height: 4.5rem;
-    border-radius: var(--radius-pill);
-    border: 1px solid var(--color-border-strong);
-    background-color: var(--color-bg-secondary);
-}
-
-.about__portrait-silhouette::after {
-    content: "";
-    position: absolute;
-    inset: 0.875rem;
-    border-radius: var(--radius-pill);
-    border: 1px dashed var(--color-accent);
-    opacity: 0.6;
-}
-
-.about__portrait-meta {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-1);
-    padding-top: var(--space-4);
-    border-top: 1px solid var(--color-border);
-    font-family: var(--font-mono);
-    line-height: var(--leading-snug);
-}
-
-.about__portrait-label {
-    font-size: 0.625rem;
-    font-weight: var(--weight-medium);
-    letter-spacing: var(--tracking-wider);
-    color: var(--color-accent);
-}
-
-.about__portrait-path {
-    font-size: 0.6875rem;
-    color: var(--color-text-muted);
-    overflow-wrap: anywhere;
 }
 
 .about__caption {
@@ -241,9 +165,42 @@
     text-align: right;
 }
 
-/* --------------------------------------------------------------------------
-   Column Two — Biography, Philosophy, Supporting Details & Interests
-   -------------------------------------------------------------------------- */
+/* Snapshot Details Grid (2x2 under Portrait) */
+.about__details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1px;
+    background-color: var(--color-border);
+    border: 1px solid var(--color-border);
+}
+
+.about__detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    padding: var(--space-4);
+    background-color: var(--color-bg-secondary);
+    min-width: 0;
+}
+
+.about__detail-label {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    font-weight: var(--weight-medium);
+    line-height: var(--leading-none);
+    letter-spacing: var(--tracking-wider);
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+}
+
+.about__detail-value {
+    font-size: var(--text-sm);
+    font-weight: var(--weight-medium);
+    line-height: var(--leading-snug);
+    color: var(--color-text-primary);
+}
+
+/* Column Two — Biography, Philosophy & Pillars */
 .about__content {
     display: flex;
     flex-direction: column;
@@ -258,23 +215,22 @@
 }
 
 .about__lead {
-    font-family: var(--font-display);
-    font-size: clamp(1.25rem, 1.05rem + 0.75vw, 1.625rem);
-    font-weight: var(--weight-regular);
-    line-height: var(--leading-snug);
-    letter-spacing: var(--tracking-snug);
+    font-family: var(--font-sans);
+    font-size: clamp(1.125rem, 1rem + 0.45vw, 1.375rem);
+    font-weight: var(--weight-medium);
+    line-height: 1.5;
+    letter-spacing: -0.01em;
     color: var(--color-text-primary);
-    max-width: 44ch;
+    max-width: 52ch;
 }
 
 .about__body {
-    font-size: var(--text-md);
+    font-size: var(--text-base);
     line-height: var(--leading-relaxed);
     color: var(--color-text-secondary);
-    max-width: 56ch;
+    max-width: 58ch;
 }
 
-/* Design Philosophy */
 .about__sublabel {
     font-family: var(--font-mono);
     font-size: var(--text-xs);
@@ -304,45 +260,9 @@
     font-style: italic;
     line-height: var(--leading-normal);
     color: var(--color-text-primary);
-    max-width: 50ch;
+    max-width: 52ch;
 }
 
-/* Optional Supporting Personal Details */
-.about__details {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1px;
-    background-color: var(--color-border);
-    border: 1px solid var(--color-border);
-}
-
-.about__detail-item {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-2);
-    padding: var(--space-4) var(--space-5);
-    background-color: var(--color-bg-secondary);
-    min-width: 0;
-}
-
-.about__detail-label {
-    font-family: var(--font-mono);
-    font-size: 0.6875rem;
-    font-weight: var(--weight-medium);
-    line-height: var(--leading-none);
-    letter-spacing: var(--tracking-wider);
-    text-transform: uppercase;
-    color: var(--color-text-muted);
-}
-
-.about__detail-value {
-    font-size: var(--text-sm);
-    font-weight: var(--weight-medium);
-    line-height: var(--leading-snug);
-    color: var(--color-text-primary);
-}
-
-/* Professional Interests — Refined Typographic List */
 .about__interests {
     display: flex;
     flex-direction: column;
@@ -402,26 +322,296 @@
 }
 
 /* --------------------------------------------------------------------------
+   Part 02 — Career Trajectory (Experience Ledger)
+   -------------------------------------------------------------------------- */
+.about__experience {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+}
+
+.about-exp__list {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    padding-left: 0;
+}
+
+.about-exp__item {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+    gap: clamp(1.25rem, 4vw, 3.5rem);
+    padding-block: clamp(1.75rem, 3.5vw, 2.75rem);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.about-exp__item:first-child {
+    padding-top: var(--space-4);
+}
+
+.about-exp__item:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+}
+
+.about-exp__period {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    min-width: 0;
+}
+
+.about-exp__date {
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    font-weight: var(--weight-medium);
+    line-height: var(--leading-snug);
+    letter-spacing: var(--tracking-wider);
+    text-transform: uppercase;
+    color: var(--color-accent);
+}
+
+.about-exp__location {
+    font-size: var(--text-xs);
+    color: var(--color-text-muted);
+}
+
+.about-exp__body {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    min-width: 0;
+}
+
+.about-exp__role-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: var(--space-2) var(--space-4);
+}
+
+.about-exp__role {
+    font-family: var(--font-display);
+    font-size: var(--text-lg);
+    font-weight: var(--weight-medium);
+    line-height: var(--leading-snug);
+    letter-spacing: var(--tracking-snug);
+    color: var(--color-text-primary);
+}
+
+.about-exp__company {
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    font-weight: var(--weight-medium);
+    letter-spacing: var(--tracking-wide);
+    color: var(--color-text-secondary);
+}
+
+.about-exp__summary {
+    font-size: var(--text-base);
+    line-height: var(--leading-normal);
+    color: var(--color-text-secondary);
+    max-width: 62ch;
+}
+
+.about-exp__highlights {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    padding-left: var(--space-5);
+    list-style: disc;
+    font-size: var(--text-sm);
+    line-height: var(--leading-normal);
+    color: var(--color-text-secondary);
+    max-width: 64ch;
+}
+
+.about-exp__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    list-style: none;
+    padding-left: 0;
+    padding-top: var(--space-1);
+}
+
+.about-exp__tags li {
+    display: inline-flex;
+    align-items: center;
+    min-height: 1.625rem;
+    padding: 0 var(--space-3);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xs);
+    background-color: var(--color-bg-secondary);
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    line-height: var(--leading-none);
+    color: var(--color-text-secondary);
+}
+
+/* --------------------------------------------------------------------------
+   Part 03 — Toolkit & Technical Fluency Matrix
+   -------------------------------------------------------------------------- */
+.about__capabilities {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+}
+
+.about-skills__grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1px;
+    background-color: var(--color-border);
+    border: 1px solid var(--color-border);
+}
+
+.about-skill-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    padding: clamp(1.25rem, 2.2vw, 1.75rem);
+    background-color: var(--color-bg-primary);
+    min-width: 0;
+}
+
+.about-skill-card__head {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    padding-bottom: var(--space-3);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.about-skill-card__num {
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    font-weight: var(--weight-medium);
+    letter-spacing: var(--tracking-wider);
+    color: var(--color-accent);
+}
+
+.about-skill-card__title {
+    font-family: var(--font-display);
+    font-size: var(--text-base);
+    font-weight: var(--weight-medium);
+    line-height: var(--leading-snug);
+    color: var(--color-text-primary);
+}
+
+.about-skill-card__copy {
+    font-size: var(--text-sm);
+    line-height: var(--leading-normal);
+    color: var(--color-text-secondary);
+}
+
+/* --------------------------------------------------------------------------
+   Part 04 — Education & Specialized Training
+   -------------------------------------------------------------------------- */
+.about__credentials {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+}
+
+.about-cred__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(2rem, 5vw, 4.5rem);
+}
+
+.about-cred__column {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    min-width: 0;
+}
+
+.about-cred__list {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    padding-left: 0;
+    border-top: 1px solid var(--color-border);
+}
+
+.about-cred__item {
+    display: grid;
+    grid-template-columns: 6.75rem minmax(0, 1fr);
+    gap: var(--space-4);
+    padding-block: var(--space-4);
+    border-bottom: 1px solid var(--color-border);
+    align-items: baseline;
+}
+
+.about-cred__year {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    font-weight: var(--weight-medium);
+    letter-spacing: var(--tracking-wide);
+    color: var(--color-accent);
+    white-space: nowrap;
+}
+
+.about-cred__info {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+    min-width: 0;
+}
+
+.about-cred__title {
+    font-family: var(--font-display);
+    font-size: var(--text-sm);
+    font-weight: var(--weight-medium);
+    line-height: var(--leading-snug);
+    color: var(--color-text-primary);
+}
+
+.about-cred__org {
+    font-size: var(--text-xs);
+    line-height: var(--leading-snug);
+    color: var(--color-text-secondary);
+}
+
+/* --------------------------------------------------------------------------
    Responsive Behavior
    -------------------------------------------------------------------------- */
+@media (max-width: 1024px) {
+    .about-skills__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
 @media (max-width: 960px) {
     .about__grid {
         grid-template-columns: minmax(0, 1fr);
         gap: var(--space-10);
     }
 
-    .about__figure {
-        max-width: 28rem;
+    .about__visual {
+        max-width: 30rem;
     }
 
     .about__lead,
     .about__body {
         max-width: 60ch;
     }
+
+    .about-exp__item {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-4);
+    }
+
+    .about-cred__grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-8);
+    }
 }
 
 @media (max-width: 640px) {
-    .about__figure {
+    .about__visual {
         max-width: 100%;
     }
 
@@ -429,16 +619,15 @@
         aspect-ratio: 4 / 3;
     }
 
-    .about__details {
-        grid-template-columns: minmax(0, 1fr);
-    }
-
-    .about__detail-item {
-        padding: var(--space-4);
-    }
-
-    .about__interests-list {
+    .about__details,
+    .about__interests-list,
+    .about-skills__grid {
         grid-template-columns: minmax(0, 1fr);
         column-gap: 0;
+    }
+
+    .about-cred__item {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-1);
     }
 }

@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO -->
+    <title>AI Model Farm — Case Study | Charlie Mohammadi</title>
+    <meta name="description"
+        content="Product design, modular Moon Design System architecture, and motion prototyping for AI Model Farm—a dual-client web platform for registering and running AI projects." />
+    <meta name="theme-color" content="#f6f4ef" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="AI Model Farm — Product Design &amp; Systems Case Study" />
+    <meta property="og:description"
+        content="Dual-client AI web platform built on the Moon Design System using a structured Components-to-Modules-to-Pages architecture." />
+
+    <!-- Global Design Tokens & Case Study Stylesheet -->
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./styles/case-study.css" />
+</head>
+
+<body data-page="case-study">
+    <a class="skip-link" href="#main-content">Skip to case study content</a>
+
+    <!-- Simplified Global Header -->
+    <header id="site-header" class="cs-header">
+        <div class="container cs-header__inner">
+            <div class="cs-header__left">
+                <a class="cs-header__brand" href="./index.html">Charlie Mohammadi</a>
+                <span class="cs-header__divider" aria-hidden="true">/</span>
+                <a class="cs-header__back" href="./index.html#work">
+                    <span class="cs-header__back-arrow" aria-hidden="true">&#8592;</span>
+                    <span>All Projects</span>
+                </a>
+            </div>
+
+            <button type="button" class="cs-header__toggle" data-nav-toggle aria-expanded="false"
+                aria-controls="cs-primary-navigation">
+                <span class="cs-header__toggle-label cs-header__toggle-label--open">Menu</span>
+                <span class="cs-header__toggle-label cs-header__toggle-label--close">Close</span>
+            </button>
+
+            <nav id="cs-primary-navigation" class="cs-header__nav" aria-label="Primary" data-nav-menu data-open="false">
+                <ul class="cs-header__list">
+                    <li class="cs-header__item">
+                        <a class="cs-header__link" href="./index.html#work">Work</a>
+                    </li>
+                    <li class="cs-header__item">
+                        <a class="cs-header__link" href="./index.html#design-system">Design Systems</a>
+                    </li>
+                    <li class="cs-header__item">
+                        <a class="cs-header__link" href="./index.html#about">About</a>
+                    </li>
+                    <li class="cs-header__item">
+                        <a class="cs-header__link" href="./index.html#contact">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="cs-main" tabindex="-1">
+        <article class="cs-article">
+            <!-- ==================================================================
+                 01 — PROJECT HERO
+                 ================================================================== -->
+            <header id="project-hero" class="cs-hero">
+                <div class="container cs-hero__container">
+                    <div class="cs-hero__top">
+                        <p class="eyebrow cs-eyebrow">CASE STUDY &middot; AI PLATFORM &amp; DESIGN SYSTEMS</p>
+                        <span class="cs-hero__year">Nov 2024</span>
+                    </div>
+
+                    <h1 class="cs-hero__title">AI Model Farm</h1>
+
+                    <p class="cs-hero__intro">
+                        Led the design and modular architecture of an AI web platform—similar in workflow to
+                        Roboflow—enabling users to register, execute, and evaluate AI projects without technical
+                        barriers, built atop the Moon Design System across both Customer and Admin portals.
+                    </p>
+
+                    <!-- Project Metadata Grid -->
+                    <dl class="cs-meta" aria-label="Project details">
+                        <div class="cs-meta__item">
+                            <dt class="cs-meta__label">My Role</dt>
+                            <dd class="cs-meta__value">Lead Product Designer &amp; Systems Architect</dd>
+                        </div>
+                        <div class="cs-meta__item">
+                            <dt class="cs-meta__label">Launch</dt>
+                            <dd class="cs-meta__value">November 2024</dd>
+                        </div>
+                        <div class="cs-meta__item">
+                            <dt class="cs-meta__label">Foundation</dt>
+                            <dd class="cs-meta__value">Moon Design System &middot; Modular Architecture</dd>
+                        </div>
+                        <div class="cs-meta__item">
+                            <dt class="cs-meta__label">Platform</dt>
+                            <dd class="cs-meta__value">Web Application (Customer &amp; Admin Clients)</dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <!-- Wide Editorial Cover Visual (IMAGE OR AUTOPLAY LOOP VIDEO) -->
+                <div class="container container--wide cs-hero__cover-wrap">
+                    <figure class="cs-figure cs-figure--hero">
+                        <div class="cs-media cs-media--hero">
+                            <!-- OPTION A (Cover Image): Uncomment below and remove .cs-placeholder
+                            -->
+                            <img
+                                class="cs-media__img"
+                                src="./assets/images/ai-model-farm-cover.jpg"
+                                alt="AI Model Farm platform overview showing project registration and model execution workspace"
+                            /> 
+
+                            <!-- OPTION B (Auto-playing Muted Hero Reel): Uncomment this instead of Option A if you want your animation right at the top
+                            <video
+                                class="cs-media__video"
+                                autoplay
+                                muted
+                                loop
+                                playsinline
+                                controls
+                                poster="./assets/images/ai-model-farm-cover.jpg"
+                            >
+                                <source src="./assets/videos/ai-model-farm-demo.mp4" type="video/mp4" />
+                                Your browser does not support embedded videos.
+                            </video> -->
+
+                            <div class="cs-placeholder cs-placeholder--cover" role="img"
+                                aria-label="Wide hero preview placeholder for AI Model Farm platform">
+                                <div class="cs-mock cs-mock--app">
+                                    <div class="cs-mock__chrome">
+                                        <span class="cs-mock__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                                        <span class="cs-mock__chrome-label">COVER VISUAL / HERO VIDEO &middot;
+                                            ./assets/images/ai-model-farm-cover.jpg</span>
+                                        <span class="cs-mock__chrome-tag">16 : 9</span>
+                                    </div>
+                                    <div class="cs-mock__layout">
+                                        <div class="cs-mock__sidebar" aria-hidden="true">
+                                            <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                            <span class="cs-mock__bar cs-mock__bar--accent"></span>
+                                            <span class="cs-mock__bar"></span>
+                                            <span class="cs-mock__bar"></span>
+                                            <span class="cs-mock__bar cs-mock__bar--short"></span>
+                                        </div>
+                                        <div class="cs-mock__canvas" aria-hidden="true">
+                                            <div class="cs-mock__canvas-head">
+                                                <span class="cs-mock__title-bar"></span>
+                                                <span class="cs-mock__pill"></span>
+                                            </div>
+                                            <div class="cs-mock__cards">
+                                                <div class="cs-mock__card">
+                                                    <span class="cs-mock__bar cs-mock__bar--accent"></span>
+                                                    <span class="cs-mock__block"></span>
+                                                </div>
+                                                <div class="cs-mock__card">
+                                                    <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                                    <span class="cs-mock__block cs-mock__block--subtle"></span>
+                                                </div>
+                                                <div class="cs-mock__card">
+                                                    <span class="cs-mock__bar"></span>
+                                                    <span class="cs-mock__block cs-mock__block--subtle"></span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <figcaption class="cs-figcaption">
+                            <span class="cs-figcaption__index">FIG. 01</span>
+                            <span class="cs-figcaption__text">AI Model Farm workspace—bringing accessible AI project
+                                execution and modular Moon Design System craftsmanship together.</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </header>
+
+            <!-- Editorial Chapter Navigation -->
+            <nav class="cs-toc" aria-label="Case study sections">
+                <div class="container">
+                    <ol class="cs-toc__list">
+                        <li><a class="cs-toc__link" href="#overview"><span>02</span> Overview</a></li>
+                        <li><a class="cs-toc__link" href="#challenge"><span>03</span> Challenge</a></li>
+                        <li><a class="cs-toc__link" href="#research"><span>04</span> Research</a></li>
+                        <li><a class="cs-toc__link" href="#strategy"><span>05</span> Strategy</a></li>
+                        <li><a class="cs-toc__link" href="#exploration"><span>06</span> Exploration</a></li>
+                        <li><a class="cs-toc__link" href="#solution"><span>07</span> Final Solution &amp; Motion</a>
+                        </li>
+                        <li><a class="cs-toc__link" href="#design-system-contribution"><span>08</span> Moon DS &amp;
+                                Modules</a></li>
+                        <li><a class="cs-toc__link" href="#outcomes"><span>09</span> Outcomes</a></li>
+                    </ol>
+                </div>
+            </nav>
+
+            <!-- ==================================================================
+                 02 — OVERVIEW
+                 ================================================================== -->
+            <section id="overview" class="cs-section" aria-labelledby="overview-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">02</span>
+                        <h2 id="overview-heading" class="cs-section__title">Overview</h2>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <p class="cs-lead">
+                            AI Model Farm empowers individuals and businesses to harness artificial intelligence without
+                            complex engineering barriers—providing a guided, Roboflow-inspired experience for
+                            registering projects, running models, and reviewing outputs.
+                        </p>
+
+                        <div class="cs-overview-grid">
+                            <div class="cs-overview-card">
+                                <h3 class="cs-sublabel">The Product</h3>
+                                <p class="cs-copy">
+                                    A dual-client AI web application supporting two primary audiences:
+                                    <strong>Customers</strong> who register AI projects, trigger model runs, and analyze
+                                    results, and <strong>Admins</strong> who govern users, infrastructure queues, and
+                                    platform operations.
+                                </p>
+                            </div>
+
+                            <div class="cs-overview-card">
+                                <h3 class="cs-sublabel">System Architecture</h3>
+                                <p class="cs-copy">
+                                    Built by integrating the pre-built <strong>Moon Design System</strong> and
+                                    organizing the entire interface into a three-tier hierarchy: Design System
+                                    components compose reusable <strong>Modules</strong>, which in turn assemble
+                                    complete <strong>Customer</strong> and <strong>Admin</strong> pages.
+                                </p>
+                            </div>
+
+                            <div class="cs-overview-card">
+                                <h3 class="cs-sublabel">Workspace Governance</h3>
+                                <p class="cs-copy">
+                                    Delivered inside a clean four-folder architecture: <code>Documents</code> (project
+                                    specs), <code>Design System</code> (Moon DS), <code>Design</code> (flows, modules,
+                                    customer/admin pages, prototypes), and <code>Other Design</code> (logo and business
+                                    card collateral).
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 03 — THE CHALLENGE
+                 ================================================================== -->
+            <section id="challenge" class="cs-section" aria-labelledby="challenge-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">03</span>
+                        <h2 id="challenge-heading" class="cs-section__title">The Challenge</h2>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <blockquote class="cs-statement">
+                            <p>
+                                &ldquo;How might we abstract complex AI project pipelines into a smooth, intuitive web
+                                experience while scaling two distinct portals cleanly on top of a pre-built Design
+                                System?&rdquo;
+                            </p>
+                        </blockquote>
+
+                        <div class="cs-two-col">
+                            <div class="cs-block">
+                                <h3 class="cs-block__title">User Problems</h3>
+                                <p class="cs-copy">
+                                    Setting up and running AI models typically demands deep technical literacy,
+                                    command-line configuration, and fragmented tooling. Users needed a clear, guided
+                                    journey—from project registration to execution and result interpretation—with
+                                    immediate visual feedback at every step.
+                                </p>
+                            </div>
+
+                            <div class="cs-block">
+                                <h3 class="cs-block__title">Product &amp; System Problems</h3>
+                                <p class="cs-copy">
+                                    Supporting both Customer-facing workspaces and data-dense Admin consoles creates
+                                    a high risk of UI drift. Designing pages from scratch would slow development, while
+                                    blindly dropping raw Design System primitives onto screens would fail to address
+                                    specialized AI workflow patterns.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="cs-constraints">
+                            <h3 class="cs-sublabel">Relevant Context &amp; Key Constraints</h3>
+                            <ul class="cs-list cs-list--grid">
+                                <li>
+                                    <strong class="cs-list__heading">Pre-Built System Integration</strong>
+                                    <span>Every custom AI workflow had to harmonize natively with the Moon Design
+                                        System&rsquo;s tokens, spacing, and interaction patterns to keep frontend
+                                        implementation lean.</span>
+                                </li>
+                                <li>
+                                    <strong class="cs-list__heading">Dual-Client Parity</strong>
+                                    <span>Customer and Admin clients served different operational goals yet needed to
+                                        feel unmistakably part of one cohesive platform and shared codebase.</span>
+                                </li>
+                                <li>
+                                    <strong class="cs-list__heading">End-to-End Scope &amp; Brand Identity</strong>
+                                    <span>Beyond web UI and motion prototypes, the engagement also encompassed full
+                                        project documentation and offline brand assets (logo and business cards).</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 04 — RESEARCH & DISCOVERY
+                 ================================================================== -->
+            <section id="research" class="cs-section" aria-labelledby="research-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">04</span>
+                        <h2 id="research-heading" class="cs-section__title">Research &amp; Discovery</h2>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <p class="cs-lead">
+                            Drawing on my technical background in AI and software engineering, I mapped the exact mental
+                            models behind AI project execution and benchmarked leading ML workspace platforms like
+                            Roboflow.
+                        </p>
+
+                        <!-- Research Methods & System Audit -->
+                        <div class="cs-two-col">
+                            <div class="cs-panel">
+                                <h3 class="cs-sublabel">Discovery Methods</h3>
+                                <ul class="cs-list">
+                                    <li>Competitive UX benchmarking of AI pipeline platforms (including Roboflow)</li>
+                                    <li>Dual-role workflow analysis separating Customer and Admin journeys</li>
+                                    <li>Component capability audit of the Moon Design System for AI use cases</li>
+                                    <li>Structured project documentation aligning product, design, and dev goals</li>
+                                </ul>
+                            </div>
+
+                            <div class="cs-panel">
+                                <h3 class="cs-sublabel">Moon Design System Audit</h3>
+                                <p class="cs-copy">
+                                    Evaluating Moon&rsquo;s existing primitives confirmed strong coverage for forms,
+                                    navigation, tables, and states—allowing me to focus creative energy on composing
+                                    domain-specific AI <strong>Modules</strong> (project cards, run triggers, result
+                                    panels, and admin monitors) rather than rebuilding basic buttons or inputs.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Key Insights & Findings -->
+                        <div class="cs-findings">
+                            <h3 class="cs-sublabel">Key Insights &amp; Architectural Findings</h3>
+                            <ol class="cs-findings__grid">
+                                <li class="cs-finding-card">
+                                    <span class="cs-finding-card__num">01</span>
+                                    <h4 class="cs-finding-card__title">Linearize the AI Pipeline</h4>
+                                    <p class="cs-finding-card__copy">
+                                        Non-technical users succeed when complex ML operations are framed as clear,
+                                        predictable stages: Register Project &rarr; Configure &amp; Run &rarr; Inspect
+                                        Results.
+                                    </p>
+                                </li>
+                                <li class="cs-finding-card">
+                                    <span class="cs-finding-card__num">02</span>
+                                    <h4 class="cs-finding-card__title">Modules Bridge Primitives &amp; Pages</h4>
+                                    <p class="cs-finding-card__copy">
+                                        Introducing an explicit intermediate <em>Modules</em> layer between Moon
+                                        components and final screens eliminated repetitive layout work across Customer
+                                        and Admin pages.
+                                    </p>
+                                </li>
+                                <li class="cs-finding-card">
+                                    <span class="cs-finding-card__num">03</span>
+                                    <h4 class="cs-finding-card__title">Motion Builds Confidence in AI</h4>
+                                    <p class="cs-finding-card__copy">
+                                        Purposeful micro-animations and smooth transitions clarify asynchronous model
+                                        execution states and elevate perceived product polish.
+                                    </p>
+                                </li>
+                            </ol>
+                        </div>
+
+                        <!-- Synthesized User Needs -->
+                        <div class="cs-needs">
+                            <h3 class="cs-sublabel">Core Platform Requirements</h3>
+                            <ul class="cs-needs__list">
+                                <li>Allow customers to register new AI projects, trigger runs, and retrieve clear
+                                    results with minimal onboarding friction.</li>
+                                <li>Equip admins with structured, high-clarity oversight views built from the exact
+                                    same visual language and module library.</li>
+                                <li>Maintain centralized documentation and organized design files so engineering and
+                                    future contributors can navigate the project effortlessly.</li>
+                            </ul>
+                        </div>
+
+                        <!-- Research & Documentation Visual (IMAGE 02) -->
+                        <figure class="cs-figure">
+                            <div class="cs-media cs-media--landscape">
+                                <!-- IMAGE 02: Uncomment the <img> below and remove .cs-placeholder
+                                <img
+                                    class="cs-media__img"
+                                    src="./assets/images/ai-model-farm-documents.jpg"
+                                    alt="AI Model Farm project documentation and four-folder design workspace structure"
+                                    loading="lazy"
+                                /> -->
+                                <div class="cs-placeholder cs-placeholder--audit" role="img"
+                                    aria-label="Project documentation and workspace architecture placeholder">
+                                    <div class="cs-mock cs-mock--audit">
+                                        <div class="cs-mock__chrome">
+                                            <span class="cs-mock__chrome-label">PROJECT DOCUMENTATION &amp; STRUCTURE
+                                                &middot; ./assets/images/ai-model-farm-documents.jpg</span>
+                                            <span class="cs-mock__chrome-tag">DOCUMENTS</span>
+                                        </div>
+                                        <div class="cs-mock__audit-cols" aria-hidden="true">
+                                            <div class="cs-mock__audit-col">
+                                                <span class="cs-mock__bar cs-mock__bar--accent"></span>
+                                                <span class="cs-mock__note"></span>
+                                                <span class="cs-mock__note"></span>
+                                            </div>
+                                            <div class="cs-mock__audit-col">
+                                                <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                                <span class="cs-mock__note"></span>
+                                                <span class="cs-mock__note cs-mock__note--short"></span>
+                                            </div>
+                                            <div class="cs-mock__audit-col">
+                                                <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                                <span class="cs-mock__note"></span>
+                                                <span class="cs-mock__note"></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <figcaption class="cs-figcaption">
+                                <span class="cs-figcaption__index">FIG. 02</span>
+                                <span class="cs-figcaption__text">Project documentation and workspace organization
+                                    across
+                                    Documents, Design System (Moon), Design, and Other Design.</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 05 — STRATEGY & DIRECTION
+                 ================================================================== -->
+            <section id="strategy" class="cs-section" aria-labelledby="strategy-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">05</span>
+                        <h2 id="strategy-heading" class="cs-section__title">Strategy &amp; Direction</h2>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <p class="cs-lead">
+                            I established a disciplined compositional workflow: anchor visual consistency in the Moon
+                            Design System, assemble domain-specific Modules, compose Customer and Admin pages rapidly,
+                            and bring key interactions to life through expressive animation.
+                        </p>
+
+                        <!-- Product Priorities & Key Design Decisions -->
+                        <div class="cs-two-col">
+                            <div class="cs-block">
+                                <h3 class="cs-block__title">Product Priorities</h3>
+                                <ol class="cs-numbered-list">
+                                    <li>Remove technical barriers so users can register, run, and inspect AI projects
+                                        confidently.</li>
+                                    <li>Maintain strict structural parity between Customer Pages and Admin Pages via
+                                        shared Modules.</li>
+                                    <li>Deliver a polished, cohesive brand presence spanning the web app, animated
+                                        prototypes, logo, and business cards.</li>
+                                </ol>
+                            </div>
+
+                            <div class="cs-block">
+                                <h3 class="cs-block__title">Key Design Decisions</h3>
+                                <p class="cs-copy">
+                                    Adopting the <strong>Moon Design System</strong> accelerated foundational delivery
+                                    while ensuring accessibility and developer familiarity. Structuring the
+                                    <code>Design</code> directory into five focused streams—<em>User Flow</em>,
+                                    <em>Modules</em>, <em>Customer Pages</em>, <em>Admin Pages</em>, and
+                                    <em>Prototype</em>—kept design updates predictable and scalable across the entire
+                                    product lifecycle.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- UX Principles -->
+                        <div class="cs-principles">
+                            <h3 class="cs-sublabel">Architectural &amp; UX Principles</h3>
+                            <ol class="cs-principles__list">
+                                <li class="cs-principle">
+                                    <span class="cs-principle__num">01</span>
+                                    <div class="cs-principle__content">
+                                        <h4 class="cs-principle__title">Components &rarr; Modules &rarr; Pages</h4>
+                                        <p class="cs-principle__copy">Pages are never built from disconnected shapes;
+                                            Moon Design System components combine into reusable functional modules,
+                                            which snap cleanly into complete Customer and Admin views.</p>
+                                    </div>
+                                </li>
+                                <li class="cs-principle">
+                                    <span class="cs-principle__num">02</span>
+                                    <div class="cs-principle__content">
+                                        <h4 class="cs-principle__title">Complexity Under the Hood, Clarity on Screen
+                                        </h4>
+                                        <p class="cs-principle__copy">Inspired by Roboflow&rsquo;s approachability,
+                                            heavy AI configurations are progressively disclosed so users stay focused
+                                            on inputs, execution status, and actionable outputs.</p>
+                                    </div>
+                                </li>
+                                <li class="cs-principle">
+                                    <span class="cs-principle__num">03</span>
+                                    <div class="cs-principle__content">
+                                        <h4 class="cs-principle__title">Purposeful Motion &amp; Craft</h4>
+                                        <p class="cs-principle__copy">High-craft UI animations communicate system
+                                            responsiveness, guide spatial orientation across views, and give the AI
+                                            platform a memorable, modern identity.</p>
+                                    </div>
+                                </li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 06 — DESIGN EXPLORATION
+                 ================================================================== -->
+            <section id="exploration" class="cs-section" aria-labelledby="exploration-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">06</span>
+                        <h2 id="exploration-heading" class="cs-section__title">Design Exploration</h2>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <p class="cs-lead">
+                            Inside the <code>Design</code> workspace, the platform evolved systematically from core
+                            user flows to reusable UI modules and fully animated interactive prototypes.
+                        </p>
+
+                        <!-- Alternating Editorial Row 01: User Flow (IMAGE 03) -->
+                        <div class="cs-split">
+                            <div class="cs-split__text">
+                                <span class="cs-sublabel">01 &middot; Design / User Flow</span>
+                                <h3 class="cs-block__title">Mapping End-to-End AI Workflows</h3>
+                                <p class="cs-copy">
+                                    I mapped complete task journeys for both clients—defining how customers onboard,
+                                    register an AI project, trigger model execution, and retrieve results, alongside
+                                    how admins monitor activity, manage permissions, and handle system states.
+                                </p>
+                            </div>
+
+                            <figure class="cs-figure cs-split__media">
+                                <div class="cs-media cs-media--4x3">
+                                    <!-- IMAGE 03: Uncomment the <img> below and remove .cs-placeholder
+                                    <img
+                                        class="cs-media__img"
+                                        src="./assets/images/ai-model-farm-user-flow.jpg"
+                                        alt="AI Model Farm end-to-end user flow diagram for Customer and Admin journeys"
+                                        loading="lazy"
+                                    /> -->
+                                    <div class="cs-placeholder cs-placeholder--flow" role="img"
+                                        aria-label="User flow diagram placeholder for AI Model Farm">
+                                        <div class="cs-mock cs-mock--flow">
+                                            <div class="cs-mock__chrome">
+                                                <span class="cs-mock__chrome-label">USER FLOW &middot;
+                                                    ./assets/images/ai-model-farm-user-flow.jpg</span>
+                                            </div>
+                                            <div class="cs-mock__flow-stage" aria-hidden="true">
+                                                <span class="cs-mock__node">01</span>
+                                                <span class="cs-mock__connector"></span>
+                                                <span class="cs-mock__node cs-mock__node--accent">02</span>
+                                                <span class="cs-mock__connector"></span>
+                                                <span class="cs-mock__node">03</span>
+                                                <span class="cs-mock__connector"></span>
+                                                <span class="cs-mock__node">04</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <figcaption class="cs-figcaption">
+                                    <span class="cs-figcaption__index">FIG. 03</span>
+                                    <span class="cs-figcaption__text">End-to-end user flow connecting project
+                                        registration, model execution, results review, and admin oversight.</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+
+                        <!-- Alternating Editorial Row 02: Modules Layer (IMAGE 04) -->
+                        <div class="cs-split cs-split--reversed">
+                            <div class="cs-split__text">
+                                <span class="cs-sublabel">02 &middot; Design / Modules</span>
+                                <h3 class="cs-block__title">Composing Modules from Moon Primitives</h3>
+                                <p class="cs-copy">
+                                    Before assembling full pages, I combined Moon Design System components into a
+                                    dedicated library of reusable <strong>Modules</strong>—such as project cards,
+                                    model configuration panels, execution status blocks, result visualizers, and data
+                                    tables—allowing any screen to be assembled and updated consistently.
+                                </p>
+                            </div>
+
+                            <figure class="cs-figure cs-split__media">
+                                <div class="cs-media cs-media--4x3">
+                                    <!-- IMAGE 04: Uncomment the <img> below and remove .cs-placeholder
+                                    <img
+                                        class="cs-media__img"
+                                        src="./assets/images/ai-model-farm-modules.jpg"
+                                        alt="Modular UI architecture showing Moon Design System components assembled into AI Model Farm modules"
+                                        loading="lazy"
+                                    /> -->
+                                    <div class="cs-placeholder cs-placeholder--wireframe" role="img"
+                                        aria-label="Modular UI blocks composed from Moon Design System placeholder">
+                                        <div class="cs-mock cs-mock--wireframe">
+                                            <div class="cs-mock__chrome">
+                                                <span class="cs-mock__chrome-label">MODULES LAYER &middot;
+                                                    ./assets/images/ai-model-farm-modules.jpg</span>
+                                            </div>
+                                            <div class="cs-mock__wire-grid" aria-hidden="true">
+                                                <div class="cs-mock__wire-sheet">
+                                                    <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                                    <span class="cs-mock__wire-box"></span>
+                                                    <span class="cs-mock__bar"></span>
+                                                    <span class="cs-mock__bar cs-mock__bar--short"></span>
+                                                </div>
+                                                <div class="cs-mock__wire-sheet cs-mock__wire-sheet--selected">
+                                                    <span class="cs-mock__bar cs-mock__bar--accent"></span>
+                                                    <div class="cs-mock__wire-split">
+                                                        <span class="cs-mock__wire-box"></span>
+                                                        <span class="cs-mock__wire-box"></span>
+                                                    </div>
+                                                    <span class="cs-mock__bar"></span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <figcaption class="cs-figcaption">
+                                    <span class="cs-figcaption__index">FIG. 04</span>
+                                    <span class="cs-figcaption__text">Intermediate module layer built by combining Moon
+                                        Design System components for rapid, consistent page assembly.</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+
+                        <!-- Alternating Editorial Row 03: Interactive Prototyping & Animation (IMAGE 05) -->
+                        <div class="cs-split">
+                            <div class="cs-split__text">
+                                <span class="cs-sublabel">03 &middot; Design / Prototype &amp; Motion</span>
+                                <h3 class="cs-block__title">Choreographing Interactions &amp; Transitions</h3>
+                                <p class="cs-copy">
+                                    To validate ergonomics and demonstrate exact interaction behavior to engineering, I
+                                    built high-fidelity interactive prototypes featuring custom UI animations—refining
+                                    transition curves, loading feedback, and state continuity across the core user
+                                    journey.
+                                </p>
+                            </div>
+
+                            <figure class="cs-figure cs-split__media">
+                                <div class="cs-media cs-media--4x3">
+                                    <!-- IMAGE 05: Uncomment the <img> below and remove .cs-placeholder
+                                    <img
+                                        class="cs-media__img"
+                                        src="./assets/images/ai-model-farm-prototype.jpg"
+                                        alt="Interactive prototype connections and motion choreography frames for AI Model Farm"
+                                        loading="lazy"
+                                    /> -->
+                                    <div class="cs-placeholder cs-placeholder--iteration" role="img"
+                                        aria-label="Prototype choreography and animation frames placeholder">
+                                        <div class="cs-mock cs-mock--iterations">
+                                            <div class="cs-mock__chrome">
+                                                <span class="cs-mock__chrome-label">PROTOTYPE &amp; MOTION &middot;
+                                                    ./assets/images/ai-model-farm-prototype.jpg</span>
+                                            </div>
+                                            <div class="cs-mock__iter-row" aria-hidden="true">
+                                                <div class="cs-mock__iter-card">
+                                                    <span class="cs-mock__iter-tag">FLOW</span>
+                                                    <span class="cs-mock__wire-box"></span>
+                                                </div>
+                                                <div class="cs-mock__iter-card">
+                                                    <span class="cs-mock__iter-tag">STATE</span>
+                                                    <span class="cs-mock__wire-box"></span>
+                                                </div>
+                                                <div class="cs-mock__iter-card cs-mock__iter-card--final">
+                                                    <span
+                                                        class="cs-mock__iter-tag cs-mock__iter-tag--accent">MOTION</span>
+                                                    <span class="cs-mock__wire-box"></span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <figcaption class="cs-figcaption">
+                                    <span class="cs-figcaption__index">FIG. 05</span>
+                                    <span class="cs-figcaption__text">Interactive prototype wiring and motion states
+                                        validating smooth transitions before production implementation.</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 07 — FINAL SOLUTION & ANIMATION SHOWCASE
+                 ================================================================== -->
+            <section id="solution" class="cs-section cs-section--solution" aria-labelledby="solution-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">07</span>
+                        <h2 id="solution-heading" class="cs-section__title">Final Solution &amp; Motion</h2>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <p class="cs-lead">
+                            The final platform unites an intuitive Customer experience, a structured Admin portal,
+                            fluid product animations, and a cohesive brand identity—all engineered for clarity and
+                            speed.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Full-Width Animation & Product Video Showcase (VIDEO SLOT) -->
+                <div class="container container--wide cs-solution__stage">
+                    <figure class="cs-figure">
+                        <div class="cs-media cs-media--wide">
+                            <!-- VIDEO SHOWCASE: Uncomment the <video> block below and remove .cs-placeholder once your MP4 is uploaded -->
+                            <!--
+                                -->
+                            <video
+                                class="cs-media__video"
+                                controls
+                                playsinline
+                                preload="metadata"
+                                poster="./assets/images/ai-model-farm-video-poster.jpg"
+                            >
+                                <source src="./assets/videos/ai-model-farm-demo.mp4" type="video/mp4" />
+                                Your browser does not support HTML5 video playback.
+                            </video>
+                            
+
+                            <div class="cs-placeholder cs-placeholder--final" role="img"
+                                aria-label="Full-width video showcase placeholder for AI Model Farm product animation">
+                                <div class="cs-mock cs-mock--app">
+                                    <div class="cs-mock__chrome">
+                                        <span class="cs-mock__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                                        <span class="cs-mock__chrome-label">ANIMATION &amp; DEMO VIDEO &middot;
+                                            ./assets/videos/ai-model-farm-demo.mp4</span>
+                                        <span class="cs-mock__chrome-tag cs-mock__chrome-tag--accent">VIDEO DEMO</span>
+                                    </div>
+                                    <div class="cs-mock__layout">
+                                        <div class="cs-mock__sidebar" aria-hidden="true">
+                                            <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                            <span class="cs-mock__bar"></span>
+                                            <span class="cs-mock__bar cs-mock__bar--accent"></span>
+                                            <span class="cs-mock__bar"></span>
+                                        </div>
+                                        <div class="cs-mock__canvas" aria-hidden="true">
+                                            <div class="cs-mock__canvas-head">
+                                                <span class="cs-mock__title-bar"></span>
+                                                <span class="cs-mock__pill"></span>
+                                            </div>
+                                            <div class="cs-mock__final-grid">
+                                                <span class="cs-mock__block cs-mock__block--tall"></span>
+                                                <div class="cs-mock__final-stack">
+                                                    <span class="cs-mock__block cs-mock__block--subtle"></span>
+                                                    <span class="cs-mock__block cs-mock__block--accent"></span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <figcaption class="cs-figcaption cs-figcaption--detailed">
+                            <span class="cs-figcaption__index">FIG. 06 &middot; MOTION</span>
+                            <span class="cs-figcaption__text">
+                                <strong>Interactive Motion &amp; Product Walkthrough</strong> &mdash; Showcasing the
+                                custom UI animation, fluid state transitions, and guided AI project execution flow.
+                            </span>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <!-- Dual-Client Comparison: Customer Pages vs. Admin Pages (IMAGE 06 & IMAGE 07) -->
+                <div class="container container--wide cs-solution__comparison">
+                    <div class="cs-comparison__header">
+                        <h3 class="cs-sublabel">Dual-Client Experience</h3>
+                        <p class="cs-comparison__note">
+                            Both Customer Pages and Admin Pages are assembled from the same modular library, preserving
+                            visual cohesion while optimizing layout density for each role&rsquo;s distinct tasks.
+                        </p>
+                    </div>
+
+                    <div class="cs-comparison__grid">
+                        <figure class="cs-figure">
+                            <div class="cs-media cs-media--4x3">
+                                <!-- IMAGE 06: Uncomment the <img> below and remove .cs-placeholder
+                                <img
+                                    class="cs-media__img"
+                                    src="./assets/images/ai-model-farm-customer.jpg"
+                                    alt="AI Model Farm Customer Portal showing AI project registration, model execution, and output results"
+                                    loading="lazy"
+                                /> -->
+                                <div class="cs-placeholder cs-placeholder--compare" role="img"
+                                    aria-label="Customer Pages placeholder for AI Model Farm">
+                                    <div class="cs-mock cs-mock--compare">
+                                        <div class="cs-mock__chrome">
+                                            <span class="cs-mock__chrome-label">CUSTOMER PAGES &middot;
+                                                ./assets/images/ai-model-farm-customer.jpg</span>
+                                            <span class="cs-mock__chrome-tag cs-mock__chrome-tag--accent">CLIENT
+                                                01</span>
+                                        </div>
+                                        <div class="cs-mock__compare-body" aria-hidden="true">
+                                            <span class="cs-mock__bar cs-mock__bar--accent"></span>
+                                            <span class="cs-mock__block cs-mock__block--tall"></span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <figcaption class="cs-figcaption">
+                                <span class="cs-figcaption__index">CUSTOMER</span>
+                                <span class="cs-figcaption__text">Customer-facing workspace for registering AI
+                                    projects, configuring runs, and inspecting model results intuitively.</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="cs-figure">
+                            <div class="cs-media cs-media--4x3">
+                                <!-- IMAGE 07: Uncomment the <img> below and remove .cs-placeholder
+                                <img
+                                    class="cs-media__img"
+                                    src="./assets/images/ai-model-farm-admin.jpg"
+                                    alt="AI Model Farm Admin Portal showing user management, project oversight, and operational controls"
+                                    loading="lazy"
+                                /> -->
+                                <div class="cs-placeholder cs-placeholder--compare" role="img"
+                                    aria-label="Admin Pages placeholder for AI Model Farm">
+                                    <div class="cs-mock cs-mock--compare cs-mock--compare-after">
+                                        <div class="cs-mock__chrome">
+                                            <span class="cs-mock__chrome-label">ADMIN PAGES &middot;
+                                                ./assets/images/ai-model-farm-admin.jpg</span>
+                                            <span class="cs-mock__chrome-tag">CLIENT 02</span>
+                                        </div>
+                                        <div class="cs-mock__compare-body" aria-hidden="true">
+                                            <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                            <span class="cs-mock__wire-box"></span>
+                                            <span class="cs-mock__wire-box"></span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <figcaption class="cs-figcaption">
+                                <span class="cs-figcaption__index">ADMIN</span>
+                                <span class="cs-figcaption__text">Administrative console providing structured
+                                    oversight over registered projects, users, and platform operations.</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+
+                <!-- Secondary Detail: Brand Identity & Collateral (Other Design) (IMAGE 08) -->
+                <div class="container cs-solution__details">
+                    <div class="cs-split cs-split--reversed">
+                        <div class="cs-split__text">
+                            <span class="cs-sublabel">Other Design &middot; Brand Identity &amp; Collateral</span>
+                            <h3 class="cs-block__title">Extending the Product Into Brand Touchpoints</h3>
+                            <p class="cs-copy">
+                                Alongside the digital application, I designed the visual identity assets housed inside
+                                the <code>Other Design</code> workspace—including the AI Model Farm logo and business
+                                cards—ensuring the brand remained crisp and recognizable both on screen and in print.
+                            </p>
+                        </div>
+
+                        <figure class="cs-figure cs-split__media">
+                            <div class="cs-media cs-media--4x3">
+                                <!-- IMAGE 08: Uncomment the <img> below and remove .cs-placeholder
+                                <img
+                                    class="cs-media__img"
+                                    src="./assets/images/ai-model-farm-branding.jpg"
+                                    alt="AI Model Farm logo design and business card collateral from the Other Design workspace"
+                                    loading="lazy"
+                                /> -->
+                                <div class="cs-placeholder cs-placeholder--detail" role="img"
+                                    aria-label="Logo and business card branding placeholder for AI Model Farm">
+                                    <div class="cs-mock cs-mock--compare">
+                                        <div class="cs-mock__chrome">
+                                            <span class="cs-mock__chrome-label">LOGO &amp; BUSINESS CARDS &middot;
+                                                ./assets/images/ai-model-farm-branding.jpg</span>
+                                        </div>
+                                        <div class="cs-mock__compare-body" aria-hidden="true">
+                                            <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                            <span class="cs-mock__block cs-mock__block--subtle"></span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <figcaption class="cs-figcaption">
+                                <span class="cs-figcaption__index">FIG. 07</span>
+                                <span class="cs-figcaption__text">Brand identity deliverables—logo mark and business
+                                    card designs—created to unify digital and physical brand presence.</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 08 — DESIGN SYSTEM CONTRIBUTION (MOON DS & MODULAR ARCHITECTURE)
+                 ================================================================== -->
+            <section id="design-system-contribution" class="cs-section cs-section--system"
+                aria-labelledby="system-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">08</span>
+                        <h2 id="system-heading" class="cs-section__title">Moon DS &amp; Modular Architecture</h2>
+                        <p class="cs-section__note">Structured from atomic components up to multi-client pages.</p>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <p class="cs-lead">
+                            By integrating the Moon Design System into a strict compositional hierarchy, every screen
+                            in AI Model Farm inherits consistent styling, accessible states, and effortless
+                            maintainability.
+                        </p>
+
+                        <div class="cs-system-grid">
+                            <div class="cs-system-card">
+                                <span class="cs-system-card__index">01</span>
+                                <h3 class="cs-system-card__title">Moon Design System Core</h3>
+                                <p class="cs-system-card__copy">
+                                    Integrated the Moon Design System inside a dedicated <code>Design System</code>
+                                    folder as the authoritative source for typography, tokens, colors, and UI
+                                    primitives.
+                                </p>
+                            </div>
+
+                            <div class="cs-system-card">
+                                <span class="cs-system-card__index">02</span>
+                                <h3 class="cs-system-card__title">Composable Module Layer</h3>
+                                <p class="cs-system-card__copy">
+                                    Combined atomic Moon components into reusable domain <code>Modules</code>—forming
+                                    the exact building blocks used to construct complex AI screens without duplication.
+                                </p>
+                            </div>
+
+                            <div class="cs-system-card">
+                                <span class="cs-system-card__index">03</span>
+                                <h3 class="cs-system-card__title">Page-Level Assembly</h3>
+                                <p class="cs-system-card__copy">
+                                    Assembled both <code>Customer Pages</code> and <code>Admin Pages</code> directly
+                                    from shared modules, guaranteeing instant visual and behavioral alignment across
+                                    both portals.
+                                </p>
+                            </div>
+
+                            <div class="cs-system-card">
+                                <span class="cs-system-card__index">04</span>
+                                <h3 class="cs-system-card__title">Four-Folder Governance</h3>
+                                <p class="cs-system-card__copy">
+                                    Maintained strict separation of concerns across <code>Documents</code>,
+                                    <code>Design System</code>, <code>Design</code>, and <code>Other Design</code> for
+                                    frictionless team onboarding.
+                                </p>
+                            </div>
+
+                            <div class="cs-system-card">
+                                <span class="cs-system-card__index">05</span>
+                                <h3 class="cs-system-card__title">Living Documentation</h3>
+                                <p class="cs-system-card__copy">
+                                    Documented architecture rules, component relationships, and user flows in
+                                    <code>Documents</code> to keep product strategy and design intent crystal clear.
+                                </p>
+                            </div>
+
+                            <div class="cs-system-card">
+                                <span class="cs-system-card__index">06</span>
+                                <h3 class="cs-system-card__title">Design-to-Dev Synergy</h3>
+                                <p class="cs-system-card__copy">
+                                    Pairing a production-grade system (Moon) with modular Figma architecture and
+                                    animated prototypes translated smoothly into frontend code with minimal handoff
+                                    friction.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Moon Design System & Modular Tree Visual (IMAGE 09) -->
+                        <figure class="cs-figure">
+                            <div class="cs-media cs-media--landscape">
+                                <!-- IMAGE 09: Uncomment the <img> below and remove .cs-placeholder
+                                <img
+                                    class="cs-media__img"
+                                    src="./assets/images/ai-model-farm-moon-system.jpg"
+                                    alt="Moon Design System integration showing components combining into modules and final AI Model Farm pages"
+                                    loading="lazy"
+                                /> -->
+                                <div class="cs-placeholder cs-placeholder--system" role="img"
+                                    aria-label="Moon Design System component and module hierarchy placeholder">
+                                    <div class="cs-mock cs-mock--system">
+                                        <div class="cs-mock__chrome">
+                                            <span class="cs-mock__chrome-label">MOON DS &rarr; MODULES &rarr; PAGES
+                                                &middot; ./assets/images/ai-model-farm-moon-system.jpg</span>
+                                            <span class="cs-mock__chrome-tag">ARCHITECTURE</span>
+                                        </div>
+                                        <div class="cs-mock__system-grid" aria-hidden="true">
+                                            <div class="cs-mock__system-cell">
+                                                <span class="cs-mock__bar cs-mock__bar--accent"></span>
+                                                <div class="cs-mock__swatch-row">
+                                                    <i class="is-ink"></i><i class="is-accent"></i><i
+                                                        class="is-mid"></i>
+                                                </div>
+                                            </div>
+                                            <div class="cs-mock__system-cell">
+                                                <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                                <div class="cs-mock__btn-row">
+                                                    <span class="cs-mock__pill"></span>
+                                                    <span class="cs-mock__pill cs-mock__pill--outline"></span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <figcaption class="cs-figcaption">
+                                <span class="cs-figcaption__index">FIG. 08</span>
+                                <span class="cs-figcaption__text">Compositional architecture illustrating how Moon
+                                    Design System primitives scale into reusable Modules and full Customer/Admin
+                                    pages.</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 09 — OUTCOMES & LEARNINGS
+                 ================================================================== -->
+            <section id="outcomes" class="cs-section" aria-labelledby="outcomes-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">09</span>
+                        <h2 id="outcomes-heading" class="cs-section__title">Outcomes &amp; Learnings</h2>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <p class="cs-lead">
+                            Launched in November 2024, AI Model Farm delivered an approachable AI workflow platform
+                            backed by a scalable Moon Design System architecture, polished animations, and complete
+                            brand assets.
+                        </p>
+
+                        <!-- Verified Project Scope Highlights -->
+                        <div class="cs-outcomes-metrics">
+                            <h3 class="cs-sublabel">Delivery Architecture &amp; Scope</h3>
+                            <dl class="cs-metrics-grid">
+                                <div class="cs-metric">
+                                    <dt class="cs-metric__label">Client Applications</dt>
+                                    <dd class="cs-metric__value">2 Portals</dd>
+                                    <dd class="cs-metric__context">Unified Customer workspace and Admin management
+                                        console sharing one visual and structural language.</dd>
+                                </div>
+                                <div class="cs-metric">
+                                    <dt class="cs-metric__label">Compositional Model</dt>
+                                    <dd class="cs-metric__value">3-Tier System</dd>
+                                    <dd class="cs-metric__context">Moon Design System components &rarr; Reusable
+                                        Modules &rarr; Full Pages for fast, consistent scaling.</dd>
+                                </div>
+                                <div class="cs-metric">
+                                    <dt class="cs-metric__label">Project Structure</dt>
+                                    <dd class="cs-metric__value">4 Workspaces</dd>
+                                    <dd class="cs-metric__context">End-to-end delivery spanning Documents, Moon DS,
+                                        Design (Flows/Modules/Pages/Prototype), and Brand Collateral.</dd>
+                                </div>
+                            </dl>
+                        </div>
+
+                        <!-- Lessons Learned & Future Opportunities -->
+                        <div class="cs-reflection-grid">
+                            <div class="cs-block">
+                                <h3 class="cs-block__title">Lessons Learned</h3>
+                                <ul class="cs-list">
+                                    <li>Building an explicit <em>Modules</em> layer on top of a pre-built Design System
+                                        (Moon) strikes the ideal balance between rapid delivery and domain-specific AI
+                                        flexibility.</li>
+                                    <li>Investing early in high-fidelity motion prototypes pays off twice: it validates
+                                        complex asynchronous states for users and removes guesswork during frontend
+                                        implementation.</li>
+                                </ul>
+                            </div>
+
+                            <div class="cs-block">
+                                <h3 class="cs-block__title">Future Opportunities</h3>
+                                <ul class="cs-list">
+                                    <li>Adding real-time model telemetry visualizations and side-by-side experiment
+                                        comparisons within the Customer results module.</li>
+                                    <li>Automating design token synchronization between Figma and frontend code to
+                                        support custom theming and dark-mode parity across both portals.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 10 — NEXT PROJECT NAVIGATION
+                 ================================================================== -->
+            <nav id="next-project" class="cs-pager" aria-label="Case study pagination">
+                <div class="container cs-pager__container">
+                    <div class="cs-pager__top">
+                        <span class="eyebrow cs-eyebrow">CONTINUE READING</span>
+                        <a class="link cs-pager__all" href="./index.html#work">
+                            <span aria-hidden="true">&#8592;</span>
+                            <span>Back to All Projects</span>
+                        </a>
+                    </div>
+
+                    <div class="cs-pager__grid">
+                        <a class="cs-pager__card cs-pager__card--prev" href="./case-study-pizzabar.html">
+                            <span class="cs-pager__direction">
+                                <span class="cs-pager__arrow" aria-hidden="true">&#8592;</span>
+                                <span>Previous Project</span>
+                            </span>
+                            <span class="cs-pager__name">PizzaBar CRM &amp; Design System</span>
+                            <span class="cs-pager__meta">Design Systems &middot; Enterprise CRM &middot; 2022 &ndash;
+                                2023</span>
+                        </a>
+
+                        <a class="cs-pager__card cs-pager__card--next" href="./case-study-samar.html">
+                            <span class="cs-pager__direction">
+                                <span>Next Project</span>
+                                <span class="cs-pager__arrow" aria-hidden="true">&#8594;</span>
+                            </span>
+                            <span class="cs-pager__name">Samar &mdash; Personal Finance App</span>
+                            <span class="cs-pager__meta">Fintech &middot; Android UX/UI &middot; Sep 2023</span>
+                        </a>
+                    </div>
+                </div>
+            </nav>
+        </article>
+    </main>
+
+    <!-- Minimal Global Footer -->
+    <footer id="site-footer" class="cs-footer">
+        <div class="container cs-footer__inner">
+            <div class="cs-footer__identity">
+                <p class="cs-footer__name">Charlie Mohammadi</p>
+                <p class="cs-footer__role">Product Designer &amp; Design Systems Specialist</p>
+            </div>
+
+            <div class="cs-footer__actions">
+                <a class="cs-footer__link" href="./index.html#work">All Projects</a>
+                <a class="cs-footer__link" href="./index.html#contact">Contact</a>
+                <a class="cs-footer__top" href="#site-header" data-back-to-top>
+                    <span>Back to Top</span>
+                    <span class="cs-footer__top-arrow" aria-hidden="true">&#8593;</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+</body>
+
+</html>

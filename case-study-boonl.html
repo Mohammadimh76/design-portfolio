@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO -->
+    <title>BoOnL — Online &amp; In-Person Auction Marketplace | Charlie Mohammadi</title>
+    <meta name="description"
+        content="Mobile UI/UX case study for BoOnL—an iOS and Android hybrid online and in-person auction marketplace designed in Figma." />
+    <meta name="theme-color" content="#f6f4ef" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="BoOnL — Mobile UI/UX Case Study" />
+    <meta property="og:description"
+        content="Hybrid online and physical auction marketplace mobile UI/UX design and interactive prototyping in Figma for iOS and Android." />
+
+    <!-- Global Design Tokens & Case Study Stylesheet -->
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./styles/case-study.css" />
+</head>
+
+<body data-page="case-study">
+    <a class="skip-link" href="#main-content">Skip to case study content</a>
+
+    <!-- Simplified Global Header -->
+    <header id="site-header" class="cs-header">
+        <div class="container cs-header__inner">
+            <div class="cs-header__left">
+                <a class="cs-header__brand" href="./index.html">Charlie Mohammadi</a>
+                <span class="cs-header__divider" aria-hidden="true">/</span>
+                <a class="cs-header__back" href="./index.html#work">
+                    <span class="cs-header__back-arrow" aria-hidden="true">&#8592;</span>
+                    <span>All Projects</span>
+                </a>
+            </div>
+
+            <button type="button" class="cs-header__toggle" data-nav-toggle aria-expanded="false"
+                aria-controls="cs-primary-navigation">
+                <span class="cs-header__toggle-label cs-header__toggle-label--open">Menu</span>
+                <span class="cs-header__toggle-label cs-header__toggle-label--close">Close</span>
+            </button>
+
+            <nav id="cs-primary-navigation" class="cs-header__nav" aria-label="Primary" data-nav-menu data-open="false">
+                <ul class="cs-header__list">
+                    <li class="cs-header__item">
+                        <a class="cs-header__link" href="./index.html#work">Work</a>
+                    </li>
+                    <li class="cs-header__item">
+                        <a class="cs-header__link" href="./index.html#design-system">Design Systems</a>
+                    </li>
+                    <li class="cs-header__item">
+                        <a class="cs-header__link" href="./index.html#about">About</a>
+                    </li>
+                    <li class="cs-header__item">
+                        <a class="cs-header__link" href="./index.html#contact">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="cs-main" tabindex="-1">
+        <article class="cs-article">
+            <!-- ==================================================================
+                 01 — HERO SECTION
+                 ================================================================== -->
+            <header id="project-hero" class="cs-hero">
+                <div class="container cs-hero__container">
+                    <div class="cs-hero__top">
+                        <p class="eyebrow cs-eyebrow">CASE STUDY &middot; E-COMMERCE &amp; HYBRID AUCTIONS</p>
+                        <span class="cs-hero__year">iOS &amp; Android</span>
+                    </div>
+
+                    <h1 class="cs-hero__title">BoOnL</h1>
+
+                    <p class="cs-hero__intro">
+                        Mobile UI/UX design for BoOnL—a hybrid auction marketplace connecting buyers and sellers across
+                        online bidding and physical auction events, with flows for discovery, live auctions, item
+                        submission, seat reservation, messaging, and checkout.
+                    </p>
+
+                    <!-- Project Metadata Grid -->
+                    <dl class="cs-meta" aria-label="Project details">
+                        <div class="cs-meta__item">
+                            <dt class="cs-meta__label">My Role</dt>
+                            <dd class="cs-meta__value">UI/UX Designer &amp; Prototyper</dd>
+                        </div>
+                        <div class="cs-meta__item">
+                            <dt class="cs-meta__label">Platform</dt>
+                            <dd class="cs-meta__value">iOS &amp; Android Mobile App</dd>
+                        </div>
+                        <div class="cs-meta__item">
+                            <dt class="cs-meta__label">Industry</dt>
+                            <dd class="cs-meta__value">E-Commerce &middot; Online Auctions &middot; Marketplace</dd>
+                        </div>
+                        <div class="cs-meta__item">
+                            <dt class="cs-meta__label">Tools</dt>
+                            <dd class="cs-meta__value">Figma (UI Design &amp; Prototyping)</dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <!-- Hero Screen Composition (Replace with your BoOnL screenshots) -->
+                <div class="container container--wide cs-hero__cover-wrap">
+                    <figure class="cs-figure cs-figure--hero">
+                        <div class="cs-media cs-media--hero">
+                            <!-- Replace with your BoOnL hero composition image once uploaded:
+                            -->
+                            <img
+                                class="cs-media__img"
+                                src="./assets/images/boonl/boonl-hero.jpg"
+                                alt="BoOnL mobile application screens for online and in-person auctions"
+                            /> 
+                            <div class="cs-placeholder cs-placeholder--cover" role="img"
+                                aria-label="BoOnL hero mobile screens composition placeholder">
+                                <div class="cs-mock cs-mock--app">
+                                    <div class="cs-mock__chrome">
+                                        <span class="cs-mock__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                                        <span class="cs-mock__chrome-label">BOONL HERO SCREENS &middot;
+                                            ./assets/images/boonl/boonl-hero.jpg</span>
+                                        <span class="cs-mock__chrome-tag">FIGMA</span>
+                                    </div>
+                                    <div class="cs-mock__layout">
+                                        <div class="cs-mock__sidebar" aria-hidden="true">
+                                            <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                            <span class="cs-mock__bar cs-mock__bar--accent"></span>
+                                            <span class="cs-mock__bar"></span>
+                                        </div>
+                                        <div class="cs-mock__canvas" aria-hidden="true">
+                                            <div class="cs-mock__canvas-head">
+                                                <span class="cs-mock__title-bar"></span>
+                                                <span class="cs-mock__pill"></span>
+                                            </div>
+                                            <div class="cs-mock__cards">
+                                                <div class="cs-mock__card">
+                                                    <span class="cs-mock__bar cs-mock__bar--accent"></span>
+                                                    <span class="cs-mock__block"></span>
+                                                </div>
+                                                <div class="cs-mock__card">
+                                                    <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                                    <span class="cs-mock__block cs-mock__block--subtle"></span>
+                                                </div>
+                                                <div class="cs-mock__card">
+                                                    <span class="cs-mock__bar"></span>
+                                                    <span class="cs-mock__block cs-mock__block--subtle"></span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <figcaption class="cs-figcaption">
+                            <span class="cs-figcaption__index">FIG. 01</span>
+                            <span class="cs-figcaption__text">BoOnL mobile application interface uniting remote
+                                bidding and physical auction participation.</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </header>
+
+            <!-- Chapter Navigation -->
+            <nav class="cs-toc" aria-label="Case study sections">
+                <div class="container">
+                    <ol class="cs-toc__list">
+                        <li><a class="cs-toc__link" href="#overview"><span>02</span> Overview</a></li>
+                        <li><a class="cs-toc__link" href="#challenge"><span>03</span> Challenge</a></li>
+                        <li><a class="cs-toc__link" href="#strategy"><span>04</span> Design Goals</a></li>
+                        <li><a class="cs-toc__link" href="#exploration"><span>05</span> Process</a></li>
+                        <li><a class="cs-toc__link" href="#design-system-contribution"><span>06</span> Visual System</a>
+                        </li>
+                        <li><a class="cs-toc__link" href="#solution"><span>07</span> Key Screens</a></li>
+                        <li><a class="cs-toc__link" href="#ux-interactions"><span>08</span> Interactions</a></li>
+                        <li><a class="cs-toc__link" href="#outcomes"><span>09</span> Outcome &amp; Reflection</a></li>
+                    </ol>
+                </div>
+            </nav>
+
+            <!-- ==================================================================
+                 02 — PROJECT OVERVIEW
+                 ================================================================== -->
+            <section id="overview" class="cs-section" aria-labelledby="overview-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">02</span>
+                        <h2 id="overview-heading" class="cs-section__title">Project Overview</h2>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <p class="cs-lead">
+                            BoOnL is a hybrid auction marketplace designed to make buying, selling, and participating
+                            in online and in-person auctions accessible, intuitive, transparent, and convenient.
+                        </p>
+
+                        <div class="cs-overview-grid">
+                            <div class="cs-overview-card">
+                                <h3 class="cs-sublabel">Hybrid Marketplace</h3>
+                                <p class="cs-copy">
+                                    Bridges digital discovery and remote bidding with physical auction room
+                                    attendance—letting
+                                    users explore lots, watch live auctions, reserve seats, message sellers, and
+                                    complete checkout.
+                                </p>
+                            </div>
+
+                            <div class="cs-overview-card">
+                                <h3 class="cs-sublabel">Buyers &amp; Sellers</h3>
+                                <p class="cs-copy">
+                                    Serves active bidders and collectors alongside sellers who submit items with photos,
+                                    descriptions, and contact details to reach interested buyers.
+                                </p>
+                            </div>
+
+                            <div class="cs-overview-card">
+                                <h3 class="cs-sublabel">UI/UX Scope</h3>
+                                <p class="cs-copy">
+                                    Focused on mobile UI/UX design and interactive prototyping in Figma—covering screen
+                                    refinement, new user journeys, visual consistency, and navigation patterns (without
+                                    application coding or development).
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 03 — THE CHALLENGE
+                 ================================================================== -->
+            <section id="challenge" class="cs-section" aria-labelledby="challenge-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">03</span>
+                        <h2 id="challenge-heading" class="cs-section__title">The Challenge</h2>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <blockquote class="cs-statement">
+                            <p>
+                                &ldquo;How might we unify real-time online bidding, physical auction seat
+                                reservations, item submission, and post-auction checkout into a calm, transparent
+                                mobile experience?&rdquo;
+                            </p>
+                        </blockquote>
+
+                        <div class="cs-two-col">
+                            <div class="cs-block">
+                                <h3 class="cs-block__title">Complex Auction &amp; Live Dynamics</h3>
+                                <p class="cs-copy">
+                                    Auctions involve time-sensitive actions, live bidding updates, item details, and
+                                    clear rules. Presenting live activity and item specifications on a mobile screen
+                                    requires disciplined information hierarchy so users never misread pricing, status,
+                                    or next steps.
+                                </p>
+                            </div>
+
+                            <div class="cs-block">
+                                <h3 class="cs-block__title">Multiple Journeys &amp; Communication</h3>
+                                <p class="cs-copy">
+                                    Connecting remote bids, in-person event attendance, seller messaging, item
+                                    submissions, and payment checkout creates branching user journeys that demand
+                                    predictable navigation and trustworthy communication between buyers and sellers.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="cs-constraints">
+                            <h3 class="cs-sublabel">Core UX Focus Areas</h3>
+                            <ul class="cs-list cs-list--grid">
+                                <li>
+                                    <strong class="cs-list__heading">Clear Information Hierarchy</strong>
+                                    <span>Prioritize item visuals, active bid context, and primary actions without
+                                        visual clutter.</span>
+                                </li>
+                                <li>
+                                    <strong class="cs-list__heading">Intuitive Navigation</strong>
+                                    <span>Keep switching between discovery, live auctions, messages, profile activity,
+                                        and "How It Works" effortless.</span>
+                                </li>
+                                <li>
+                                    <strong class="cs-list__heading">Transparent Buyer–Seller Flow</strong>
+                                    <span>Support clear communication, seat reservation, and structured checkout with
+                                        confidence.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 04 — DESIGN GOALS
+                 ================================================================== -->
+            <section id="strategy" class="cs-section" aria-labelledby="strategy-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">04</span>
+                        <h2 id="strategy-heading" class="cs-section__title">Design Goals</h2>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <p class="cs-lead">
+                            Six core objectives guided interface decisions, component reuse, and prototype flows across
+                            iOS and Android.
+                        </p>
+
+                        <div class="cs-principles">
+                            <ol class="cs-principles__list">
+                                <li class="cs-principle">
+                                    <span class="cs-principle__num">01</span>
+                                    <div class="cs-principle__content">
+                                        <h4 class="cs-principle__title">Intuitive &amp; Understandable Live Bidding</h4>
+                                        <p class="cs-principle__copy">Make live auction participation and real-time
+                                            bidding easy to follow and act upon on mobile screens.</p>
+                                    </div>
+                                </li>
+                                <li class="cs-principle">
+                                    <span class="cs-principle__num">02</span>
+                                    <div class="cs-principle__content">
+                                        <h4 class="cs-principle__title">Simplified Multi-Step Flows &amp; Consistency
+                                        </h4>
+                                        <p class="cs-principle__copy">Streamline complex journeys—item submission,
+                                            seat reservation, and checkout—under a consistent design system.</p>
+                                    </div>
+                                </li>
+                                <li class="cs-principle">
+                                    <span class="cs-principle__num">03</span>
+                                    <div class="cs-principle__content">
+                                        <h4 class="cs-principle__title">Usability, Accessibility &amp; Trust</h4>
+                                        <p class="cs-principle__copy">Strengthen readability, tap clarity, and a
+                                            modern, trustworthy visual identity across every screen.</p>
+                                    </div>
+                                </li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 05 — DESIGN PROCESS
+                 ================================================================== -->
+            <section id="exploration" class="cs-section" aria-labelledby="exploration-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">05</span>
+                        <h2 id="exploration-heading" class="cs-section__title">Design Process</h2>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <p class="cs-lead">
+                            A structured, iterative UI/UX workflow in Figma—moving from requirements and references to
+                            interactive prototypes and client-informed refinements.
+                        </p>
+
+                        <div class="cs-overview-grid">
+                            <div class="cs-overview-card">
+                                <h3 class="cs-sublabel">01 &ndash; 03 &middot; Scope &amp; Structure</h3>
+                                <p class="cs-copy">
+                                    Reviewed project requirements and auction references, then structured clear user
+                                    flows across online and in-person journeys.
+                                </p>
+                            </div>
+
+                            <div class="cs-overview-card">
+                                <h3 class="cs-sublabel">04 &ndash; 06 &middot; Layout &amp; Hi-Fi UI</h3>
+                                <p class="cs-copy">
+                                    Designed wireframes and layouts, built a consistent visual system, and crafted
+                                    high-fidelity mobile screens.
+                                </p>
+                            </div>
+
+                            <div class="cs-overview-card">
+                                <h3 class="cs-sublabel">07 &ndash; 08 &middot; Refinement &amp; Prototype</h3>
+                                <p class="cs-copy">
+                                    Refined interfaces based on client feedback and connected interactive prototypes in
+                                    Figma to demonstrate user journeys.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 06 — VISUAL DESIGN SYSTEM
+                 ================================================================== -->
+            <section id="design-system-contribution" class="cs-section cs-section--system"
+                aria-labelledby="system-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">06</span>
+                        <h2 id="system-heading" class="cs-section__title">Visual Design System</h2>
+                        <p class="cs-section__note">Aligned with the BoOnL mobile interface.</p>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <p class="cs-lead">
+                            A cohesive visual language—anchored by light neutral surfaces, deep navy and blue accents,
+                            clean typography, and reusable cards/controls—keeps multi-flow mobile screens unified.
+                        </p>
+
+                        <div class="cs-system-grid">
+                            <div class="cs-system-card">
+                                <span class="cs-system-card__index">01</span>
+                                <h3 class="cs-system-card__title">Color &amp; Typography</h3>
+                                <p class="cs-system-card__copy">
+                                    Light neutral backgrounds paired with deep navy/blue accents and clear typographic
+                                    hierarchy for titles, pricing, and status labels.
+                                </p>
+                            </div>
+
+                            <div class="cs-system-card">
+                                <span class="cs-system-card__index">02</span>
+                                <h3 class="cs-system-card__title">Components &amp; Cards</h3>
+                                <p class="cs-system-card__copy">
+                                    Reusable auction cards, buttons, inputs, and interactive controls maintaining
+                                    predictable spacing and states.
+                                </p>
+                            </div>
+
+                            <div class="cs-system-card">
+                                <span class="cs-system-card__index">03</span>
+                                <h3 class="cs-system-card__title">Icons, Navigation &amp; Spacing</h3>
+                                <p class="cs-system-card__copy">
+                                    Clear iconography, consistent navigation patterns, and generous whitespace across
+                                    mobile layouts.
+                                </p>
+                            </div>
+                        </div>
+
+                        <figure class="cs-figure">
+                            <div class="cs-media cs-media--landscape">
+                                <!-- Replace with your BoOnL style/component sheet screenshot once uploaded:
+                                <img
+                                    class="cs-media__img"
+                                    src="./assets/images/boonl/boonl-visual-system.jpg"
+                                    alt="BoOnL visual design system showing colors, typography, cards, and UI components"
+                                    loading="lazy"
+                                /> -->
+                                <div class="cs-placeholder cs-placeholder--system" role="img"
+                                    aria-label="BoOnL visual design system screenshot placeholder">
+                                    <div class="cs-mock cs-mock--system">
+                                        <div class="cs-mock__chrome">
+                                            <span class="cs-mock__chrome-label">VISUAL SYSTEM &middot;
+                                                ./assets/images/boonl/boonl-visual-system.jpg</span>
+                                            <span class="cs-mock__chrome-tag">UI SYSTEM</span>
+                                        </div>
+                                        <div class="cs-mock__system-grid" aria-hidden="true">
+                                            <div class="cs-mock__system-cell">
+                                                <span class="cs-mock__bar cs-mock__bar--accent"></span>
+                                                <div class="cs-mock__swatch-row">
+                                                    <i class="is-ink"></i><i class="is-accent"></i><i
+                                                        class="is-mid"></i>
+                                                </div>
+                                            </div>
+                                            <div class="cs-mock__system-cell">
+                                                <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                                <div class="cs-mock__btn-row">
+                                                    <span class="cs-mock__pill"></span>
+                                                    <span class="cs-mock__pill cs-mock__pill--outline"></span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <figcaption class="cs-figcaption">
+                                <span class="cs-figcaption__index">FIG. 02</span>
+                                <span class="cs-figcaption__text">Visual tokens, cards, buttons, and navigation
+                                    elements used across BoOnL screens.</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 07 — KEY SCREENS & FEATURES
+                 ================================================================== -->
+            <section id="solution" class="cs-section cs-section--solution" aria-labelledby="solution-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">07</span>
+                        <h2 id="solution-heading" class="cs-section__title">Key Screens &amp; Features</h2>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <p class="cs-lead">
+                            Each core screen and flow in BoOnL is organized below—swap each placeholder with your
+                            actual mobile screenshot in <code>./assets/images/boonl/</code>.
+                        </p>
+
+                        <!-- 1. Home & Auction Discovery -->
+                        <div class="cs-split">
+                            <div class="cs-split__text">
+                                <span class="cs-sublabel">01 &middot; Home &amp; Auction Discovery</span>
+                                <h3 class="cs-block__title">Exploring Auctions &amp; Upcoming Events</h3>
+                                <p class="cs-copy">
+                                    <strong>UX Purpose:</strong> Help users browse available auctions, discover notable
+                                    items, and view upcoming online and in-person events immediately.
+                                </p>
+                                <p class="cs-copy">
+                                    <strong>Interface Decisions:</strong> Structured discovery feeds and clear category
+                                    hierarchy so users can scan active and upcoming opportunities without friction.
+                                </p>
+                            </div>
+                            <figure class="cs-figure cs-split__media">
+                                <div class="cs-media cs-media--4x3">
+                                    <!-- <img class="cs-media__img" src="./assets/images/boonl/01-home-discovery.jpg" alt="BoOnL Home and Auction Discovery screen" loading="lazy" /> -->
+                                    <div class="cs-placeholder" role="img"
+                                        aria-label="Home and Auction Discovery screenshot placeholder">
+                                        <div class="cs-mock">
+                                            <div class="cs-mock__chrome">
+                                                <span class="cs-mock__chrome-label">HOME &amp; DISCOVERY &middot;
+                                                    ./assets/images/boonl/01-home-discovery.jpg</span>
+                                            </div>
+                                            <div class="cs-mock__compare-body" aria-hidden="true">
+                                                <span class="cs-mock__bar cs-mock__bar--accent"></span>
+                                                <span class="cs-mock__block cs-mock__block--tall"></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <figcaption class="cs-figcaption">
+                                    <span class="cs-figcaption__index">SCREEN 01</span>
+                                    <span class="cs-figcaption__text">Home &amp; Auction Discovery interface.</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+
+                        <!-- 2. Live Auction -->
+                        <div class="cs-split cs-split--reversed">
+                            <div class="cs-split__text">
+                                <span class="cs-sublabel">02 &middot; Live Auction Experience</span>
+                                <h3 class="cs-block__title">Real-Time Bidding &amp; Live Activity</h3>
+                                <p class="cs-copy">
+                                    <strong>UX Purpose:</strong> Enable users to watch live auctions, inspect the
+                                    active item, follow bid activity, and place bids in real time.
+                                </p>
+                                <p class="cs-copy">
+                                    <strong>Interface Decisions:</strong> Kept item visibility, bid status, and primary
+                                    bidding controls distinct and easy to read during fast-moving live rounds.
+                                </p>
+                            </div>
+                            <figure class="cs-figure cs-split__media">
+                                <div class="cs-media cs-media--4x3">
+                                    <!-- <img class="cs-media__img" src="./assets/images/boonl/02-live-auction.jpg" alt="BoOnL Live Auction real-time bidding screen" loading="lazy" /> -->
+                                    <div class="cs-placeholder" role="img"
+                                        aria-label="Live Auction screenshot placeholder">
+                                        <div class="cs-mock">
+                                            <div class="cs-mock__chrome">
+                                                <span class="cs-mock__chrome-label">LIVE AUCTION &middot;
+                                                    ./assets/images/boonl/02-live-auction.jpg</span>
+                                            </div>
+                                            <div class="cs-mock__compare-body" aria-hidden="true">
+                                                <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                                <span class="cs-mock__block cs-mock__block--accent"></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <figcaption class="cs-figcaption">
+                                    <span class="cs-figcaption__index">SCREEN 02</span>
+                                    <span class="cs-figcaption__text">Live Auction bidding and activity view.</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+
+                        <!-- 3. Item Details -->
+                        <div class="cs-split">
+                            <div class="cs-split__text">
+                                <span class="cs-sublabel">03 &middot; Item Details</span>
+                                <h3 class="cs-block__title">Media, Pricing &amp; Auction Specs</h3>
+                                <p class="cs-copy">
+                                    <strong>UX Purpose:</strong> Present item imagery, descriptions, pricing details,
+                                    and auction context so buyers can evaluate lots thoroughly before bidding.
+                                </p>
+                                <p class="cs-copy">
+                                    <strong>Interface Decisions:</strong> Grouped visual gallery, pricing/auction
+                                    details, and key actions into a clear vertical reading order.
+                                </p>
+                            </div>
+                            <figure class="cs-figure cs-split__media">
+                                <div class="cs-media cs-media--4x3">
+                                    <!-- <img class="cs-media__img" src="./assets/images/boonl/03-item-details.jpg" alt="BoOnL Item Details screen with images, pricing, and specifications" loading="lazy" /> -->
+                                    <div class="cs-placeholder" role="img"
+                                        aria-label="Item Details screenshot placeholder">
+                                        <div class="cs-mock">
+                                            <div class="cs-mock__chrome">
+                                                <span class="cs-mock__chrome-label">ITEM DETAILS &middot;
+                                                    ./assets/images/boonl/03-item-details.jpg</span>
+                                            </div>
+                                            <div class="cs-mock__compare-body" aria-hidden="true">
+                                                <span class="cs-mock__bar"></span>
+                                                <span class="cs-mock__block cs-mock__block--tall"></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <figcaption class="cs-figcaption">
+                                    <span class="cs-figcaption__index">SCREEN 03</span>
+                                    <span class="cs-figcaption__text">Item Details screen for lot inspection.</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+
+                        <!-- 4. Chat & Communication -->
+                        <div class="cs-split cs-split--reversed">
+                            <div class="cs-split__text">
+                                <span class="cs-sublabel">04 &middot; Chat &amp; Communication</span>
+                                <h3 class="cs-block__title">In-App Buyer &amp; Seller Messaging</h3>
+                                <p class="cs-copy">
+                                    <strong>UX Purpose:</strong> Let users communicate directly inside BoOnL
+                                    regarding items, auctions, and transactions.
+                                </p>
+                                <p class="cs-copy">
+                                    <strong>Interface Decisions:</strong> Designed clean message threads and input
+                                    controls aligned with the overall BoOnL visual system.
+                                </p>
+                            </div>
+                            <figure class="cs-figure cs-split__media">
+                                <div class="cs-media cs-media--4x3">
+                                    <!-- <img class="cs-media__img" src="./assets/images/boonl/04-chat.jpg" alt="BoOnL Chat and in-platform messaging screen" loading="lazy" /> -->
+                                    <div class="cs-placeholder" role="img"
+                                        aria-label="Chat and Communication screenshot placeholder">
+                                        <div class="cs-mock">
+                                            <div class="cs-mock__chrome">
+                                                <span class="cs-mock__chrome-label">CHAT &middot;
+                                                    ./assets/images/boonl/04-chat.jpg</span>
+                                            </div>
+                                            <div class="cs-mock__compare-body" aria-hidden="true">
+                                                <span class="cs-mock__bar cs-mock__bar--accent"></span>
+                                                <span class="cs-mock__block cs-mock__block--subtle"></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <figcaption class="cs-figcaption">
+                                    <span class="cs-figcaption__index">SCREEN 04</span>
+                                    <span class="cs-figcaption__text">In-platform Chat and messaging screen.</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+
+                        <!-- 5. User Profile -->
+                        <div class="cs-split">
+                            <div class="cs-split__text">
+                                <span class="cs-sublabel">05 &middot; User Profile</span>
+                                <h3 class="cs-block__title">Activity, Purchases, Won Lots &amp; Watched Items</h3>
+                                <p class="cs-copy">
+                                    <strong>UX Purpose:</strong> Give users a personalized hub to track activity,
+                                    purchases, won items, and watched listings.
+                                </p>
+                                <p class="cs-copy">
+                                    <strong>Interface Decisions:</strong> Organized personal records into scannable
+                                    sections so users can quickly check ongoing and completed items.
+                                </p>
+                            </div>
+                            <figure class="cs-figure cs-split__media">
+                                <div class="cs-media cs-media--4x3">
+                                    <!-- <img class="cs-media__img" src="./assets/images/boonl/05-user-profile.jpg" alt="BoOnL User Profile screen showing watched items, won lots, and purchases" loading="lazy" /> -->
+                                    <div class="cs-placeholder" role="img"
+                                        aria-label="User Profile screenshot placeholder">
+                                        <div class="cs-mock">
+                                            <div class="cs-mock__chrome">
+                                                <span class="cs-mock__chrome-label">USER PROFILE &middot;
+                                                    ./assets/images/boonl/05-user-profile.jpg</span>
+                                            </div>
+                                            <div class="cs-mock__compare-body" aria-hidden="true">
+                                                <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                                <span class="cs-mock__block cs-mock__block--tall"></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <figcaption class="cs-figcaption">
+                                    <span class="cs-figcaption__index">SCREEN 05</span>
+                                    <span class="cs-figcaption__text">User Profile activity and saved/won lots
+                                        view.</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+
+                        <!-- 6. Item Submission -->
+                        <div class="cs-split cs-split--reversed">
+                            <div class="cs-split__text">
+                                <span class="cs-sublabel">06 &middot; Item Submission</span>
+                                <h3 class="cs-block__title">Submitting Items for Auction</h3>
+                                <p class="cs-copy">
+                                    <strong>UX Purpose:</strong> Provide a structured, approachable flow for
+                                    sellers to submit items with images, descriptions, and contact information.
+                                </p>
+                                <p class="cs-copy">
+                                    <strong>Interface Decisions:</strong> Broke submission inputs into logical steps
+                                    and clear field groups to reduce form fatigue.
+                                </p>
+                            </div>
+                            <figure class="cs-figure cs-split__media">
+                                <div class="cs-media cs-media--4x3">
+                                    <!-- <img class="cs-media__img" src="./assets/images/boonl/06-item-submission.jpg" alt="BoOnL Item Submission flow with photos, description, and contact info" loading="lazy" /> -->
+                                    <div class="cs-placeholder" role="img"
+                                        aria-label="Item Submission screenshot placeholder">
+                                        <div class="cs-mock">
+                                            <div class="cs-mock__chrome">
+                                                <span class="cs-mock__chrome-label">ITEM SUBMISSION &middot;
+                                                    ./assets/images/boonl/06-item-submission.jpg</span>
+                                            </div>
+                                            <div class="cs-mock__compare-body" aria-hidden="true">
+                                                <span class="cs-mock__bar cs-mock__bar--accent"></span>
+                                                <span class="cs-mock__block cs-mock__block--subtle"></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <figcaption class="cs-figcaption">
+                                    <span class="cs-figcaption__index">SCREEN 06</span>
+                                    <span class="cs-figcaption__text">Item Submission flow for listing auction
+                                        items.</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+
+                        <!-- 7. Seat Reservation -->
+                        <div class="cs-split">
+                            <div class="cs-split__text">
+                                <span class="cs-sublabel">07 &middot; Seat Reservation (In-Person Auctions)</span>
+                                <h3 class="cs-block__title">Reserving Seats for Physical Events</h3>
+                                <p class="cs-copy">
+                                    <strong>UX Purpose:</strong> Enable users who want to attend physical auction
+                                    events to reserve seats smoothly from the mobile app.
+                                </p>
+                                <p class="cs-copy">
+                                    <strong>Interface Decisions:</strong> Clarified event details, availability, and
+                                    confirmation steps so physical attendance feels as seamless as online bidding.
+                                </p>
+                            </div>
+                            <figure class="cs-figure cs-split__media">
+                                <div class="cs-media cs-media--4x3">
+                                    <!-- <img class="cs-media__img" src="./assets/images/boonl/07-seat-reservation.jpg" alt="BoOnL Seat Reservation screen for attending physical auction events" loading="lazy" /> -->
+                                    <div class="cs-placeholder" role="img"
+                                        aria-label="Seat Reservation screenshot placeholder">
+                                        <div class="cs-mock">
+                                            <div class="cs-mock__chrome">
+                                                <span class="cs-mock__chrome-label">SEAT RESERVATION &middot;
+                                                    ./assets/images/boonl/07-seat-reservation.jpg</span>
+                                            </div>
+                                            <div class="cs-mock__compare-body" aria-hidden="true">
+                                                <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                                <span class="cs-mock__block cs-mock__block--accent"></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <figcaption class="cs-figcaption">
+                                    <span class="cs-figcaption__index">SCREEN 07</span>
+                                    <span class="cs-figcaption__text">Seat Reservation screen for physical auction
+                                        rooms.</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+
+                        <!-- 8. Checkout & Payment -->
+                        <div class="cs-split cs-split--reversed">
+                            <div class="cs-split__text">
+                                <span class="cs-sublabel">08 &middot; Checkout &amp; Payment</span>
+                                <h3 class="cs-block__title">Structured Purchase &amp; Payment</h3>
+                                <p class="cs-copy">
+                                    <strong>UX Purpose:</strong> Guide users through a structured, transparent purchase
+                                    and payment completion flow.
+                                </p>
+                                <p class="cs-copy">
+                                    <strong>Interface Decisions:</strong> Highlighted summary details, payment steps,
+                                    and primary confirmation actions to build confidence at checkout.
+                                </p>
+                            </div>
+                            <figure class="cs-figure cs-split__media">
+                                <div class="cs-media cs-media--4x3">
+                                    <!-- <img class="cs-media__img" src="./assets/images/boonl/08-checkout.jpg" alt="BoOnL Checkout and Payment screen" loading="lazy" /> -->
+                                    <div class="cs-placeholder" role="img"
+                                        aria-label="Checkout and Payment screenshot placeholder">
+                                        <div class="cs-mock">
+                                            <div class="cs-mock__chrome">
+                                                <span class="cs-mock__chrome-label">CHECKOUT &middot;
+                                                    ./assets/images/boonl/08-checkout.jpg</span>
+                                            </div>
+                                            <div class="cs-mock__compare-body" aria-hidden="true">
+                                                <span class="cs-mock__bar cs-mock__bar--accent"></span>
+                                                <span class="cs-mock__block cs-mock__block--tall"></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <figcaption class="cs-figcaption">
+                                    <span class="cs-figcaption__index">SCREEN 08</span>
+                                    <span class="cs-figcaption__text">Checkout &amp; Payment flow.</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 08 — USER EXPERIENCE & INTERACTION DESIGN
+                 ================================================================== -->
+            <section id="ux-interactions" class="cs-section" aria-labelledby="ux-interactions-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">08</span>
+                        <h2 id="ux-interactions-heading" class="cs-section__title">User Experience &amp; Interactions
+                        </h2>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <p class="cs-lead">
+                            Connecting discovery, live bidding, physical event reservations, messaging, item
+                            submission, and checkout into one coherent mobile experience—supported by a "How It Works"
+                            guide to orient new users.
+                        </p>
+
+                        <div class="cs-two-col">
+                            <div class="cs-block">
+                                <h3 class="cs-block__title">Navigation &amp; Onboarding ("How It Works")</h3>
+                                <p class="cs-copy">
+                                    Because hybrid auctions combine digital and physical participation, clear
+                                    onboarding and "How It Works" guidance help users understand the model early, while
+                                    consistent navigation patterns connect browsing, live rooms, messaging, and profile
+                                    views.
+                                </p>
+                            </div>
+
+                            <div class="cs-block">
+                                <h3 class="cs-block__title">Interactive Flows &amp; Prototypes</h3>
+                                <p class="cs-copy">
+                                    Interactive Figma prototypes linked live bidding interactions, item details, seat
+                                    reservations, seller chat, item submission, and checkout so each journey can be
+                                    walked through end to end.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 09 — FINAL OUTCOME
+                 ================================================================== -->
+            <section id="outcomes" class="cs-section" aria-labelledby="outcomes-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">09</span>
+                        <h2 id="outcomes-heading" class="cs-section__title">Final Outcome &amp; Reflection</h2>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <p class="cs-lead">
+                            BoOnL brings online and in-person auction workflows together in a cohesive iOS and
+                            Android UI/UX design and interactive Figma prototype.
+                        </p>
+
+                        <div class="cs-reflection-grid">
+                            <div class="cs-block">
+                                <h3 class="cs-block__title">Design Challenges &amp; Learnings</h3>
+                                <p class="cs-copy">
+                                    Designing a hybrid auction marketplace highlighted how essential clear hierarchy,
+                                    predictable navigation, and consistent components are when multiple workflows—live
+                                    bidding, seat reservations, item submission, chat, and checkout—coexist in one
+                                    mobile app.
+                                </p>
+                            </div>
+
+                            <div class="cs-block">
+                                <h3 class="cs-block__title">Why Consistency Matters</h3>
+                                <p class="cs-copy">
+                                    In high-trust transactional environments like auctions, a unified visual system and
+                                    transparent step-by-step journeys reduce uncertainty and help users move from
+                                    exploring items to participating and checking out with confidence.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+                 10 — NEXT PROJECT NAVIGATION
+                 ================================================================== -->
+            <nav id="next-project" class="cs-pager" aria-label="Case study pagination">
+                <div class="container cs-pager__container">
+                    <div class="cs-pager__top">
+                        <span class="eyebrow cs-eyebrow">CONTINUE READING</span>
+                        <a class="link cs-pager__all" href="./index.html#work">
+                            <span aria-hidden="true">&#8592;</span>
+                            <span>Back to All Projects</span>
+                        </a>
+                    </div>
+
+                    <div class="cs-pager__grid">
+                        <a class="cs-pager__card cs-pager__card--prev" href="./case-study-streamline-icons.html">
+                            <span class="cs-pager__direction">
+                                <span class="cs-pager__arrow" aria-hidden="true">&#8592;</span>
+                                <span>Previous Project</span>
+                            </span>
+                            <span class="cs-pager__name">Streamline Icons</span>
+                            <span class="cs-pager__meta">Figma Community &middot; Sep 2024</span>
+                        </a>
+
+                        <a class="cs-pager__card cs-pager__card--next" href="./index.html#work">
+                            <span class="cs-pager__direction">
+                                <span>Back to</span>
+                                <span class="cs-pager__arrow" aria-hidden="true">&#8594;</span>
+                            </span>
+                            <span class="cs-pager__name">All Selected Work</span>
+                            <span class="cs-pager__meta">5 Featured Projects</span>
+                        </a>
+                    </div>
+                </div>
+            </nav>
+        </article>
+    </main>
+
+    <!-- Minimal Global Footer -->
+    <footer id="site-footer" class="cs-footer">
+        <div class="container cs-footer__inner">
+            <div class="cs-footer__identity">
+                <p class="cs-footer__name">Charlie Mohammadi</p>
+                <p class="cs-footer__role">Product Designer &amp; Design Systems Specialist</p>
+            </div>
+
+            <div class="cs-footer__actions">
+                <a class="cs-footer__link" href="./index.html#work">All Projects</a>
+                <a class="cs-footer__link" href="./index.html#contact">Contact</a>
+                <a class="cs-footer__top" href="#site-header" data-back-to-top>
+                    <span>Back to Top</span>
+                    <span class="cs-footer__top-arrow" aria-hidden="true">&#8593;</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+</body>
+
+</html>
