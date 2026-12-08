@@ -1,0 +1,1024 @@
+<section id="design-system-showcase" class="section dss" aria-labelledby="dss-heading">
+    <div class="container dss__container">
+        <!-- Section Introduction -->
+        <header class="dss__header">
+            <div class="dss__header-main">
+                <p class="eyebrow dss__eyebrow">INSIDE THE SYSTEM</p>
+                <h2 id="dss-heading" class="dss__title">
+                    <span class="dss__title-line">Consistency begins</span>
+                    <span class="dss__title-line">with structure<span class="dss__punctuation">.</span></span>
+                </h2>
+            </div>
+
+            <p class="dss__intro">
+                A closer look at the foundations, tokens, components, and guidelines that bring a Design System
+                together.
+            </p>
+        </header>
+
+        <!-- Documentation Index -->
+        <nav class="dss__index" aria-label="Design system documentation sections">
+            <ol class="dss__index-list">
+                <li>
+                    <a class="dss__index-link" href="#dss-foundations">
+                        <span class="dss__index-num">01</span>
+                        <span>Foundations</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="dss__index-link" href="#dss-tokens">
+                        <span class="dss__index-num">02</span>
+                        <span>Design Tokens</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="dss__index-link" href="#dss-components">
+                        <span class="dss__index-num">03</span>
+                        <span>Component Library</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="dss__index-link" href="#dss-guidelines">
+                        <span class="dss__index-num">04</span>
+                        <span>Documentation &amp; Guidelines</span>
+                    </a>
+                </li>
+            </ol>
+        </nav>
+
+        <!-- ====================================================================
+         GROUP 01 — FOUNDATIONS
+         ==================================================================== -->
+        <section id="dss-foundations" class="dss-group" aria-labelledby="dss-foundations-heading">
+            <header class="dss-group__header">
+                <span class="dss-group__index">01</span>
+                <div class="dss-group__heading-wrap">
+                    <h3 id="dss-foundations-heading" class="dss-group__title">Foundations</h3>
+                    <p class="dss-group__subtitle">Core visual primitives establishing rhythm, contrast, proportion, and
+                        surface hierarchy.</p>
+                </div>
+            </header>
+
+            <div class="dss-foundations__grid">
+                <!-- 1.1 Color Palette -->
+                <article class="dss-doc-block dss-doc-block--span6">
+                    <header class="dss-doc-block__head">
+                        <h4 class="dss-doc-block__title">Color Palette</h4>
+                        <span class="dss-doc-block__meta">NEUTRALS &amp; ACCENT</span>
+                    </header>
+
+                    <div class="dss-palette">
+                        <div class="dss-swatch">
+                            <span class="dss-swatch__chip dss-swatch__chip--paper" aria-hidden="true"></span>
+                            <span class="dss-swatch__name">Paper 50</span>
+                            <span class="dss-swatch__code">#F6F4EF</span>
+                        </div>
+                        <div class="dss-swatch">
+                            <span class="dss-swatch__chip dss-swatch__chip--sand" aria-hidden="true"></span>
+                            <span class="dss-swatch__name">Sand 100</span>
+                            <span class="dss-swatch__code">#ECE9E1</span>
+                        </div>
+                        <div class="dss-swatch">
+                            <span class="dss-swatch__chip dss-swatch__chip--stone" aria-hidden="true"></span>
+                            <span class="dss-swatch__name">Stone 200</span>
+                            <span class="dss-swatch__code">#D9D5CC</span>
+                        </div>
+                        <div class="dss-swatch">
+                            <span class="dss-swatch__chip dss-swatch__chip--graphite" aria-hidden="true"></span>
+                            <span class="dss-swatch__name">Graphite 600</span>
+                            <span class="dss-swatch__code">#57554F</span>
+                        </div>
+                        <div class="dss-swatch">
+                            <span class="dss-swatch__chip dss-swatch__chip--ink" aria-hidden="true"></span>
+                            <span class="dss-swatch__name">Ink 900</span>
+                            <span class="dss-swatch__code">#141413</span>
+                        </div>
+                        <div class="dss-swatch">
+                            <span class="dss-swatch__chip dss-swatch__chip--vermilion" aria-hidden="true"></span>
+                            <span class="dss-swatch__name">Vermilion 600</span>
+                            <span class="dss-swatch__code">#9E3C24</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 1.2 Semantic Colors -->
+                <article class="dss-doc-block dss-doc-block--span6">
+                    <header class="dss-doc-block__head">
+                        <h4 class="dss-doc-block__title">Semantic Colors</h4>
+                        <span class="dss-doc-block__meta">ROLE-BASED MAPPING</span>
+                    </header>
+
+                    <ul class="dss-semantic-list">
+                        <li class="dss-semantic-row">
+                            <span class="dss-semantic-row__dot dss-semantic-row__dot--surface"
+                                aria-hidden="true"></span>
+                            <span class="dss-semantic-row__role">Surface / Canvas</span>
+                            <span class="dss-semantic-row__desc">Primary page &amp; container fill</span>
+                            <span class="dss-semantic-row__val">#F6F4EF</span>
+                        </li>
+                        <li class="dss-semantic-row">
+                            <span class="dss-semantic-row__dot dss-semantic-row__dot--text" aria-hidden="true"></span>
+                            <span class="dss-semantic-row__role">Content / Primary</span>
+                            <span class="dss-semantic-row__desc">Headlines &amp; primary copy</span>
+                            <span class="dss-semantic-row__val">#141413</span>
+                        </li>
+                        <li class="dss-semantic-row">
+                            <span class="dss-semantic-row__dot dss-semantic-row__dot--accent" aria-hidden="true"></span>
+                            <span class="dss-semantic-row__role">Interactive / Accent</span>
+                            <span class="dss-semantic-row__desc">Focus rings &amp; key states</span>
+                            <span class="dss-semantic-row__val">#9E3C24</span>
+                        </li>
+                        <li class="dss-semantic-row">
+                            <span class="dss-semantic-row__dot dss-semantic-row__dot--success"
+                                aria-hidden="true"></span>
+                            <span class="dss-semantic-row__role">Feedback / Positive</span>
+                            <span class="dss-semantic-row__desc">Verified &amp; published states</span>
+                            <span class="dss-semantic-row__val">#2D5E40</span>
+                        </li>
+                        <li class="dss-semantic-row">
+                            <span class="dss-semantic-row__dot dss-semantic-row__dot--warning"
+                                aria-hidden="true"></span>
+                            <span class="dss-semantic-row__role">Feedback / Caution</span>
+                            <span class="dss-semantic-row__desc">Pending review &amp; notices</span>
+                            <span class="dss-semantic-row__val">#8A5A12</span>
+                        </li>
+                        <li class="dss-semantic-row">
+                            <span class="dss-semantic-row__dot dss-semantic-row__dot--danger" aria-hidden="true"></span>
+                            <span class="dss-semantic-row__role">Feedback / Critical</span>
+                            <span class="dss-semantic-row__desc">Validation &amp; destructive alerts</span>
+                            <span class="dss-semantic-row__val">#9E2A24</span>
+                        </li>
+                    </ul>
+                </article>
+
+                <!-- 1.3 Typography Scale -->
+                <article class="dss-doc-block dss-doc-block--span7">
+                    <header class="dss-doc-block__head">
+                        <h4 class="dss-doc-block__title">Typography Scale</h4>
+                        <span class="dss-doc-block__meta">EDITORIAL HIERARCHY</span>
+                    </header>
+
+                    <div class="dss-type-scale">
+                        <div class="dss-type-item">
+                            <span class="dss-type-item__label">Display</span>
+                            <span class="dss-type-item__sample dss-type-item__sample--display">Systems Scale</span>
+                            <span class="dss-type-item__spec">500 &middot; 1.08 &middot; -0.03em</span>
+                        </div>
+                        <div class="dss-type-item">
+                            <span class="dss-type-item__label">Heading L</span>
+                            <span class="dss-type-item__sample dss-type-item__sample--h1">Modular Architecture</span>
+                            <span class="dss-type-item__spec">500 &middot; 1.20 &middot; -0.02em</span>
+                        </div>
+                        <div class="dss-type-item">
+                            <span class="dss-type-item__label">Heading M</span>
+                            <span class="dss-type-item__sample dss-type-item__sample--h2">Structured visual
+                                hierarchy</span>
+                            <span class="dss-type-item__spec">500 &middot; 1.25 &middot; -0.015em</span>
+                        </div>
+                        <div class="dss-type-item">
+                            <span class="dss-type-item__label">Body Base</span>
+                            <span class="dss-type-item__sample dss-type-item__sample--body">
+                                Clear line measure and comfortable vertical rhythm calibrated for documentation and
+                                product UI.
+                            </span>
+                            <span class="dss-type-item__spec">400 &middot; 1.60 &middot; 16px</span>
+                        </div>
+                        <div class="dss-type-item">
+                            <span class="dss-type-item__label">Technical Mono</span>
+                            <span class="dss-type-item__sample dss-type-item__sample--mono">TOKEN.TYPOGRAPHY.SCALE
+                                &middot; 12PX</span>
+                            <span class="dss-type-item__spec">500 &middot; 1.00 &middot; +0.12em</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 1.4 Spacing Scale -->
+                <article class="dss-doc-block dss-doc-block--span5">
+                    <header class="dss-doc-block__head">
+                        <h4 class="dss-doc-block__title">Spacing Scale</h4>
+                        <span class="dss-doc-block__meta">4PX BASE UNIT</span>
+                    </header>
+
+                    <div class="dss-spacing-list">
+                        <div class="dss-spacing-row">
+                            <span class="dss-spacing-row__token">100</span>
+                            <span class="dss-spacing-row__bar-wrap" aria-hidden="true">
+                                <span class="dss-spacing-row__bar dss-spacing-row__bar--4"></span>
+                            </span>
+                            <span class="dss-spacing-row__px">4px</span>
+                        </div>
+                        <div class="dss-spacing-row">
+                            <span class="dss-spacing-row__token">200</span>
+                            <span class="dss-spacing-row__bar-wrap" aria-hidden="true">
+                                <span class="dss-spacing-row__bar dss-spacing-row__bar--8"></span>
+                            </span>
+                            <span class="dss-spacing-row__px">8px</span>
+                        </div>
+                        <div class="dss-spacing-row">
+                            <span class="dss-spacing-row__token">300</span>
+                            <span class="dss-spacing-row__bar-wrap" aria-hidden="true">
+                                <span class="dss-spacing-row__bar dss-spacing-row__bar--12"></span>
+                            </span>
+                            <span class="dss-spacing-row__px">12px</span>
+                        </div>
+                        <div class="dss-spacing-row">
+                            <span class="dss-spacing-row__token">400</span>
+                            <span class="dss-spacing-row__bar-wrap" aria-hidden="true">
+                                <span class="dss-spacing-row__bar dss-spacing-row__bar--16"></span>
+                            </span>
+                            <span class="dss-spacing-row__px">16px</span>
+                        </div>
+                        <div class="dss-spacing-row">
+                            <span class="dss-spacing-row__token">600</span>
+                            <span class="dss-spacing-row__bar-wrap" aria-hidden="true">
+                                <span class="dss-spacing-row__bar dss-spacing-row__bar--24"></span>
+                            </span>
+                            <span class="dss-spacing-row__px">24px</span>
+                        </div>
+                        <div class="dss-spacing-row">
+                            <span class="dss-spacing-row__token">800</span>
+                            <span class="dss-spacing-row__bar-wrap" aria-hidden="true">
+                                <span class="dss-spacing-row__bar dss-spacing-row__bar--32"></span>
+                            </span>
+                            <span class="dss-spacing-row__px">32px</span>
+                        </div>
+                        <div class="dss-spacing-row">
+                            <span class="dss-spacing-row__token">1200</span>
+                            <span class="dss-spacing-row__bar-wrap" aria-hidden="true">
+                                <span class="dss-spacing-row__bar dss-spacing-row__bar--48"></span>
+                            </span>
+                            <span class="dss-spacing-row__px">48px</span>
+                        </div>
+                        <div class="dss-spacing-row">
+                            <span class="dss-spacing-row__token">1600</span>
+                            <span class="dss-spacing-row__bar-wrap" aria-hidden="true">
+                                <span class="dss-spacing-row__bar dss-spacing-row__bar--64"></span>
+                            </span>
+                            <span class="dss-spacing-row__px">64px</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 1.5 Grid System -->
+                <article class="dss-doc-block dss-doc-block--span4">
+                    <header class="dss-doc-block__head">
+                        <h4 class="dss-doc-block__title">Grid System</h4>
+                        <span class="dss-doc-block__meta">12 / 8 / 4 COLUMNS</span>
+                    </header>
+
+                    <div class="dss-grid-demo" aria-hidden="true">
+                        <div class="dss-grid-demo__tracks">
+                            <span></span><span></span><span></span><span></span>
+                            <span></span><span></span><span></span><span></span>
+                            <span></span><span></span><span></span><span></span>
+                        </div>
+                        <div class="dss-grid-demo__rows">
+                            <span class="dss-grid-demo__span dss-grid-demo__span--12">12 COL &middot; FULL</span>
+                            <span class="dss-grid-demo__span dss-grid-demo__span--4">4 COL</span>
+                            <span class="dss-grid-demo__span dss-grid-demo__span--8">8 COL</span>
+                            <span class="dss-grid-demo__span dss-grid-demo__span--6">6 COL</span>
+                            <span class="dss-grid-demo__span dss-grid-demo__span--6">6 COL</span>
+                        </div>
+                    </div>
+
+                    <div class="dss-spec-strip">
+                        <span>Desktop: 12 col / 24px gutter</span>
+                        <span>Max width: 1200px</span>
+                    </div>
+                </article>
+
+                <!-- 1.6 Border Radius -->
+                <article class="dss-doc-block dss-doc-block--span4">
+                    <header class="dss-doc-block__head">
+                        <h4 class="dss-doc-block__title">Border Radius</h4>
+                        <span class="dss-doc-block__meta">RESTRAINED GEOMETRY</span>
+                    </header>
+
+                    <div class="dss-radius-grid">
+                        <div class="dss-radius-item">
+                            <span class="dss-radius-item__box dss-radius-item__box--none" aria-hidden="true"></span>
+                            <span class="dss-radius-item__label">None</span>
+                            <span class="dss-radius-item__val">0px</span>
+                        </div>
+                        <div class="dss-radius-item">
+                            <span class="dss-radius-item__box dss-radius-item__box--xs" aria-hidden="true"></span>
+                            <span class="dss-radius-item__label">XS</span>
+                            <span class="dss-radius-item__val">2px</span>
+                        </div>
+                        <div class="dss-radius-item">
+                            <span class="dss-radius-item__box dss-radius-item__box--sm" aria-hidden="true"></span>
+                            <span class="dss-radius-item__label">Small</span>
+                            <span class="dss-radius-item__val">4px</span>
+                        </div>
+                        <div class="dss-radius-item">
+                            <span class="dss-radius-item__box dss-radius-item__box--md" aria-hidden="true"></span>
+                            <span class="dss-radius-item__label">Medium</span>
+                            <span class="dss-radius-item__val">6px</span>
+                        </div>
+                        <div class="dss-radius-item">
+                            <span class="dss-radius-item__box dss-radius-item__box--pill" aria-hidden="true"></span>
+                            <span class="dss-radius-item__label">Pill</span>
+                            <span class="dss-radius-item__val">9999px</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 1.7 Shadows & Elevation -->
+                <article class="dss-doc-block dss-doc-block--span4">
+                    <header class="dss-doc-block__head">
+                        <h4 class="dss-doc-block__title">Shadows &amp; Elevation</h4>
+                        <span class="dss-doc-block__meta">SURFACE DEPTH</span>
+                    </header>
+
+                    <div class="dss-elevation-grid">
+                        <div class="dss-elev-card dss-elev-card--0">
+                            <span class="dss-elev-card__level">Level 0</span>
+                            <span class="dss-elev-card__meta">Flat &middot; 1px border</span>
+                        </div>
+                        <div class="dss-elev-card dss-elev-card--1">
+                            <span class="dss-elev-card__level">Level 1</span>
+                            <span class="dss-elev-card__meta">Subtle &middot; 0 1px 2px</span>
+                        </div>
+                        <div class="dss-elev-card dss-elev-card--2">
+                            <span class="dss-elev-card__level">Level 2</span>
+                            <span class="dss-elev-card__meta">Raised &middot; 0 4px 12px</span>
+                        </div>
+                        <div class="dss-elev-card dss-elev-card--3">
+                            <span class="dss-elev-card__level">Level 3</span>
+                            <span class="dss-elev-card__meta">Overlay &middot; 0 12px 28px</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ====================================================================
+         GROUP 02 — DESIGN TOKENS
+         ==================================================================== -->
+        <section id="dss-tokens" class="dss-group" aria-labelledby="dss-tokens-heading">
+            <header class="dss-group__header">
+                <span class="dss-group__index">02</span>
+                <div class="dss-group__heading-wrap">
+                    <h3 id="dss-tokens-heading" class="dss-group__title">Design Tokens</h3>
+                    <p class="dss-group__subtitle">Illustrative naming conventions and three-tier token hierarchy
+                        connecting raw values to semantic interface decisions.</p>
+                </div>
+            </header>
+
+            <!-- Three-Tier Architecture Flow -->
+            <div class="dss-token-flow" aria-label="Illustrative three-tier token resolution flow">
+                <div class="dss-token-tier">
+                    <span class="dss-token-tier__step">TIER 01 &middot; PRIMITIVE</span>
+                    <code class="dss-token-tier__code">neutral.900</code>
+                    <span class="dss-token-tier__note">Raw scale value (#141413)</span>
+                </div>
+                <span class="dss-token-flow__arrow" aria-hidden="true">&#8594;</span>
+                <div class="dss-token-tier">
+                    <span class="dss-token-tier__step">TIER 02 &middot; SEMANTIC</span>
+                    <code class="dss-token-tier__code">color.text.primary</code>
+                    <span class="dss-token-tier__note">Intent-based alias ({neutral.900})</span>
+                </div>
+                <span class="dss-token-flow__arrow" aria-hidden="true">&#8594;</span>
+                <div class="dss-token-tier">
+                    <span class="dss-token-tier__step">TIER 03 &middot; COMPONENT</span>
+                    <code class="dss-token-tier__code">button.primary.background</code>
+                    <span class="dss-token-tier__note">Scoped control mapping</span>
+                </div>
+            </div>
+
+            <!-- Illustrative Token Reference Table -->
+            <div class="dss-token-table-wrap">
+                <table class="dss-token-table">
+                    <caption class="dss-token-table__caption">
+                        Illustrative Design Token Specification (Example Values)
+                    </caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Token Name</th>
+                            <th scope="col">Category</th>
+                            <th scope="col">Illustrative Value</th>
+                            <th scope="col">Sample</th>
+                            <th scope="col">Intended Role</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td data-label="Token Name"><code class="dss-code">color.text.primary</code></td>
+                            <td data-label="Category"><span class="dss-tier-tag">Semantic</span></td>
+                            <td data-label="Illustrative Value"><code class="dss-code-muted">#141413</code></td>
+                            <td data-label="Sample"><span class="dss-token-dot dss-token-dot--ink"
+                                    aria-hidden="true"></span></td>
+                            <td data-label="Intended Role">Primary headings, labels, and body copy</td>
+                        </tr>
+                        <tr>
+                            <td data-label="Token Name"><code class="dss-code">color.background.surface</code></td>
+                            <td data-label="Category"><span class="dss-tier-tag">Semantic</span></td>
+                            <td data-label="Illustrative Value"><code class="dss-code-muted">#F6F4EF</code></td>
+                            <td data-label="Sample"><span class="dss-token-dot dss-token-dot--surface"
+                                    aria-hidden="true"></span></td>
+                            <td data-label="Intended Role">Default page canvas and primary card background</td>
+                        </tr>
+                        <tr>
+                            <td data-label="Token Name"><code class="dss-code">color.border.default</code></td>
+                            <td data-label="Category"><span class="dss-tier-tag">Semantic</span></td>
+                            <td data-label="Illustrative Value"><code class="dss-code-muted">#D9D5CC</code></td>
+                            <td data-label="Sample"><span class="dss-token-dot dss-token-dot--border"
+                                    aria-hidden="true"></span></td>
+                            <td data-label="Intended Role">Hairline structural dividers and input outlines</td>
+                        </tr>
+                        <tr>
+                            <td data-label="Token Name"><code class="dss-code">spacing.100</code></td>
+                            <td data-label="Category"><span class="dss-tier-tag">Primitive</span></td>
+                            <td data-label="Illustrative Value"><code class="dss-code-muted">0.25rem (4px)</code></td>
+                            <td data-label="Sample"><span class="dss-token-bar dss-token-bar--100"
+                                    aria-hidden="true"></span></td>
+                            <td data-label="Intended Role">Micro gaps between icons, labels, and badges</td>
+                        </tr>
+                        <tr>
+                            <td data-label="Token Name"><code class="dss-code">spacing.200</code></td>
+                            <td data-label="Category"><span class="dss-tier-tag">Primitive</span></td>
+                            <td data-label="Illustrative Value"><code class="dss-code-muted">0.5rem (8px)</code></td>
+                            <td data-label="Sample"><span class="dss-token-bar dss-token-bar--200"
+                                    aria-hidden="true"></span></td>
+                            <td data-label="Intended Role">Compact control padding and tight list intervals</td>
+                        </tr>
+                        <tr>
+                            <td data-label="Token Name"><code class="dss-code">radius.medium</code></td>
+                            <td data-label="Category"><span class="dss-tier-tag">Primitive</span></td>
+                            <td data-label="Illustrative Value"><code class="dss-code-muted">6px</code></td>
+                            <td data-label="Sample"><span class="dss-token-radius" aria-hidden="true"></span></td>
+                            <td data-label="Intended Role">Elevated surfaces, popovers, and modal frames</td>
+                        </tr>
+                        <tr>
+                            <td data-label="Token Name"><code class="dss-code">typography.heading.large</code></td>
+                            <td data-label="Category"><span class="dss-tier-tag">Composite</span></td>
+                            <td data-label="Illustrative Value"><code class="dss-code-muted">40px / 1.2 / 500</code>
+                            </td>
+                            <td data-label="Sample"><span class="dss-token-type" aria-hidden="true">Aa</span></td>
+                            <td data-label="Intended Role">Major section titles and editorial feature headers</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- ====================================================================
+         GROUP 03 — COMPONENT LIBRARY
+         ==================================================================== -->
+        <section id="dss-components" class="dss-group" aria-labelledby="dss-components-heading">
+            <header class="dss-group__header">
+                <span class="dss-group__index">03</span>
+                <div class="dss-group__heading-wrap">
+                    <h3 id="dss-components-heading" class="dss-group__title">Component Library</h3>
+                    <p class="dss-group__subtitle">Reusable UI primitives demonstrating explicit state anatomy alongside
+                        live native HTML controls.</p>
+                </div>
+            </header>
+
+            <div class="dss-components__stack">
+                <!-- 3.1 Buttons State Specimen -->
+                <article class="dss-doc-block">
+                    <header class="dss-doc-block__head">
+                        <h4 class="dss-doc-block__title">Buttons &amp; State Matrix</h4>
+                        <span class="dss-doc-block__meta">DEFAULT &middot; HOVER &middot; FOCUS &middot; SELECTED
+                            &middot; DISABLED</span>
+                    </header>
+
+                    <div class="dss-btn-matrix" role="region" aria-label="Button visual state specifications">
+                        <div class="dss-btn-matrix__head" aria-hidden="true">
+                            <span>Variant</span>
+                            <span>Default</span>
+                            <span>Hover</span>
+                            <span>Focus</span>
+                            <span>Selected</span>
+                            <span>Disabled</span>
+                        </div>
+
+                        <div class="dss-btn-matrix__row">
+                            <span class="dss-btn-matrix__label">Primary</span>
+                            <div class="dss-btn-matrix__cells">
+                                <div class="dss-btn-cell">
+                                    <span class="dss-btn-cell__tag">Default</span>
+                                    <span class="dss-spec-btn dss-spec-btn--primary">Publish</span>
+                                </div>
+                                <div class="dss-btn-cell">
+                                    <span class="dss-btn-cell__tag">Hover</span>
+                                    <span class="dss-spec-btn dss-spec-btn--primary dss-spec-btn--hover">Publish</span>
+                                </div>
+                                <div class="dss-btn-cell">
+                                    <span class="dss-btn-cell__tag">Focus</span>
+                                    <span class="dss-spec-btn dss-spec-btn--primary dss-spec-btn--focus">Publish</span>
+                                </div>
+                                <div class="dss-btn-cell">
+                                    <span class="dss-btn-cell__tag">Selected</span>
+                                    <span
+                                        class="dss-spec-btn dss-spec-btn--primary dss-spec-btn--selected">Published</span>
+                                </div>
+                                <div class="dss-btn-cell">
+                                    <span class="dss-btn-cell__tag">Disabled</span>
+                                    <span
+                                        class="dss-spec-btn dss-spec-btn--primary dss-spec-btn--disabled">Publish</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dss-btn-matrix__row">
+                            <span class="dss-btn-matrix__label">Secondary</span>
+                            <div class="dss-btn-matrix__cells">
+                                <div class="dss-btn-cell">
+                                    <span class="dss-btn-cell__tag">Default</span>
+                                    <span class="dss-spec-btn dss-spec-btn--secondary">Inspect</span>
+                                </div>
+                                <div class="dss-btn-cell">
+                                    <span class="dss-btn-cell__tag">Hover</span>
+                                    <span
+                                        class="dss-spec-btn dss-spec-btn--secondary dss-spec-btn--hover">Inspect</span>
+                                </div>
+                                <div class="dss-btn-cell">
+                                    <span class="dss-btn-cell__tag">Focus</span>
+                                    <span
+                                        class="dss-spec-btn dss-spec-btn--secondary dss-spec-btn--focus">Inspect</span>
+                                </div>
+                                <div class="dss-btn-cell">
+                                    <span class="dss-btn-cell__tag">Selected</span>
+                                    <span
+                                        class="dss-spec-btn dss-spec-btn--secondary dss-spec-btn--selected">Inspecting</span>
+                                </div>
+                                <div class="dss-btn-cell">
+                                    <span class="dss-btn-cell__tag">Disabled</span>
+                                    <span
+                                        class="dss-spec-btn dss-spec-btn--secondary dss-spec-btn--disabled">Inspect</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dss-btn-matrix__row">
+                            <span class="dss-btn-matrix__label">Ghost</span>
+                            <div class="dss-btn-matrix__cells">
+                                <div class="dss-btn-cell">
+                                    <span class="dss-btn-cell__tag">Default</span>
+                                    <span class="dss-spec-btn dss-spec-btn--ghost">Cancel</span>
+                                </div>
+                                <div class="dss-btn-cell">
+                                    <span class="dss-btn-cell__tag">Hover</span>
+                                    <span class="dss-spec-btn dss-spec-btn--ghost dss-spec-btn--hover">Cancel</span>
+                                </div>
+                                <div class="dss-btn-cell">
+                                    <span class="dss-btn-cell__tag">Focus</span>
+                                    <span class="dss-spec-btn dss-spec-btn--ghost dss-spec-btn--focus">Cancel</span>
+                                </div>
+                                <div class="dss-btn-cell">
+                                    <span class="dss-btn-cell__tag">Selected</span>
+                                    <span class="dss-spec-btn dss-spec-btn--ghost dss-spec-btn--selected">Active</span>
+                                </div>
+                                <div class="dss-btn-cell">
+                                    <span class="dss-btn-cell__tag">Disabled</span>
+                                    <span class="dss-spec-btn dss-spec-btn--ghost dss-spec-btn--disabled">Cancel</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p class="dss-doc-note">
+                        Static state reference displayed for documentation clarity. Live interactive buttons and form
+                        controls appear below.
+                    </p>
+                </article>
+
+                <!-- 3.2 Native Interactive Form Controls (Inputs, Dropdowns, Checkboxes, Radios) -->
+                <form class="dss-controls-form" aria-label="Interactive component controls sandbox">
+                    <div class="dss-components__grid">
+                        <!-- Text Inputs & Dropdowns -->
+                        <article class="dss-doc-block">
+                            <header class="dss-doc-block__head">
+                                <h4 class="dss-doc-block__title">Text Inputs &amp; Dropdowns</h4>
+                                <span class="dss-doc-block__meta">LIVE NATIVE CONTROLS</span>
+                            </header>
+
+                            <div class="dss-form-stack">
+                                <div class="dss-input-group">
+                                    <label class="dss-label" for="dss-input-default">
+                                        <span>Component Identifier</span>
+                                        <span class="dss-state-hint">Interactive</span>
+                                    </label>
+                                    <input id="dss-input-default" class="dss-input" type="text"
+                                        placeholder="e.g. surface-card-v2" autocomplete="off" />
+                                    <span class="dss-helper">Hover or focus to inspect live border and focus ring
+                                        states.</span>
+                                </div>
+
+                                <div class="dss-input-group">
+                                    <label class="dss-label" for="dss-input-disabled">
+                                        <span>Locked Token Key</span>
+                                        <span class="dss-state-hint">Disabled</span>
+                                    </label>
+                                    <input id="dss-input-disabled" class="dss-input" type="text"
+                                        value="color.background.surface" disabled />
+                                </div>
+
+                                <div class="dss-input-group">
+                                    <label class="dss-label" for="dss-select-default">
+                                        <span>Density Mode</span>
+                                        <span class="dss-state-hint">Dropdown</span>
+                                    </label>
+                                    <div class="dss-select-wrap">
+                                        <select id="dss-select-default" class="dss-select">
+                                            <option value="comfortable" selected>Comfortable (Default)</option>
+                                            <option value="compact">Compact (Data Tables)</option>
+                                            <option value="editorial">Editorial (Long-Form)</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div class="dss-input-group">
+                                    <label class="dss-label" for="dss-select-disabled">
+                                        <span>Theme Scope</span>
+                                        <span class="dss-state-hint">Disabled</span>
+                                    </label>
+                                    <div class="dss-select-wrap dss-select-wrap--disabled">
+                                        <select id="dss-select-disabled" class="dss-select" disabled>
+                                            <option value="light" selected>Editorial Light (Locked)</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Checkboxes & Radio Buttons -->
+                        <article class="dss-doc-block">
+                            <header class="dss-doc-block__head">
+                                <h4 class="dss-doc-block__title">Checkboxes &amp; Radio Buttons</h4>
+                                <span class="dss-doc-block__meta">SELECTED &middot; DEFAULT &middot; DISABLED</span>
+                            </header>
+
+                            <div class="dss-selection-grid">
+                                <fieldset class="dss-fieldset">
+                                    <legend class="dss-legend">Checkboxes</legend>
+                                    <label class="dss-check-option">
+                                        <input class="dss-check-input" type="checkbox" checked />
+                                        <span class="dss-check-text">Selected &mdash; Enforce contrast tokens</span>
+                                    </label>
+                                    <label class="dss-check-option">
+                                        <input class="dss-check-input" type="checkbox" />
+                                        <span class="dss-check-text">Default &mdash; Show spacing guides</span>
+                                    </label>
+                                    <label class="dss-check-option dss-check-option--disabled">
+                                        <input class="dss-check-input" type="checkbox" checked disabled />
+                                        <span class="dss-check-text">Disabled &mdash; Preserve focus outline</span>
+                                    </label>
+                                </fieldset>
+
+                                <fieldset class="dss-fieldset">
+                                    <legend class="dss-legend">Radio Buttons</legend>
+                                    <label class="dss-radio-option">
+                                        <input class="dss-radio-input" type="radio" name="dss-grid-mode" value="fluid"
+                                            checked />
+                                        <span class="dss-radio-text">Selected &mdash; Fluid 12-column grid</span>
+                                    </label>
+                                    <label class="dss-radio-option">
+                                        <input class="dss-radio-input" type="radio" name="dss-grid-mode"
+                                            value="fixed" />
+                                        <span class="dss-radio-text">Default &mdash; Fixed reading measure</span>
+                                    </label>
+                                    <label class="dss-radio-option dss-radio-option--disabled">
+                                        <input class="dss-radio-input" type="radio" name="dss-grid-mode" value="legacy"
+                                            disabled />
+                                        <span class="dss-radio-text">Disabled &mdash; Legacy breakpoints</span>
+                                    </label>
+                                </fieldset>
+                            </div>
+
+                            <div class="dss-form-footer">
+                                <span class="dss-form-footer__note">Changes stay local to this specimen.</span>
+                                <button type="reset" class="btn btn--secondary btn--sm">Reset Controls</button>
+                            </div>
+                        </article>
+                    </div>
+                </form>
+
+                <!-- 3.3 Tabs & Badges -->
+                <div class="dss-components__grid">
+                    <!-- Pure CSS Interactive Tabs -->
+                    <article class="dss-doc-block">
+                        <header class="dss-doc-block__head">
+                            <h4 class="dss-doc-block__title">Tabs</h4>
+                            <span class="dss-doc-block__meta">CSS-DRIVEN SELECTION</span>
+                        </header>
+
+                        <div class="dss-tabs">
+                            <input class="sr-only dss-tabs__input dss-tabs__input--1" type="radio"
+                                name="dss-tab-specimen" id="dss-tab-1" checked />
+                            <input class="sr-only dss-tabs__input dss-tabs__input--2" type="radio"
+                                name="dss-tab-specimen" id="dss-tab-2" />
+                            <input class="sr-only dss-tabs__input dss-tabs__input--3" type="radio"
+                                name="dss-tab-specimen" id="dss-tab-3" />
+                            <input class="sr-only dss-tabs__input dss-tabs__input--4" type="radio"
+                                name="dss-tab-specimen" id="dss-tab-4" disabled />
+
+                            <div class="dss-tabs__list">
+                                <label class="dss-tabs__trigger dss-tabs__trigger--1" for="dss-tab-1">Overview</label>
+                                <label class="dss-tabs__trigger dss-tabs__trigger--2" for="dss-tab-2">States</label>
+                                <label class="dss-tabs__trigger dss-tabs__trigger--3" for="dss-tab-3">Behavior</label>
+                                <label class="dss-tabs__trigger dss-tabs__trigger--4" for="dss-tab-4">Disabled</label>
+                            </div>
+
+                            <div class="dss-tabs__panels">
+                                <div class="dss-tabs__panel dss-tabs__panel--1">
+                                    <p class="dss-tabs__panel-title">Overview Panel</p>
+                                    <p class="dss-tabs__panel-copy">
+                                        Tabs organize parallel views within a single context without forcing full page
+                                        navigation. Click or use arrow keys to switch panels.
+                                    </p>
+                                </div>
+                                <div class="dss-tabs__panel dss-tabs__panel--2">
+                                    <p class="dss-tabs__panel-title">State Anatomy</p>
+                                    <p class="dss-tabs__panel-copy">
+                                        Active tabs combine high-contrast ink typography with a 2px accent indicator
+                                        rule; disabled tabs remain visible but non-interactive.
+                                    </p>
+                                </div>
+                                <div class="dss-tabs__panel dss-tabs__panel--3">
+                                    <p class="dss-tabs__panel-title">Keyboard &amp; Focus Behavior</p>
+                                    <p class="dss-tabs__panel-copy">
+                                        Native radio inputs provide built-in arrow-key traversal and predictable focus
+                                        visibility with zero external JavaScript.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Badges -->
+                    <article class="dss-doc-block">
+                        <header class="dss-doc-block__head">
+                            <h4 class="dss-doc-block__title">Badges</h4>
+                            <span class="dss-doc-block__meta">STATUS &amp; METADATA</span>
+                        </header>
+
+                        <div class="dss-badges-wrap">
+                            <div class="dss-badges-group">
+                                <span class="dss-badges-group__label">Semantic Variants</span>
+                                <div class="dss-badges-row">
+                                    <span class="dss-badge dss-badge--default">Default</span>
+                                    <span class="dss-badge dss-badge--selected">Selected</span>
+                                    <span class="dss-badge dss-badge--accent">Updated</span>
+                                    <span class="dss-badge dss-badge--outline">Version 2.0</span>
+                                    <span class="dss-badge dss-badge--disabled">Disabled</span>
+                                </div>
+                            </div>
+
+                            <div class="dss-badges-group">
+                                <span class="dss-badges-group__label">Status Indicators</span>
+                                <div class="dss-badges-row">
+                                    <span class="dss-badge dss-badge--status dss-badge--positive">
+                                        <span class="dss-badge__dot" aria-hidden="true"></span>
+                                        <span>Stable</span>
+                                    </span>
+                                    <span class="dss-badge dss-badge--status dss-badge--caution">
+                                        <span class="dss-badge__dot" aria-hidden="true"></span>
+                                        <span>In Review</span>
+                                    </span>
+                                    <span class="dss-badge dss-badge--status dss-badge--critical">
+                                        <span class="dss-badge__dot" aria-hidden="true"></span>
+                                        <span>Deprecated</span>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- 3.4 Cards -->
+                <article class="dss-doc-block">
+                    <header class="dss-doc-block__head">
+                        <h4 class="dss-doc-block__title">Cards</h4>
+                        <span class="dss-doc-block__meta">INTERACTIVE &middot; SELECTED &middot; DISABLED</span>
+                    </header>
+
+                    <div class="dss-cards-row">
+                        <!-- Interactive Default / Hover / Focus Card -->
+                        <div class="dss-sample-card dss-sample-card--interactive">
+                            <div class="dss-sample-card__top">
+                                <span class="dss-badge dss-badge--default">Default / Hover</span>
+                                <span class="dss-sample-card__code">SPEC 01</span>
+                            </div>
+                            <h5 class="dss-sample-card__title">Documentation Pattern Card</h5>
+                            <p class="dss-sample-card__copy">
+                                Interactive card container with hairline border transition on hover and accessible focus
+                                ring via its primary link.
+                            </p>
+                            <a class="dss-sample-card__link" href="#dss-guidelines">
+                                <span>Read Guidelines</span>
+                                <span class="dss-sample-card__arrow" aria-hidden="true">&#8594;</span>
+                            </a>
+                        </div>
+
+                        <!-- Selected Card State -->
+                        <div class="dss-sample-card dss-sample-card--selected">
+                            <div class="dss-sample-card__top">
+                                <span class="dss-badge dss-badge--selected">Selected</span>
+                                <span class="dss-sample-card__code">SPEC 02</span>
+                            </div>
+                            <h5 class="dss-sample-card__title">Selected Configuration Card</h5>
+                            <p class="dss-sample-card__copy">
+                                Strong ink boundary and accent top rule clearly communicate an active selection without
+                                relying on heavy drop shadows.
+                            </p>
+                            <span class="dss-sample-card__meta">Active selection state</span>
+                        </div>
+
+                        <!-- Disabled Card State -->
+                        <div class="dss-sample-card dss-sample-card--disabled" aria-disabled="true">
+                            <div class="dss-sample-card__top">
+                                <span class="dss-badge dss-badge--disabled">Disabled</span>
+                                <span class="dss-sample-card__code">SPEC 03</span>
+                            </div>
+                            <h5 class="dss-sample-card__title">Unavailable Module Card</h5>
+                            <p class="dss-sample-card__copy">
+                                Reduced contrast and muted surface indicate unavailable content while preserving layout
+                                grid alignment.
+                            </p>
+                            <span class="dss-sample-card__meta">Locked state</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ====================================================================
+         GROUP 04 — DOCUMENTATION & GUIDELINES
+         ==================================================================== -->
+        <section id="dss-guidelines" class="dss-group" aria-labelledby="dss-guidelines-heading">
+            <header class="dss-group__header">
+                <span class="dss-group__index">04</span>
+                <div class="dss-group__heading-wrap">
+                    <h3 id="dss-guidelines-heading" class="dss-group__title">Documentation &amp; Guidelines</h3>
+                    <p class="dss-group__subtitle">Structural anatomy, practical usage standards, accessibility
+                        baselines, and responsive behavior.</p>
+                </div>
+            </header>
+
+            <div class="dss-guidelines__layout">
+                <!-- 4.1 Component Anatomy -->
+                <article class="dss-doc-block dss-doc-block--span6">
+                    <header class="dss-doc-block__head">
+                        <h4 class="dss-doc-block__title">Component Anatomy</h4>
+                        <span class="dss-doc-block__meta">FORM FIELD SPEC</span>
+                    </header>
+
+                    <div class="dss-anatomy">
+                        <div class="dss-anatomy__stage" aria-hidden="true">
+                            <div class="dss-anatomy__row dss-anatomy__row--head">
+                                <span class="dss-anatomy__callout">1</span>
+                                <span class="dss-anatomy__label">Field Label</span>
+                                <span class="dss-anatomy__optional">Required</span>
+                                <span class="dss-anatomy__callout">2</span>
+                            </div>
+                            <div class="dss-anatomy__field">
+                                <span class="dss-anatomy__value">color.text.primary</span>
+                                <span class="dss-anatomy__callout">3</span>
+                            </div>
+                            <div class="dss-anatomy__row dss-anatomy__row--foot">
+                                <span class="dss-anatomy__callout">4</span>
+                                <span class="dss-anatomy__helper">Helper text or inline validation message.</span>
+                            </div>
+                        </div>
+
+                        <ol class="dss-anatomy__legend">
+                            <li><strong>Label:</strong> Persistent, concise noun phrase explicitly linked via
+                                <code>for</code> and <code>id</code>.</li>
+                            <li><strong>Requirement Indicator:</strong> Secondary metadata aligned to the trailing edge.
+                            </li>
+                            <li><strong>Input Container:</strong> Minimum 40px height, 1px hairline border, 2px focus
+                                outline.</li>
+                            <li><strong>Helper / Error Copy:</strong> Concise guidance bound to the input for screen
+                                readers.</li>
+                        </ol>
+                    </div>
+                </article>
+
+                <!-- 4.2 Do's and Don'ts -->
+                <article class="dss-doc-block dss-doc-block--span6">
+                    <header class="dss-doc-block__head">
+                        <h4 class="dss-doc-block__title">Do&rsquo;s &amp; Don&rsquo;ts</h4>
+                        <span class="dss-doc-block__meta">ACTION HIERARCHY</span>
+                    </header>
+
+                    <div class="dss-dodont-grid">
+                        <div class="dss-dodont dss-dodont--do">
+                            <div class="dss-dodont__head">
+                                <span class="dss-dodont__badge dss-dodont__badge--do">Do</span>
+                                <span class="dss-dodont__rule">One primary action per group</span>
+                            </div>
+                            <div class="dss-dodont__preview" aria-hidden="true">
+                                <span class="dss-spec-btn dss-spec-btn--primary">Save Changes</span>
+                                <span class="dss-spec-btn dss-spec-btn--secondary">Cancel</span>
+                            </div>
+                            <p class="dss-dodont__copy">
+                                Pair a single primary action with a secondary or ghost control so the intended path
+                                stays unmistakable.
+                            </p>
+                        </div>
+
+                        <div class="dss-dodont dss-dodont--dont">
+                            <div class="dss-dodont__head">
+                                <span class="dss-dodont__badge dss-dodont__badge--dont">Don&rsquo;t</span>
+                                <span class="dss-dodont__rule">Compete with equal emphasis</span>
+                            </div>
+                            <div class="dss-dodont__preview" aria-hidden="true">
+                                <span class="dss-spec-btn dss-spec-btn--primary">Save Changes</span>
+                                <span class="dss-spec-btn dss-spec-btn--primary">Cancel</span>
+                            </div>
+                            <p class="dss-dodont__copy">
+                                Avoid placing multiple primary-filled buttons side by side, which dilutes visual
+                                hierarchy and increases hesitation.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 4.3 Expandable Guidelines Accordion (Native HTML <details>) -->
+                <article class="dss-doc-block dss-doc-block--span12">
+                    <header class="dss-doc-block__head">
+                        <h4 class="dss-doc-block__title">System Standards &amp; Behavioral Specifications</h4>
+                        <span class="dss-doc-block__meta">EXPANDABLE REFERENCE</span>
+                    </header>
+
+                    <div class="dss-accordion">
+                        <details class="dss-details" open>
+                            <summary class="dss-details__summary">
+                                <span class="dss-details__index">01</span>
+                                <span class="dss-details__title">Usage Guidelines</span>
+                                <span class="dss-details__icon" aria-hidden="true"></span>
+                            </summary>
+                            <div class="dss-details__body">
+                                <ul class="dss-rule-list">
+                                    <li>Consume semantic tokens rather than raw hex values so surfaces and states adapt
+                                        consistently.</li>
+                                    <li>Use structural hairline borders and spacing before introducing elevation
+                                        shadows.</li>
+                                    <li>Reserve the brand accent color for focus indicators, active states, and
+                                        high-priority interactive cues.</li>
+                                </ul>
+                            </div>
+                        </details>
+
+                        <details class="dss-details">
+                            <summary class="dss-details__summary">
+                                <span class="dss-details__index">02</span>
+                                <span class="dss-details__title">Accessibility Considerations</span>
+                                <span class="dss-details__icon" aria-hidden="true"></span>
+                            </summary>
+                            <div class="dss-details__body">
+                                <ul class="dss-rule-list">
+                                    <li>Maintain a minimum 4.5:1 text contrast ratio (WCAG AA) for body copy and 3:1 for
+                                        large display type and UI borders.</li>
+                                    <li>Preserve visible <code>:focus-visible</code> outlines across all
+                                        keyboard-reachable controls and never communicate state by color alone.</li>
+                                    <li>Respect <code>prefers-reduced-motion</code> and favor native HTML elements
+                                        before adding custom ARIA patterns.</li>
+                                </ul>
+                            </div>
+                        </details>
+
+                        <details class="dss-details">
+                            <summary class="dss-details__summary">
+                                <span class="dss-details__index">03</span>
+                                <span class="dss-details__title">Component Behavior</span>
+                                <span class="dss-details__icon" aria-hidden="true"></span>
+                            </summary>
+                            <div class="dss-details__body">
+                                <ul class="dss-rule-list">
+                                    <li>Every interactive primitive defines five predictable states: default, hover,
+                                        focus-visible, selected/active, and disabled.</li>
+                                    <li>State transitions stay crisp (150ms&ndash;240ms) and avoid layout shift when
+                                        borders, focus outlines, or labels change.</li>
+                                    <li>Disabled elements remain readable in context without trapping keyboard focus or
+                                        implying broken navigation.</li>
+                                </ul>
+                            </div>
+                        </details>
+
+                        <details class="dss-details">
+                            <summary class="dss-details__summary">
+                                <span class="dss-details__index">04</span>
+                                <span class="dss-details__title">Responsive Behavior</span>
+                                <span class="dss-details__icon" aria-hidden="true"></span>
+                            </summary>
+                            <div class="dss-details__body">
+                                <ul class="dss-rule-list">
+                                    <li>Layouts step smoothly from 12 columns on desktop to 2-column and single-column
+                                        stacks on tablet and mobile without horizontal overflow.</li>
+                                    <li>Touch targets maintain at least 44px height on small viewports, while typography
+                                        scales fluidly with CSS <code>clamp()</code>.</li>
+                                    <li>Dense tabular specifications collapse into labeled key-value rows below 768px to
+                                        keep token names and values legible.</li>
+                                </ul>
+                            </div>
+                        </details>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </div>
+</section>

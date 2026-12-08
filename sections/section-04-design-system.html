@@ -1,0 +1,393 @@
+<section id="design-system" class="section ds-spotlight" aria-labelledby="ds-spotlight-heading">
+    <div class="container ds-spotlight__container">
+        <!-- Section Introduction -->
+        <header class="ds-spotlight__header">
+            <div class="ds-spotlight__header-main">
+                <p class="eyebrow ds-spotlight__eyebrow">BEYOND INDIVIDUAL SCREENS</p>
+                <h2 id="ds-spotlight-heading" class="ds-spotlight__title">
+                    <span class="ds-spotlight__title-line">Building systems,</span>
+                    <span class="ds-spotlight__title-line">not just interfaces<span
+                            class="ds-spotlight__punctuation">.</span></span>
+                </h2>
+            </div>
+
+            <div class="ds-spotlight__header-aside">
+                <p class="ds-spotlight__intro">
+                    I create scalable Design Systems that connect visual consistency, reusable components, clear
+                    documentation, and efficient product development.
+                </p>
+            </div>
+        </header>
+
+        <!-- Three Focus Areas -->
+        <ol class="ds-spotlight__pillars">
+            <li class="ds-pillar">
+                <div class="ds-pillar__meta">
+                    <span class="ds-pillar__index">01</span>
+                    <span class="ds-pillar__divider" aria-hidden="true"></span>
+                </div>
+                <h3 class="ds-pillar__title">Foundations</h3>
+                <p class="ds-pillar__description">
+                    Establishing the visual and structural foundations that make digital products consistent and
+                    scalable.
+                </p>
+            </li>
+
+            <li class="ds-pillar">
+                <div class="ds-pillar__meta">
+                    <span class="ds-pillar__index">02</span>
+                    <span class="ds-pillar__divider" aria-hidden="true"></span>
+                </div>
+                <h3 class="ds-pillar__title">Components</h3>
+                <p class="ds-pillar__description">
+                    Designing reusable, accessible UI components with well-defined states, variants, and behaviors.
+                </p>
+            </li>
+
+            <li class="ds-pillar">
+                <div class="ds-pillar__meta">
+                    <span class="ds-pillar__index">03</span>
+                    <span class="ds-pillar__divider" aria-hidden="true"></span>
+                </div>
+                <h3 class="ds-pillar__title">Documentation &amp; Governance</h3>
+                <p class="ds-pillar__description">
+                    Creating clear guidelines and contribution principles that help teams adopt and evolve a shared
+                    system.
+                </p>
+            </li>
+        </ol>
+
+        <!-- Main Design System Composition -->
+        <figure class="ds-board" aria-labelledby="ds-board-caption">
+            <figcaption id="ds-board-caption" class="sr-only">
+                Design System specification sheet illustrating color tokens, typography scale, button states, form
+                inputs, component variants, an editorial card component, a 12-column layout grid, and a composed UI
+                toolbar pattern.
+            </figcaption>
+
+            <div class="ds-board__chrome" aria-hidden="true">
+                <div class="ds-board__chrome-group">
+                    <span class="ds-board__chrome-dot"></span>
+                    <span class="ds-board__chrome-title">DESIGN SYSTEM SPECIFICATION</span>
+                </div>
+                <div class="ds-board__chrome-group ds-board__chrome-group--meta">
+                    <span>TOKENS &middot; COMPONENTS &middot; PATTERNS</span>
+                    <span class="ds-board__chrome-sep">/</span>
+                    <span>4PX BASE &middot; 12-COL</span>
+                </div>
+            </div>
+
+            <div class="ds-board__canvas" aria-hidden="true">
+                <!-- Panel 01: Color Tokens -->
+                <div class="ds-panel ds-panel--colors">
+                    <div class="ds-panel__header">
+                        <span class="ds-panel__id">01</span>
+                        <span class="ds-panel__name">COLOR TOKENS</span>
+                        <span class="ds-panel__tag">SEMANTIC</span>
+                    </div>
+
+                    <div class="ds-color-grid">
+                        <div class="ds-swatch">
+                            <span class="ds-swatch__chip ds-swatch__chip--bg-primary"></span>
+                            <span class="ds-swatch__token">--bg-primary</span>
+                            <span class="ds-swatch__meta">#F6F4EF &middot; Surface</span>
+                        </div>
+                        <div class="ds-swatch">
+                            <span class="ds-swatch__chip ds-swatch__chip--bg-secondary"></span>
+                            <span class="ds-swatch__token">--bg-secondary</span>
+                            <span class="ds-swatch__meta">#ECE9E1 &middot; Subtle</span>
+                        </div>
+                        <div class="ds-swatch">
+                            <span class="ds-swatch__chip ds-swatch__chip--ink"></span>
+                            <span class="ds-swatch__token">--text-primary</span>
+                            <span class="ds-swatch__meta">#141413 &middot; Ink</span>
+                        </div>
+                        <div class="ds-swatch">
+                            <span class="ds-swatch__chip ds-swatch__chip--accent"></span>
+                            <span class="ds-swatch__token">--accent</span>
+                            <span class="ds-swatch__meta">#9E3C24 &middot; Action</span>
+                        </div>
+                        <div class="ds-swatch">
+                            <span class="ds-swatch__chip ds-swatch__chip--muted"></span>
+                            <span class="ds-swatch__token">--text-secondary</span>
+                            <span class="ds-swatch__meta">#57554F &middot; Copy</span>
+                        </div>
+                        <div class="ds-swatch">
+                            <span class="ds-swatch__chip ds-swatch__chip--border"></span>
+                            <span class="ds-swatch__token">--border</span>
+                            <span class="ds-swatch__meta">#D9D5CC &middot; Rule</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Panel 02: Typography Samples -->
+                <div class="ds-panel ds-panel--typography">
+                    <div class="ds-panel__header">
+                        <span class="ds-panel__id">02</span>
+                        <span class="ds-panel__name">TYPOGRAPHY SCALE</span>
+                        <span class="ds-panel__tag">FLUID</span>
+                    </div>
+
+                    <div class="ds-type-list">
+                        <div class="ds-type-row">
+                            <span class="ds-type-row__meta">DISPLAY / 500</span>
+                            <span class="ds-type-row__sample ds-type-row__sample--display">Editorial Clarity</span>
+                            <span class="ds-type-row__spec">1.08 &middot; -0.03em</span>
+                        </div>
+                        <div class="ds-type-row">
+                            <span class="ds-type-row__meta">HEADING / 500</span>
+                            <span class="ds-type-row__sample ds-type-row__sample--heading">Structured hierarchy</span>
+                            <span class="ds-type-row__spec">1.25 &middot; -0.015em</span>
+                        </div>
+                        <div class="ds-type-row">
+                            <span class="ds-type-row__meta">BODY / 400</span>
+                            <span class="ds-type-row__sample ds-type-row__sample--body">
+                                Legible proportions calibrated for long-form interface copy.
+                            </span>
+                            <span class="ds-type-row__spec">1.60 &middot; 16px</span>
+                        </div>
+                        <div class="ds-type-row">
+                            <span class="ds-type-row__meta">MONO / 500</span>
+                            <span class="ds-type-row__sample ds-type-row__sample--mono">TOKEN.SPACING.04 &middot;
+                                12PX</span>
+                            <span class="ds-type-row__spec">1.00 &middot; +0.12em</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Panel 03: Buttons & States -->
+                <div class="ds-panel ds-panel--buttons">
+                    <div class="ds-panel__header">
+                        <span class="ds-panel__id">03</span>
+                        <span class="ds-panel__name">BUTTONS &amp; INTERACTION STATES</span>
+                        <span class="ds-panel__tag">3 &times; 4 MATRIX</span>
+                    </div>
+
+                    <div class="ds-matrix">
+                        <div class="ds-matrix__head">
+                            <span>VARIANT</span>
+                            <span>DEFAULT</span>
+                            <span>HOVER</span>
+                            <span>FOCUS</span>
+                            <span>DISABLED</span>
+                        </div>
+
+                        <div class="ds-matrix__row">
+                            <span class="ds-matrix__label">Primary</span>
+                            <div class="ds-matrix__states">
+                                <span class="ds-btn ds-btn--primary">Action</span>
+                                <span class="ds-btn ds-btn--primary ds-btn--hover">Action</span>
+                                <span class="ds-btn ds-btn--primary ds-btn--focus">Action</span>
+                                <span class="ds-btn ds-btn--primary ds-btn--disabled">Action</span>
+                            </div>
+                        </div>
+
+                        <div class="ds-matrix__row">
+                            <span class="ds-matrix__label">Secondary</span>
+                            <div class="ds-matrix__states">
+                                <span class="ds-btn ds-btn--secondary">Action</span>
+                                <span class="ds-btn ds-btn--secondary ds-btn--hover">Action</span>
+                                <span class="ds-btn ds-btn--secondary ds-btn--focus">Action</span>
+                                <span class="ds-btn ds-btn--secondary ds-btn--disabled">Action</span>
+                            </div>
+                        </div>
+
+                        <div class="ds-matrix__row">
+                            <span class="ds-matrix__label">Ghost</span>
+                            <div class="ds-matrix__states">
+                                <span class="ds-btn ds-btn--ghost">Action</span>
+                                <span class="ds-btn ds-btn--ghost ds-btn--hover">Action</span>
+                                <span class="ds-btn ds-btn--ghost ds-btn--focus">Action</span>
+                                <span class="ds-btn ds-btn--ghost ds-btn--disabled">Action</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Panel 04: Form Inputs -->
+                <div class="ds-panel ds-panel--inputs">
+                    <div class="ds-panel__header">
+                        <span class="ds-panel__id">04</span>
+                        <span class="ds-panel__name">INPUTS &amp; VALIDATION</span>
+                        <span class="ds-panel__tag">FORM CONTROLS</span>
+                    </div>
+
+                    <div class="ds-inputs-stack">
+                        <div class="ds-field">
+                            <div class="ds-field__head">
+                                <span class="ds-field__label">Token Prefix</span>
+                                <span class="ds-field__state">Default</span>
+                            </div>
+                            <div class="ds-field__box">
+                                <span class="ds-field__placeholder">sys-color-surface</span>
+                            </div>
+                        </div>
+
+                        <div class="ds-field">
+                            <div class="ds-field__head">
+                                <span class="ds-field__label">Component Name</span>
+                                <span class="ds-field__state ds-field__state--active">Focus</span>
+                            </div>
+                            <div class="ds-field__box ds-field__box--focus">
+                                <span class="ds-field__value">ActionButton</span>
+                                <span class="ds-field__caret"></span>
+                            </div>
+                        </div>
+
+                        <div class="ds-field">
+                            <div class="ds-field__head">
+                                <span class="ds-field__label">Contrast Ratio</span>
+                                <span class="ds-field__state ds-field__state--error">Validation</span>
+                            </div>
+                            <div class="ds-field__box ds-field__box--error">
+                                <span class="ds-field__value">2.8 : 1</span>
+                                <span class="ds-field__badge">WCAG AA</span>
+                            </div>
+                            <span class="ds-field__helper">Minimum 4.5 : 1 required for standard body text.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Panel 05: Component Variants -->
+                <div class="ds-panel ds-panel--variants">
+                    <div class="ds-panel__header">
+                        <span class="ds-panel__id">05</span>
+                        <span class="ds-panel__name">COMPONENT VARIANTS</span>
+                        <span class="ds-panel__tag">CONTROLS</span>
+                    </div>
+
+                    <div class="ds-variants">
+                        <!-- Segmented Control -->
+                        <div class="ds-variants__group">
+                            <span class="ds-variants__label">Segmented Tabs</span>
+                            <div class="ds-segmented">
+                                <span class="ds-segmented__item ds-segmented__item--active">Overview</span>
+                                <span class="ds-segmented__item">Specs</span>
+                                <span class="ds-segmented__item">Tokens</span>
+                            </div>
+                        </div>
+
+                        <!-- Selection Controls -->
+                        <div class="ds-variants__group">
+                            <span class="ds-variants__label">Selection States</span>
+                            <div class="ds-controls-row">
+                                <span class="ds-toggle ds-toggle--on"><i class="ds-toggle__thumb"></i></span>
+                                <span class="ds-toggle"><i class="ds-toggle__thumb"></i></span>
+                                <span class="ds-check ds-check--checked"></span>
+                                <span class="ds-check"></span>
+                                <span class="ds-radio ds-radio--checked"></span>
+                                <span class="ds-radio"></span>
+                            </div>
+                        </div>
+
+                        <!-- Status Tags & Size Scale -->
+                        <div class="ds-variants__group">
+                            <span class="ds-variants__label">Status &amp; Density Tags</span>
+                            <div class="ds-tags-row">
+                                <span class="ds-tag ds-tag--solid">Stable</span>
+                                <span class="ds-tag ds-tag--accent">Updated</span>
+                                <span class="ds-tag ds-tag--outline">v2.4</span>
+                                <span class="ds-tag ds-tag--subtle">AA+</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Panel 06: Card Component Anatomy -->
+                <div class="ds-panel ds-panel--card">
+                    <div class="ds-panel__header">
+                        <span class="ds-panel__id">06</span>
+                        <span class="ds-panel__name">CARD ANATOMY</span>
+                        <span class="ds-panel__tag">CONTAINER</span>
+                    </div>
+
+                    <div class="ds-card-anatomy">
+                        <div class="ds-card-spec">
+                            <div class="ds-card-spec__top">
+                                <span class="ds-card-spec__eyebrow">MODULE &middot; 04</span>
+                                <span class="ds-card-spec__measure">16PX PAD</span>
+                            </div>
+                            <span class="ds-card-spec__title">Reusable Surface Card</span>
+                            <span class="ds-card-spec__copy">
+                                Predictable spacing rhythm, hairline boundary, and consistent footer actions across
+                                layouts.
+                            </span>
+                            <div class="ds-card-spec__footer">
+                                <span class="ds-card-spec__meta">4px grid aligned</span>
+                                <span class="ds-card-spec__action">Inspect &#8594;</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Panel 07: Layout Grids -->
+                <div class="ds-panel ds-panel--grid">
+                    <div class="ds-panel__header">
+                        <span class="ds-panel__id">07</span>
+                        <span class="ds-panel__name">LAYOUT GRID</span>
+                        <span class="ds-panel__tag">12 COLUMNS</span>
+                    </div>
+
+                    <div class="ds-grid-specimen">
+                        <div class="ds-grid-specimen__columns">
+                            <span></span><span></span><span></span><span></span>
+                            <span></span><span></span><span></span><span></span>
+                            <span></span><span></span><span></span><span></span>
+                        </div>
+
+                        <div class="ds-grid-specimen__overlay">
+                            <span class="ds-grid-specimen__block ds-grid-specimen__block--span4">4 COL</span>
+                            <span class="ds-grid-specimen__block ds-grid-specimen__block--span8">8 COL</span>
+                            <span class="ds-grid-specimen__block ds-grid-specimen__block--span6">6 COL</span>
+                            <span class="ds-grid-specimen__block ds-grid-specimen__block--span6">6 COL</span>
+                        </div>
+
+                        <div class="ds-grid-specimen__footer">
+                            <span>MAX 1200PX</span>
+                            <span>GUTTER 24PX</span>
+                            <span>FLUID MARGIN</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Panel 08: Composed UI Pattern -->
+                <div class="ds-panel ds-panel--pattern">
+                    <div class="ds-panel__header">
+                        <span class="ds-panel__id">08</span>
+                        <span class="ds-panel__name">UI PATTERN &mdash; COMPONENT LIBRARY TOOLBAR</span>
+                        <span class="ds-panel__tag">COMPOSED PATTERN</span>
+                    </div>
+
+                    <div class="ds-pattern-bar">
+                        <div class="ds-pattern-bar__search">
+                            <span class="ds-pattern-bar__search-icon"></span>
+                            <span class="ds-pattern-bar__search-text">Filter components, tokens, or guidelines...</span>
+                            <span class="ds-pattern-bar__kbd">/</span>
+                        </div>
+
+                        <div class="ds-pattern-bar__filters">
+                            <span class="ds-pattern-chip ds-pattern-chip--active">All</span>
+                            <span class="ds-pattern-chip">Foundations</span>
+                            <span class="ds-pattern-chip">Components</span>
+                            <span class="ds-pattern-chip">Patterns</span>
+                        </div>
+
+                        <div class="ds-pattern-bar__actions">
+                            <span class="ds-tag ds-tag--subtle">Synced</span>
+                            <span class="ds-btn ds-btn--secondary ds-btn--sm">Changelog</span>
+                            <span class="ds-btn ds-btn--primary ds-btn--sm">Publish</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </figure>
+
+        <!-- Section Call to Action -->
+        <div class="ds-spotlight__footer">
+            <a class="btn btn--primary ds-spotlight__cta" href="#design-system-showcase">
+                <span>Explore the Design System</span>
+                <span class="ds-spotlight__cta-arrow" aria-hidden="true">&#8595;</span>
+            </a>
+        </div>
+    </div>
+</section>

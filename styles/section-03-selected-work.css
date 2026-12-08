@@ -1,0 +1,804 @@
+/* ==========================================================================
+   SECTION 03 — SELECTED WORK
+   Scope: Editorial section header, asymmetric 12-column project showcase,
+          accessible full-card case study navigation, and CSS UI previews.
+   ========================================================================== */
+
+.work {
+    border-bottom: 1px solid var(--color-border);
+    overflow-x: clip;
+}
+
+.work__container {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+/* --------------------------------------------------------------------------
+   Section Introduction
+   -------------------------------------------------------------------------- */
+.work__header {
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    gap: clamp(1.5rem, 4vw, 4rem);
+    align-items: end;
+    padding-bottom: clamp(2rem, 4vw, 3rem);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.work__header-main {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    min-width: 0;
+}
+
+.work__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-3);
+}
+
+.work__eyebrow::before {
+    content: "";
+    width: 1.5rem;
+    height: 1px;
+    background-color: var(--color-accent);
+    flex-shrink: 0;
+}
+
+.work__title {
+    font-size: var(--text-3xl);
+    line-height: var(--leading-tight);
+    letter-spacing: var(--tracking-tight);
+    text-wrap: normal;
+}
+
+.work__title-line {
+    display: block;
+}
+
+.work__punctuation {
+    color: var(--color-accent);
+}
+
+.work__intro {
+    font-size: var(--text-md);
+    line-height: var(--leading-normal);
+    color: var(--color-text-secondary);
+    max-width: 44ch;
+    justify-self: end;
+}
+
+/* --------------------------------------------------------------------------
+   Asymmetric Editorial Project Grid
+   -------------------------------------------------------------------------- */
+.work__grid {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: clamp(2rem, 4vw, 3.5rem) clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.work-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-bg-primary);
+    border: 1px solid var(--color-border);
+    min-width: 0;
+    transition: border-color var(--duration-base) var(--ease-standard);
+}
+
+.work-card:hover {
+    border-color: var(--color-border-strong);
+}
+
+.work-card:has(.work-card__link:focus-visible) {
+    border-color: var(--color-focus);
+}
+
+/* Editorial Span Variations (Desktop) */
+.work-card--featured {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    align-items: stretch;
+}
+
+.work-card--reversed {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+}
+
+.work-card--reversed .work-card__media {
+    order: 2;
+    border-right: 0;
+    border-left: 1px solid var(--color-border);
+}
+
+.work-card--reversed .work-card__content {
+    order: 1;
+}
+
+.work-card--wide {
+    grid-column: span 7;
+}
+
+.work-card--compact {
+    grid-column: span 5;
+}
+
+/* --------------------------------------------------------------------------
+   Visual Preview Container (Supports Real <img> or CSS Mockups)
+   -------------------------------------------------------------------------- */
+.work-card__media {
+    position: relative;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    background-color: var(--color-bg-secondary);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.work-card--featured .work-card__media {
+    aspect-ratio: 16 / 11;
+    height: 100%;
+    border-bottom: 0;
+    border-right: 1px solid var(--color-border);
+}
+
+.work-card--compact .work-card__media {
+    aspect-ratio: 4 / 3;
+}
+
+.work-card__frame,
+.work-card__image {
+    width: 100%;
+    height: 100%;
+    transition: transform var(--duration-slow) var(--ease-standard);
+}
+
+.work-card__image {
+    object-fit: cover;
+    object-position: center;
+}
+
+.work-card__frame {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: clamp(1.25rem, 3vw, 2.25rem);
+}
+
+.work-card:hover .work-card__frame,
+.work-card:hover .work-card__image,
+.work-card:has(.work-card__link:focus-visible) .work-card__frame,
+.work-card:has(.work-card__link:focus-visible) .work-card__image {
+    transform: scale(1.025);
+}
+
+/* --------------------------------------------------------------------------
+   Card Content & Metadata
+   -------------------------------------------------------------------------- */
+.work-card__content {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    gap: var(--space-6);
+    padding: clamp(1.5rem, 2.5vw, 2.25rem);
+    min-width: 0;
+}
+
+.work-card--featured .work-card__content {
+    justify-content: space-between;
+    padding: clamp(1.75rem, 3vw, 2.75rem);
+}
+
+.work-card__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+    padding-bottom: var(--space-4);
+    border-bottom: 1px solid var(--color-border);
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    line-height: var(--leading-none);
+    letter-spacing: var(--tracking-wider);
+}
+
+.work-card__index {
+    color: var(--color-accent);
+    font-weight: var(--weight-medium);
+}
+
+.work-card__year {
+    color: var(--color-text-muted);
+}
+
+.work-card__body {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+}
+
+.work-card__title {
+    font-family: var(--font-display);
+    font-size: clamp(1.5rem, 1.25rem + 1vw, 2.125rem);
+    font-weight: var(--weight-medium);
+    line-height: var(--leading-snug);
+    letter-spacing: var(--tracking-snug);
+    color: var(--color-text-primary);
+    transition: color var(--duration-fast) var(--ease-standard);
+}
+
+.work-card:hover .work-card__title {
+    color: var(--color-accent);
+}
+
+.work-card__description {
+    font-size: var(--text-base);
+    line-height: var(--leading-normal);
+    color: var(--color-text-secondary);
+    max-width: 48ch;
+}
+
+.work-card__meta {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-4);
+    padding-top: var(--space-5);
+    border-top: 1px solid var(--color-border);
+    margin-top: auto;
+}
+
+.work-card__meta-item {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+    min-width: 0;
+}
+
+.work-card__meta-label {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    font-weight: var(--weight-medium);
+    line-height: var(--leading-none);
+    letter-spacing: var(--tracking-wider);
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+}
+
+.work-card__meta-value {
+    font-size: var(--text-sm);
+    color: var(--color-text-primary);
+}
+
+/* Stretched Case Study Link — Single Clean Tab Stop Per Card */
+.work-card__footer {
+    padding-top: var(--space-2);
+}
+
+.work-card__link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: var(--text-sm);
+    font-weight: var(--weight-medium);
+    line-height: var(--leading-none);
+    color: var(--color-text-primary);
+}
+
+.work-card__link::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
+
+.work-card__arrow {
+    display: inline-block;
+    transition: transform var(--duration-fast) var(--ease-standard);
+}
+
+.work-card:hover .work-card__link,
+.work-card__link:focus-visible {
+    color: var(--color-accent);
+}
+
+.work-card:hover .work-card__arrow,
+.work-card__link:focus-visible .work-card__arrow {
+    transform: translateX(4px);
+}
+
+/* --------------------------------------------------------------------------
+   CSS Architectural UI Mockups (Placeholder Visuals)
+   -------------------------------------------------------------------------- */
+.work-mockup {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-bg-primary);
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow-xs);
+    overflow: hidden;
+}
+
+.work-mockup__topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+    padding: var(--space-2) var(--space-3);
+    border-bottom: 1px solid var(--color-border);
+    background-color: var(--color-bg-secondary);
+}
+
+.work-mockup__dots {
+    display: inline-flex;
+    gap: 0.3125rem;
+}
+
+.work-mockup__dots i {
+    display: block;
+    width: 0.375rem;
+    height: 0.375rem;
+    border-radius: var(--radius-pill);
+    border: 1px solid var(--color-border-strong);
+    opacity: 0.4;
+}
+
+.work-mockup__bar {
+    display: block;
+    height: 0.375rem;
+    background-color: var(--color-border);
+    border-radius: var(--radius-xs);
+}
+
+.work-mockup__bar--xs {
+    width: 28%;
+}
+
+.work-mockup__bar--sm {
+    width: 36%;
+}
+
+.work-mockup__tag {
+    width: 1.5rem;
+    height: 0.5rem;
+    background-color: var(--color-accent);
+    border-radius: var(--radius-xs);
+}
+
+.work-mockup__line {
+    display: block;
+    height: 0.375rem;
+    width: 100%;
+    background-color: var(--color-border);
+    border-radius: var(--radius-xs);
+}
+
+.work-mockup__line--strong {
+    width: 65%;
+    background-color: var(--color-bg-inverse);
+    opacity: 0.78;
+}
+
+.work-mockup__line--accent {
+    width: 48%;
+    background-color: var(--color-accent);
+}
+
+.work-mockup__line--short {
+    width: 55%;
+}
+
+.work-mockup__heading {
+    display: block;
+    height: 0.75rem;
+    width: 62%;
+    background-color: var(--color-bg-inverse);
+    border-radius: var(--radius-xs);
+}
+
+.work-mockup__heading--sm {
+    height: 0.5rem;
+    width: 70%;
+}
+
+.work-mockup__subline {
+    display: block;
+    height: 0.375rem;
+    width: 82%;
+    background-color: var(--color-border);
+    border-radius: var(--radius-xs);
+}
+
+/* Mockup 01 — Design System Workbench */
+.work-mockup__body--split {
+    display: grid;
+    grid-template-columns: 28% minmax(0, 1fr);
+    flex: 1;
+    min-height: 0;
+}
+
+.work-mockup__sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    padding: var(--space-4);
+    border-right: 1px solid var(--color-border);
+    background-color: var(--color-bg-secondary);
+}
+
+.work-mockup__canvas {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: var(--space-4);
+    padding: var(--space-4);
+}
+
+.work-mockup__hero-block {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+.work-mockup__token-row {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--space-2);
+}
+
+.work-mockup__swatch {
+    display: block;
+    aspect-ratio: 16 / 9;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xs);
+}
+
+.work-mockup__swatch--ink {
+    background-color: var(--color-bg-inverse);
+    border-color: var(--color-bg-inverse);
+}
+
+.work-mockup__swatch--accent {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+}
+
+.work-mockup__swatch--mid {
+    background-color: var(--color-border);
+}
+
+.work-mockup__swatch--light {
+    background-color: var(--color-bg-secondary);
+}
+
+.work-mockup__cards-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-3);
+}
+
+.work-mockup__mini-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: var(--space-3);
+    padding: var(--space-3);
+    border: 1px solid var(--color-border);
+    background-color: var(--color-bg-primary);
+}
+
+.work-mockup__pill {
+    display: block;
+    width: 55%;
+    height: 1rem;
+    border-radius: var(--radius-xs);
+}
+
+.work-mockup__pill--solid {
+    background-color: var(--color-bg-inverse);
+}
+
+.work-mockup__pill--outline {
+    border: 1px solid var(--color-border-strong);
+}
+
+.work-mockup__pill--full {
+    width: 100%;
+}
+
+/* Mockup 02 — Analytical Product Workspace */
+.work-mockup__workspace-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    gap: var(--space-3);
+    padding: var(--space-4);
+    flex: 1;
+    min-height: 0;
+}
+
+.work-mockup__panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: var(--space-3);
+    padding: var(--space-3);
+    border: 1px solid var(--color-border);
+    background-color: var(--color-bg-primary);
+}
+
+.work-mockup__panel-stack {
+    display: grid;
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+    gap: var(--space-3);
+}
+
+.work-mockup__chart {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    align-items: end;
+    gap: var(--space-2);
+    height: 100%;
+    min-height: 5rem;
+    padding-top: var(--space-3);
+    border-top: 1px solid var(--color-border);
+}
+
+.work-mockup__col {
+    display: block;
+    background-color: var(--color-bg-secondary);
+    border: 1px solid var(--color-border);
+}
+
+.work-mockup__col--1 {
+    height: 40%;
+}
+
+.work-mockup__col--2 {
+    height: 68%;
+}
+
+.work-mockup__col--3 {
+    height: 52%;
+}
+
+.work-mockup__col--4 {
+    height: 88%;
+    background-color: var(--color-accent-subtle);
+    border-color: var(--color-accent);
+}
+
+.work-mockup__col--5 {
+    height: 64%;
+}
+
+.work-mockup__rows {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+.work-mockup__row-item {
+    display: block;
+    height: 0.625rem;
+    background-color: var(--color-bg-secondary);
+    border: 1px solid var(--color-border);
+}
+
+/* Mockup 03 — Mobile Product & Specification View */
+.work-mockup--mobile {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-5);
+    padding: var(--space-4);
+    background-color: var(--color-bg-primary);
+}
+
+.work-mockup__device {
+    display: flex;
+    flex-direction: column;
+    width: 44%;
+    max-width: 9.5rem;
+    height: 100%;
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--radius-md);
+    background-color: var(--color-bg-primary);
+    padding: var(--space-3);
+    gap: var(--space-3);
+}
+
+.work-mockup__notch {
+    display: block;
+    width: 2.25rem;
+    height: 0.25rem;
+    margin-inline: auto;
+    border-radius: var(--radius-pill);
+    background-color: var(--color-border);
+}
+
+.work-mockup__device-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: var(--space-2);
+    flex: 1;
+}
+
+.work-mockup__block {
+    display: block;
+    width: 100%;
+    flex: 1;
+    min-height: 2rem;
+    background-color: var(--color-bg-secondary);
+    border: 1px solid var(--color-border);
+}
+
+.work-mockup__block--accent {
+    background-color: var(--color-accent-subtle);
+    border-color: var(--color-accent);
+}
+
+.work-mockup__block--ink {
+    background-color: var(--color-bg-inverse);
+    border-color: var(--color-bg-inverse);
+}
+
+.work-mockup__device-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-2);
+}
+
+.work-mockup__tile {
+    display: block;
+    aspect-ratio: 1 / 1;
+    background-color: var(--color-bg-secondary);
+    border: 1px solid var(--color-border);
+}
+
+.work-mockup__spec-column {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    width: 38%;
+}
+
+.work-mockup__spec-bar {
+    display: block;
+    height: 0.625rem;
+    border: 1px solid var(--color-border);
+    background-color: var(--color-bg-secondary);
+}
+
+.work-mockup__spec-bar--1 {
+    width: 100%;
+}
+
+.work-mockup__spec-bar--2 {
+    width: 72%;
+    background-color: var(--color-accent-subtle);
+    border-color: var(--color-accent);
+}
+
+.work-mockup__spec-bar--3 {
+    width: 50%;
+}
+
+/* Mockup 04 — Editorial Grid Matrix */
+.work-mockup__grid-matrix {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto minmax(0, 1fr);
+    gap: 1px;
+    flex: 1;
+    background-color: var(--color-border);
+}
+
+.work-mockup__matrix-cell {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    padding: var(--space-4);
+    background-color: var(--color-bg-primary);
+}
+
+.work-mockup__matrix-cell--lead {
+    grid-column: 1 / -1;
+    gap: var(--space-2);
+}
+
+/* --------------------------------------------------------------------------
+   Responsive Behavior
+   -------------------------------------------------------------------------- */
+@media (max-width: 1024px) {
+    .work__header {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-5);
+    }
+
+    .work__intro {
+        justify-self: start;
+        max-width: 58ch;
+    }
+
+    .work-card--featured,
+    .work-card--reversed {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .work-card--featured .work-card__media,
+    .work-card--reversed .work-card__media {
+        order: 0;
+        aspect-ratio: 16 / 10;
+        height: auto;
+        border-right: 0;
+        border-left: 0;
+        border-bottom: 1px solid var(--color-border);
+    }
+
+    .work-card--reversed .work-card__content {
+        order: 0;
+    }
+
+    .work-card--wide,
+    .work-card--compact {
+        grid-column: span 6;
+    }
+
+    .work-card--compact .work-card__media {
+        aspect-ratio: 16 / 10;
+    }
+}
+
+@media (max-width: 768px) {
+    .work__grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-8);
+    }
+
+    .work-card--featured,
+    .work-card--wide,
+    .work-card--compact {
+        grid-column: 1 / -1;
+    }
+
+    .work-card__media,
+    .work-card--featured .work-card__media,
+    .work-card--compact .work-card__media {
+        aspect-ratio: 16 / 11;
+    }
+
+    .work-card__content,
+    .work-card--featured .work-card__content {
+        padding: var(--space-5);
+        gap: var(--space-5);
+    }
+}
+
+@media (max-width: 480px) {
+    .work-card__meta {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-3);
+    }
+
+    .work-mockup__body--split {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .work-mockup__sidebar {
+        display: none;
+    }
+
+    .work-mockup__spec-column {
+        display: none;
+    }
+
+    .work-mockup__device {
+        width: 62%;
+    }
+}

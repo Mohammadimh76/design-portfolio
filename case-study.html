@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO Placeholders (Update per project when duplicating this template) -->
+    <title>[Project Name] — Case Study | [Your Name]</title>
+    <meta name="description"
+        content="[Short project summary placeholder describing the product, role, and core design challenge.]" />
+    <meta name="theme-color" content="#f6f4ef" />
+
+    <!-- Open Graph Placeholders -->
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="[Project Name] — Product Design Case Study" />
+    <meta property="og:description" content="[Short project summary placeholder for social sharing.]" />
+
+    <!-- Global Design Tokens & Case Study Stylesheet -->
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./styles/case-study.css" />
+</head>
+
+<body data-page="case-study">
+    <a class="skip-link" href="#main-content">Skip to case study content</a>
+
+    <!-- Simplified Global Header -->
+    <header id="site-header" class="cs-header">
+        <div class="container cs-header__inner">
+            <div class="cs-header__left">
+                <a class="cs-header__brand" href="./index.html">[Your Name]</a>
+                <span class="cs-header__divider" aria-hidden="true">/</span>
+                <a class="cs-header__back" href="./index.html#work">
+                    <span class="cs-header__back-arrow" aria-hidden="true">&#8592;</span>
+                    <span>All Projects</span>
+                </a>
+            </div>
+
+            <button type="button" class="cs-header__toggle" data-nav-toggle aria-expanded="false"
+                aria-controls="cs-primary-navigation">
+                <span class="cs-header__toggle-label cs-header__toggle-label--open">Menu</span>
+                <span class="cs-header__toggle-label cs-header__toggle-label--close">Close</span>
+            </button>
+
+            <nav id="cs-primary-navigation" class="cs-header__nav" aria-label="Primary" data-nav-menu data-open="false">
+                <ul class="cs-header__list">
+                    <li class="cs-header__item">
+                        <a class="cs-header__link" href="./index.html#work">Work</a>
+                    </li>
+                    <li class="cs-header__item">
+                        <a class="cs-header__link" href="./index.html#design-system">Design Systems</a>
+                    </li>
+                    <li class="cs-header__item">
+                        <a class="cs-header__link" href="./index.html#about">About</a>
+                    </li>
+                    <li class="cs-header__item">
+                        <a class="cs-header__link" href="./index.html#contact">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="cs-main" tabindex="-1">
+        <article class="cs-article">
+            <!-- ==================================================================
+           01 — PROJECT HERO
+           ================================================================== -->
+            <header id="project-hero" class="cs-hero">
+                <div class="container cs-hero__container">
+                    <div class="cs-hero__top">
+                        <p class="eyebrow cs-eyebrow">CASE STUDY &middot; [Project Category]</p>
+                        <span class="cs-hero__year">[Year]</span>
+                    </div>
+
+                    <h1 class="cs-hero__title">[Project Name]</h1>
+
+                    <p class="cs-hero__intro">
+                        [Short project introduction placeholder: Summarize the product, the core user and business
+                        challenge, and the central design direction in two to three concise sentences.]
+                    </p>
+
+                    <!-- Project Metadata Grid -->
+                    <dl class="cs-meta" aria-label="Project details">
+                        <div class="cs-meta__item">
+                            <dt class="cs-meta__label">My Role</dt>
+                            <dd class="cs-meta__value">[Your Role]</dd>
+                        </div>
+                        <div class="cs-meta__item">
+                            <dt class="cs-meta__label">Timeline</dt>
+                            <dd class="cs-meta__value">[Timeline / Duration]</dd>
+                        </div>
+                        <div class="cs-meta__item">
+                            <dt class="cs-meta__label">Team</dt>
+                            <dd class="cs-meta__value">[Team Composition]</dd>
+                        </div>
+                        <div class="cs-meta__item">
+                            <dt class="cs-meta__label">Platform</dt>
+                            <dd class="cs-meta__value">[Platform — e.g. Web, iOS, Multi-platform]</dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <!-- Wide Editorial Cover Visual -->
+                <div class="container container--wide cs-hero__cover-wrap">
+                    <figure class="cs-figure cs-figure--hero">
+                        <div class="cs-media cs-media--hero">
+                            <!-- Replace the placeholder block below with your real project cover image:
+                   <img
+                     class="cs-media__img"
+                     src="./assets/images/case-study-cover.jpg"
+                     alt="[Descriptive alt text for the main project cover screen]"
+                   /> -->
+                            <div class="cs-placeholder cs-placeholder--cover" role="img"
+                                aria-label="[Alt text placeholder: Wide hero preview of Project Name interface]">
+                                <div class="cs-mock cs-mock--app">
+                                    <div class="cs-mock__chrome">
+                                        <span class="cs-mock__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                                        <span class="cs-mock__chrome-label">PROJECT COVER VISUAL &middot;
+                                            ./assets/images/case-study-cover.jpg</span>
+                                        <span class="cs-mock__chrome-tag">16 : 9</span>
+                                    </div>
+                                    <div class="cs-mock__layout">
+                                        <div class="cs-mock__sidebar" aria-hidden="true">
+                                            <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                            <span class="cs-mock__bar cs-mock__bar--accent"></span>
+                                            <span class="cs-mock__bar"></span>
+                                            <span class="cs-mock__bar"></span>
+                                            <span class="cs-mock__bar cs-mock__bar--short"></span>
+                                        </div>
+                                        <div class="cs-mock__canvas" aria-hidden="true">
+                                            <div class="cs-mock__canvas-head">
+                                                <span class="cs-mock__title-bar"></span>
+                                                <span class="cs-mock__pill"></span>
+                                            </div>
+                                            <div class="cs-mock__cards">
+                                                <div class="cs-mock__card">
+                                                    <span class="cs-mock__bar cs-mock__bar--accent"></span>
+                                                    <span class="cs-mock__block"></span>
+                                                </div>
+                                                <div class="cs-mock__card">
+                                                    <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                                    <span class="cs-mock__block cs-mock__block--subtle"></span>
+                                                </div>
+                                                <div class="cs-mock__card">
+                                                    <span class="cs-mock__bar"></span>
+                                                    <span class="cs-mock__block cs-mock__block--subtle"></span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <figcaption class="cs-figcaption">
+                            <span class="cs-figcaption__index">FIG. 01</span>
+                            <span class="cs-figcaption__text">[Cover caption placeholder: High-level overview of the
+                                final product experience.]</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </header>
+
+            <!-- Editorial Chapter Navigation -->
+            <nav class="cs-toc" aria-label="Case study sections">
+                <div class="container">
+                    <ol class="cs-toc__list">
+                        <li><a class="cs-toc__link" href="#overview"><span>02</span> Overview</a></li>
+                        <li><a class="cs-toc__link" href="#challenge"><span>03</span> Challenge</a></li>
+                        <li><a class="cs-toc__link" href="#research"><span>04</span> Research</a></li>
+                        <li><a class="cs-toc__link" href="#strategy"><span>05</span> Strategy</a></li>
+                        <li><a class="cs-toc__link" href="#exploration"><span>06</span> Exploration</a></li>
+                        <li><a class="cs-toc__link" href="#solution"><span>07</span> Final Solution</a></li>
+                        <li><a class="cs-toc__link" href="#design-system-contribution"><span>08</span> Design System</a>
+                        </li>
+                        <li><a class="cs-toc__link" href="#outcomes"><span>09</span> Outcomes</a></li>
+                    </ol>
+                </div>
+            </nav>
+
+            <!-- ==================================================================
+           02 — OVERVIEW
+           ================================================================== -->
+            <section id="overview" class="cs-section" aria-labelledby="overview-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">02</span>
+                        <h2 id="overview-heading" class="cs-section__title">Overview</h2>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <p class="cs-lead">
+                            [Overview lead placeholder: Briefly define what the product is, who relies on it, and why
+                            this initiative mattered at this stage.]
+                        </p>
+
+                        <div class="cs-overview-grid">
+                            <div class="cs-overview-card">
+                                <h3 class="cs-sublabel">The Product</h3>
+                                <p class="cs-copy">
+                                    [Describe what the product does, its primary audience, and its core value
+                                    proposition.]
+                                </p>
+                            </div>
+
+                            <div class="cs-overview-card">
+                                <h3 class="cs-sublabel">Problem Addressed</h3>
+                                <p class="cs-copy">
+                                    [Summarize the primary user friction or product gap that triggered this project.]
+                                </p>
+                            </div>
+
+                            <div class="cs-overview-card">
+                                <h3 class="cs-sublabel">Project Context</h3>
+                                <p class="cs-copy">
+                                    [Explain the organizational, technical, or product context surrounding the
+                                    engagement and your responsibilities.]
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+           03 — THE CHALLENGE
+           ================================================================== -->
+            <section id="challenge" class="cs-section" aria-labelledby="challenge-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">03</span>
+                        <h2 id="challenge-heading" class="cs-section__title">The Challenge</h2>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <blockquote class="cs-statement">
+                            <p>
+                                &ldquo;[Primary problem statement placeholder: Frame the central user and business
+                                challenge clearly in one focused question or statement.]&rdquo;
+                            </p>
+                        </blockquote>
+
+                        <div class="cs-two-col">
+                            <div class="cs-block">
+                                <h3 class="cs-block__title">User Problems</h3>
+                                <p class="cs-copy">
+                                    [Explain the core obstacles users encountered in existing workflows, including
+                                    friction points, cognitive load, or unmet goals.]
+                                </p>
+                            </div>
+
+                            <div class="cs-block">
+                                <h3 class="cs-block__title">Business Problems</h3>
+                                <p class="cs-copy">
+                                    [Explain how those friction points affected adoption, operational efficiency,
+                                    scalability, or product consistency.]
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="cs-constraints">
+                            <h3 class="cs-sublabel">Relevant Context &amp; Key Constraints</h3>
+                            <ul class="cs-list cs-list--grid">
+                                <li>
+                                    <strong class="cs-list__heading">[Constraint 01 — Technical or Legacy]</strong>
+                                    <span>[Describe technical boundaries, existing architecture, or migration
+                                        constraints.]</span>
+                                </li>
+                                <li>
+                                    <strong class="cs-list__heading">[Constraint 02 — Timeline or Scope]</strong>
+                                    <span>[Describe release phasing, resource limits, or cross-team
+                                        dependencies.]</span>
+                                </li>
+                                <li>
+                                    <strong class="cs-list__heading">[Constraint 03 — Domain or Accessibility]</strong>
+                                    <span>[Describe regulatory, accessibility, localization, or multi-platform
+                                        requirements.]</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+           04 — RESEARCH & DISCOVERY
+           ================================================================== -->
+            <section id="research" class="cs-section" aria-labelledby="research-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">04</span>
+                        <h2 id="research-heading" class="cs-section__title">Research &amp; Discovery</h2>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <p class="cs-lead">
+                            [Research summary placeholder: Describe how you investigated the problem space to replace
+                            assumptions with direct evidence.]
+                        </p>
+
+                        <!-- Research Methods & Existing Experience Audit -->
+                        <div class="cs-two-col">
+                            <div class="cs-panel">
+                                <h3 class="cs-sublabel">Research Methods</h3>
+                                <ul class="cs-list">
+                                    <li>[Method 01 — e.g., Qualitative user interviews with target roles]</li>
+                                    <li>[Method 02 — e.g., Contextual inquiry or workflow observation]</li>
+                                    <li>[Method 03 — e.g., Stakeholder alignment workshops]</li>
+                                    <li>[Method 04 — e.g., Heuristic evaluation and support feedback review]</li>
+                                </ul>
+                            </div>
+
+                            <div class="cs-panel">
+                                <h3 class="cs-sublabel">Existing Experience Audit</h3>
+                                <p class="cs-copy">
+                                    [Summarize what the audit of the existing interface revealed—such as inconsistent
+                                    patterns, fragmented navigation, redundant steps, or accessibility gaps.]
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Key Insights & Findings -->
+                        <div class="cs-findings">
+                            <h3 class="cs-sublabel">User Insights &amp; Key Findings</h3>
+                            <ol class="cs-findings__grid">
+                                <li class="cs-finding-card">
+                                    <span class="cs-finding-card__num">01</span>
+                                    <h4 class="cs-finding-card__title">[Key Finding Title]</h4>
+                                    <p class="cs-finding-card__copy">
+                                        [Describe the observed behavior or insight and explain why it mattered for the
+                                        redesign.]
+                                    </p>
+                                </li>
+                                <li class="cs-finding-card">
+                                    <span class="cs-finding-card__num">02</span>
+                                    <h4 class="cs-finding-card__title">[Key Finding Title]</h4>
+                                    <p class="cs-finding-card__copy">
+                                        [Describe the observed behavior or insight and explain why it mattered for the
+                                        redesign.]
+                                    </p>
+                                </li>
+                                <li class="cs-finding-card">
+                                    <span class="cs-finding-card__num">03</span>
+                                    <h4 class="cs-finding-card__title">[Key Finding Title]</h4>
+                                    <p class="cs-finding-card__copy">
+                                        [Describe the observed behavior or insight and explain why it mattered for the
+                                        redesign.]
+                                    </p>
+                                </li>
+                            </ol>
+                        </div>
+
+                        <!-- Synthesized User Needs -->
+                        <div class="cs-needs">
+                            <h3 class="cs-sublabel">Core User Needs</h3>
+                            <ul class="cs-needs__list">
+                                <li>[User Need 01: Clear, actionable need derived from research.]</li>
+                                <li>[User Need 02: Clear, actionable need derived from research.]</li>
+                                <li>[User Need 03: Clear, actionable need derived from research.]</li>
+                            </ul>
+                        </div>
+
+                        <!-- Research Artifact Visual -->
+                        <figure class="cs-figure">
+                            <div class="cs-media cs-media--landscape">
+                                <!-- Replace with real audit or synthesis board image:
+                     <img
+                       class="cs-media__img"
+                       src="./assets/images/case-study-research-audit.jpg"
+                       alt="[Descriptive alt text for research synthesis or existing experience audit]"
+                       loading="lazy"
+                     /> -->
+                                <div class="cs-placeholder cs-placeholder--audit" role="img"
+                                    aria-label="[Alt text placeholder: Existing experience audit and research synthesis diagram]">
+                                    <div class="cs-mock cs-mock--audit">
+                                        <div class="cs-mock__chrome">
+                                            <span class="cs-mock__chrome-label">RESEARCH SYNTHESIS &amp; EXPERIENCE
+                                                AUDIT &middot; ./assets/images/case-study-research-audit.jpg</span>
+                                            <span class="cs-mock__chrome-tag">ARTIFACT</span>
+                                        </div>
+                                        <div class="cs-mock__audit-cols" aria-hidden="true">
+                                            <div class="cs-mock__audit-col">
+                                                <span class="cs-mock__bar cs-mock__bar--accent"></span>
+                                                <span class="cs-mock__note"></span>
+                                                <span class="cs-mock__note"></span>
+                                            </div>
+                                            <div class="cs-mock__audit-col">
+                                                <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                                <span class="cs-mock__note"></span>
+                                                <span class="cs-mock__note cs-mock__note--short"></span>
+                                            </div>
+                                            <div class="cs-mock__audit-col">
+                                                <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                                <span class="cs-mock__note"></span>
+                                                <span class="cs-mock__note"></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <figcaption class="cs-figcaption">
+                                <span class="cs-figcaption__index">FIG. 02</span>
+                                <span class="cs-figcaption__text">[Caption placeholder: Synthesis of user interviews and
+                                    heuristic audit highlighting primary friction clusters.]</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+           05 — STRATEGY & DIRECTION
+           ================================================================== -->
+            <section id="strategy" class="cs-section" aria-labelledby="strategy-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">05</span>
+                        <h2 id="strategy-heading" class="cs-section__title">Strategy &amp; Direction</h2>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <p class="cs-lead">
+                            [Experience direction placeholder: Articulate the overarching product strategy and how
+                            research findings shaped the chosen direction.]
+                        </p>
+
+                        <!-- Product Priorities & Key Design Decisions -->
+                        <div class="cs-two-col">
+                            <div class="cs-block">
+                                <h3 class="cs-block__title">Product Priorities</h3>
+                                <ol class="cs-numbered-list">
+                                    <li>[Priority 01: Highest-impact workflow or structural goal.]</li>
+                                    <li>[Priority 02: Secondary user or platform priority.]</li>
+                                    <li>[Priority 03: Long-term scalability or maintainability priority.]</li>
+                                </ol>
+                            </div>
+
+                            <div class="cs-block">
+                                <h3 class="cs-block__title">Key Design Decisions</h3>
+                                <p class="cs-copy">
+                                    [Explain the pivotal architectural and UX trade-offs made—what you intentionally
+                                    chose to simplify, consolidate, or defer, and why.]
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- UX Principles -->
+                        <div class="cs-principles">
+                            <h3 class="cs-sublabel">User Experience Principles</h3>
+                            <ol class="cs-principles__list">
+                                <li class="cs-principle">
+                                    <span class="cs-principle__num">01</span>
+                                    <div class="cs-principle__content">
+                                        <h4 class="cs-principle__title">[Principle Name]</h4>
+                                        <p class="cs-principle__copy">[Explain how this principle guided day-to-day
+                                            interface and interaction decisions.]</p>
+                                    </div>
+                                </li>
+                                <li class="cs-principle">
+                                    <span class="cs-principle__num">02</span>
+                                    <div class="cs-principle__content">
+                                        <h4 class="cs-principle__title">[Principle Name]</h4>
+                                        <p class="cs-principle__copy">[Explain how this principle guided day-to-day
+                                            interface and interaction decisions.]</p>
+                                    </div>
+                                </li>
+                                <li class="cs-principle">
+                                    <span class="cs-principle__num">03</span>
+                                    <div class="cs-principle__content">
+                                        <h4 class="cs-principle__title">[Principle Name]</h4>
+                                        <p class="cs-principle__copy">[Explain how this principle guided day-to-day
+                                            interface and interaction decisions.]</p>
+                                    </div>
+                                </li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+           06 — DESIGN EXPLORATION
+           ================================================================== -->
+            <section id="exploration" class="cs-section" aria-labelledby="exploration-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">06</span>
+                        <h2 id="exploration-heading" class="cs-section__title">Design Exploration</h2>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <p class="cs-lead">
+                            [Exploration summary placeholder: Describe how you moved from structural flows and
+                            low-fidelity concepts through iterative prototyping.]
+                        </p>
+
+                        <!-- Alternating Editorial Row 01: User Flows & Architecture -->
+                        <div class="cs-split">
+                            <div class="cs-split__text">
+                                <span class="cs-sublabel">01 &middot; User Flows &amp; Information Architecture</span>
+                                <h3 class="cs-block__title">[Restructuring the Core Journey]</h3>
+                                <p class="cs-copy">
+                                    [Explain how you mapped the end-to-end user flow, eliminated dead ends, and
+                                    clarified entry points and state transitions before moving into UI.]
+                                </p>
+                            </div>
+
+                            <figure class="cs-figure cs-split__media">
+                                <div class="cs-media cs-media--4x3">
+                                    <!-- Replace with real user flow diagram:
+                       <img
+                         class="cs-media__img"
+                         src="./assets/images/case-study-user-flow.jpg"
+                         alt="[Descriptive alt text for user flow diagram]"
+                         loading="lazy"
+                       /> -->
+                                    <div class="cs-placeholder cs-placeholder--flow" role="img"
+                                        aria-label="[Alt text placeholder: User flow diagram illustrating key steps and decision states]">
+                                        <div class="cs-mock cs-mock--flow">
+                                            <div class="cs-mock__chrome">
+                                                <span class="cs-mock__chrome-label">USER FLOW &middot;
+                                                    ./assets/images/case-study-user-flow.jpg</span>
+                                            </div>
+                                            <div class="cs-mock__flow-stage" aria-hidden="true">
+                                                <span class="cs-mock__node">01</span>
+                                                <span class="cs-mock__connector"></span>
+                                                <span class="cs-mock__node cs-mock__node--accent">02</span>
+                                                <span class="cs-mock__connector"></span>
+                                                <span class="cs-mock__node">03</span>
+                                                <span class="cs-mock__connector"></span>
+                                                <span class="cs-mock__node">04</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <figcaption class="cs-figcaption">
+                                    <span class="cs-figcaption__index">FIG. 03</span>
+                                    <span class="cs-figcaption__text">[Caption placeholder: Revised task flow showing
+                                        simplified decision points and recovery paths.]</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+
+                        <!-- Alternating Editorial Row 02: Wireframes & Early Concepts (Reversed) -->
+                        <div class="cs-split cs-split--reversed">
+                            <div class="cs-split__text">
+                                <span class="cs-sublabel">02 &middot; Wireframes &amp; Early Concepts</span>
+                                <h3 class="cs-block__title">[Comparing Structural Directions]</h3>
+                                <p class="cs-copy">
+                                    [Walk through the early wireframe directions explored, what each layout prioritized,
+                                    and the rationale behind selecting the strongest structure.]
+                                </p>
+                            </div>
+
+                            <figure class="cs-figure cs-split__media">
+                                <div class="cs-media cs-media--4x3">
+                                    <!-- Replace with real wireframe exploration image:
+                       <img
+                         class="cs-media__img"
+                         src="./assets/images/case-study-wireframes.jpg"
+                         alt="[Descriptive alt text for low-fidelity wireframes and early concepts]"
+                         loading="lazy"
+                       /> -->
+                                    <div class="cs-placeholder cs-placeholder--wireframe" role="img"
+                                        aria-label="[Alt text placeholder: Low-fidelity wireframe concepts comparing two layout directions]">
+                                        <div class="cs-mock cs-mock--wireframe">
+                                            <div class="cs-mock__chrome">
+                                                <span class="cs-mock__chrome-label">WIREFRAMES &middot;
+                                                    ./assets/images/case-study-wireframes.jpg</span>
+                                            </div>
+                                            <div class="cs-mock__wire-grid" aria-hidden="true">
+                                                <div class="cs-mock__wire-sheet">
+                                                    <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                                    <span class="cs-mock__wire-box"></span>
+                                                    <span class="cs-mock__bar"></span>
+                                                    <span class="cs-mock__bar cs-mock__bar--short"></span>
+                                                </div>
+                                                <div class="cs-mock__wire-sheet cs-mock__wire-sheet--selected">
+                                                    <span class="cs-mock__bar cs-mock__bar--accent"></span>
+                                                    <div class="cs-mock__wire-split">
+                                                        <span class="cs-mock__wire-box"></span>
+                                                        <span class="cs-mock__wire-box"></span>
+                                                    </div>
+                                                    <span class="cs-mock__bar"></span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <figcaption class="cs-figcaption">
+                                    <span class="cs-figcaption__index">FIG. 04</span>
+                                    <span class="cs-figcaption__text">[Caption placeholder: Early low-fidelity concepts
+                                        testing layout hierarchy and information density.]</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+
+                        <!-- Alternating Editorial Row 03: Iterations & Interactive Prototypes -->
+                        <div class="cs-split">
+                            <div class="cs-split__text">
+                                <span class="cs-sublabel">03 &middot; Iterations &amp; Prototypes</span>
+                                <h3 class="cs-block__title">[Validating Through Prototyping]</h3>
+                                <p class="cs-copy">
+                                    [Explain what changed between early prototypes and refined iterations after
+                                    usability feedback, engineering reviews, or edge-case testing.]
+                                </p>
+                            </div>
+
+                            <figure class="cs-figure cs-split__media">
+                                <div class="cs-media cs-media--4x3">
+                                    <!-- Replace with real iteration/prototype image:
+                       <img
+                         class="cs-media__img"
+                         src="./assets/images/case-study-iterations.jpg"
+                         alt="[Descriptive alt text for prototype iterations and usability refinements]"
+                         loading="lazy"
+                       /> -->
+                                    <div class="cs-placeholder cs-placeholder--iteration" role="img"
+                                        aria-label="[Alt text placeholder: Progression of design iterations from V1 to V3 prototype]">
+                                        <div class="cs-mock cs-mock--iterations">
+                                            <div class="cs-mock__chrome">
+                                                <span class="cs-mock__chrome-label">PROTOTYPE ITERATIONS &middot;
+                                                    ./assets/images/case-study-iterations.jpg</span>
+                                            </div>
+                                            <div class="cs-mock__iter-row" aria-hidden="true">
+                                                <div class="cs-mock__iter-card">
+                                                    <span class="cs-mock__iter-tag">V1</span>
+                                                    <span class="cs-mock__wire-box"></span>
+                                                </div>
+                                                <div class="cs-mock__iter-card">
+                                                    <span class="cs-mock__iter-tag">V2</span>
+                                                    <span class="cs-mock__wire-box"></span>
+                                                </div>
+                                                <div class="cs-mock__iter-card cs-mock__iter-card--final">
+                                                    <span class="cs-mock__iter-tag cs-mock__iter-tag--accent">V3</span>
+                                                    <span class="cs-mock__wire-box"></span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <figcaption class="cs-figcaption">
+                                    <span class="cs-figcaption__index">FIG. 05</span>
+                                    <span class="cs-figcaption__text">[Caption placeholder: Key refinements across
+                                        prototype rounds addressing clarity, hierarchy, and edge states.]</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+           07 — FINAL SOLUTION
+           ================================================================== -->
+            <section id="solution" class="cs-section cs-section--solution" aria-labelledby="solution-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">07</span>
+                        <h2 id="solution-heading" class="cs-section__title">Final Solution</h2>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <p class="cs-lead">
+                            [Final solution introduction placeholder: Summarize how the final experience resolves the
+                            core challenge with clarity, craft, and structural consistency.]
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Full-Width Primary Solution Showcase -->
+                <div class="container container--wide cs-solution__stage">
+                    <figure class="cs-figure">
+                        <div class="cs-media cs-media--wide">
+                            <!-- Replace with primary final product screen:
+                   <img
+                     class="cs-media__img"
+                     src="./assets/images/case-study-final-01.jpg"
+                     alt="[Descriptive alt text for the primary final product screen]"
+                     loading="lazy"
+                   /> -->
+                            <div class="cs-placeholder cs-placeholder--final" role="img"
+                                aria-label="[Alt text placeholder: Full-width view of the primary final product interface]">
+                                <div class="cs-mock cs-mock--app">
+                                    <div class="cs-mock__chrome">
+                                        <span class="cs-mock__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                                        <span class="cs-mock__chrome-label">FINAL SCREEN 01 &middot;
+                                            ./assets/images/case-study-final-01.jpg</span>
+                                        <span class="cs-mock__chrome-tag">PRIMARY VIEW</span>
+                                    </div>
+                                    <div class="cs-mock__layout">
+                                        <div class="cs-mock__sidebar" aria-hidden="true">
+                                            <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                            <span class="cs-mock__bar"></span>
+                                            <span class="cs-mock__bar cs-mock__bar--accent"></span>
+                                            <span class="cs-mock__bar"></span>
+                                        </div>
+                                        <div class="cs-mock__canvas" aria-hidden="true">
+                                            <div class="cs-mock__canvas-head">
+                                                <span class="cs-mock__title-bar"></span>
+                                                <span class="cs-mock__pill"></span>
+                                            </div>
+                                            <div class="cs-mock__final-grid">
+                                                <span class="cs-mock__block cs-mock__block--tall"></span>
+                                                <div class="cs-mock__final-stack">
+                                                    <span class="cs-mock__block cs-mock__block--subtle"></span>
+                                                    <span class="cs-mock__block cs-mock__block--accent"></span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <figcaption class="cs-figcaption cs-figcaption--detailed">
+                            <span class="cs-figcaption__index">FIG. 06</span>
+                            <span class="cs-figcaption__text">
+                                <strong>[Primary Workflow Title]</strong> &mdash; [Meaningful caption explaining the
+                                interface hierarchy, key interaction improvements, and how it supports user goals.]
+                            </span>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <!-- Screen Comparison (Before / After or State Comparison) -->
+                <div class="container container--wide cs-solution__comparison">
+                    <div class="cs-comparison__header">
+                        <h3 class="cs-sublabel">Screen Comparison</h3>
+                        <p class="cs-comparison__note">
+                            [Comparison intro placeholder: Contrast the previous experience with the redesigned
+                            solution, or compare desktop and mobile views.]
+                        </p>
+                    </div>
+
+                    <div class="cs-comparison__grid">
+                        <figure class="cs-figure">
+                            <div class="cs-media cs-media--4x3">
+                                <!-- Replace with Before / Screen A image:
+                     <img
+                       class="cs-media__img"
+                       src="./assets/images/case-study-compare-before.jpg"
+                       alt="[Descriptive alt text for the previous interface or Screen A]"
+                       loading="lazy"
+                     /> -->
+                                <div class="cs-placeholder cs-placeholder--compare" role="img"
+                                    aria-label="[Alt text placeholder: Previous experience screen before redesign]">
+                                    <div class="cs-mock cs-mock--compare">
+                                        <div class="cs-mock__chrome">
+                                            <span class="cs-mock__chrome-label">BEFORE / SCREEN A</span>
+                                            <span class="cs-mock__chrome-tag">BASELINE</span>
+                                        </div>
+                                        <div class="cs-mock__compare-body" aria-hidden="true">
+                                            <span class="cs-mock__bar"></span>
+                                            <span class="cs-mock__wire-box"></span>
+                                            <span class="cs-mock__wire-box"></span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <figcaption class="cs-figcaption">
+                                <span class="cs-figcaption__index">BEFORE</span>
+                                <span class="cs-figcaption__text">[Caption placeholder: Describe the friction, visual
+                                    clutter, or structural limitation in the original screen.]</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="cs-figure">
+                            <div class="cs-media cs-media--4x3">
+                                <!-- Replace with After / Screen B image:
+                     <img
+                       class="cs-media__img"
+                       src="./assets/images/case-study-compare-after.jpg"
+                       alt="[Descriptive alt text for the redesigned interface or Screen B]"
+                       loading="lazy"
+                     /> -->
+                                <div class="cs-placeholder cs-placeholder--compare" role="img"
+                                    aria-label="[Alt text placeholder: Redesigned interface screen after iteration]">
+                                    <div class="cs-mock cs-mock--compare cs-mock--compare-after">
+                                        <div class="cs-mock__chrome">
+                                            <span class="cs-mock__chrome-label">AFTER / SCREEN B</span>
+                                            <span class="cs-mock__chrome-tag cs-mock__chrome-tag--accent">FINAL</span>
+                                        </div>
+                                        <div class="cs-mock__compare-body" aria-hidden="true">
+                                            <span class="cs-mock__bar cs-mock__bar--accent"></span>
+                                            <span class="cs-mock__block cs-mock__block--tall"></span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <figcaption class="cs-figcaption">
+                                <span class="cs-figcaption__index">AFTER</span>
+                                <span class="cs-figcaption__text">[Caption placeholder: Highlight the clearer hierarchy,
+                                    simplified controls, and consistent spacing achieved.]</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+
+                <!-- Secondary Detail Screens -->
+                <div class="container cs-solution__details">
+                    <div class="cs-split cs-split--reversed">
+                        <div class="cs-split__text">
+                            <span class="cs-sublabel">Key Detail &middot; Interaction &amp; Edge States</span>
+                            <h3 class="cs-block__title">[Focused Feature or Responsive State]</h3>
+                            <p class="cs-copy">
+                                [Detail how subtle interaction design, empty/loading/error states, or responsive layout
+                                adaptation strengthened the overall user experience.]
+                            </p>
+                        </div>
+
+                        <figure class="cs-figure cs-split__media">
+                            <div class="cs-media cs-media--4x3">
+                                <!-- Replace with detail screen image:
+                     <img
+                       class="cs-media__img"
+                       src="./assets/images/case-study-final-02.jpg"
+                       alt="[Descriptive alt text for secondary final screen or mobile view]"
+                       loading="lazy"
+                     /> -->
+                                <div class="cs-placeholder cs-placeholder--detail" role="img"
+                                    aria-label="[Alt text placeholder: Detailed product screen showing responsive states]">
+                                    <div class="cs-mock cs-mock--compare">
+                                        <div class="cs-mock__chrome">
+                                            <span class="cs-mock__chrome-label">FINAL SCREEN 02 &middot;
+                                                ./assets/images/case-study-final-02.jpg</span>
+                                        </div>
+                                        <div class="cs-mock__compare-body" aria-hidden="true">
+                                            <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                            <span class="cs-mock__block cs-mock__block--subtle"></span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <figcaption class="cs-figcaption">
+                                <span class="cs-figcaption__index">FIG. 07</span>
+                                <span class="cs-figcaption__text">[Caption placeholder: Focused breakdown of responsive
+                                    behavior and component feedback states.]</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+           08 — DESIGN SYSTEM CONTRIBUTION (OPTIONAL SECTION)
+           For projects where Design Systems work does not apply, add the
+           "hidden" attribute to this <section> element or remove this block
+           and its corresponding link in the .cs-toc navigation above.
+           ================================================================== -->
+            <section id="design-system-contribution" class="cs-section cs-section--system"
+                aria-labelledby="system-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">08</span>
+                        <h2 id="system-heading" class="cs-section__title">Design System Contribution</h2>
+                        <p class="cs-section__note">Include when applicable to the project.</p>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <p class="cs-lead">
+                            [Design System contribution summary placeholder: Explain how this project leveraged,
+                            strengthened, or contributed back to the shared Design System.]
+                        </p>
+
+                        <div class="cs-system-grid">
+                            <div class="cs-system-card">
+                                <span class="cs-system-card__index">01</span>
+                                <h3 class="cs-system-card__title">Component Reuse</h3>
+                                <p class="cs-system-card__copy">
+                                    [Describe which existing primitives and patterns were adopted directly to preserve
+                                    consistency and accelerate delivery.]
+                                </p>
+                            </div>
+
+                            <div class="cs-system-card">
+                                <span class="cs-system-card__index">02</span>
+                                <h3 class="cs-system-card__title">Design Tokens</h3>
+                                <p class="cs-system-card__copy">
+                                    [Describe color, typography, spacing, or semantic token usage and any token updates
+                                    introduced.]
+                                </p>
+                            </div>
+
+                            <div class="cs-system-card">
+                                <span class="cs-system-card__index">03</span>
+                                <h3 class="cs-system-card__title">New Components</h3>
+                                <p class="cs-system-card__copy">
+                                    [Explain newly abstracted components, their variants, states, and accessibility
+                                    requirements.]
+                                </p>
+                            </div>
+
+                            <div class="cs-system-card">
+                                <span class="cs-system-card__index">04</span>
+                                <h3 class="cs-system-card__title">UI Consistency</h3>
+                                <p class="cs-system-card__copy">
+                                    [Explain how fragmented patterns were unified into coherent layouts across screens
+                                    or platforms.]
+                                </p>
+                            </div>
+
+                            <div class="cs-system-card">
+                                <span class="cs-system-card__index">05</span>
+                                <h3 class="cs-system-card__title">Documentation</h3>
+                                <p class="cs-system-card__copy">
+                                    [Describe usage specs, do/don&rsquo;t rules, and behavioral documentation authored
+                                    for other designers and engineers.]
+                                </p>
+                            </div>
+
+                            <div class="cs-system-card">
+                                <span class="cs-system-card__index">06</span>
+                                <h3 class="cs-system-card__title">Developer Collaboration</h3>
+                                <p class="cs-system-card__copy">
+                                    [Detail handoff practices, shared naming conventions, implementation reviews, and
+                                    design QA with engineering.]
+                                </p>
+                            </div>
+                        </div>
+
+                        <figure class="cs-figure">
+                            <div class="cs-media cs-media--landscape">
+                                <!-- Replace with Design System spec or component sheet image:
+                     <img
+                       class="cs-media__img"
+                       src="./assets/images/case-study-design-system.jpg"
+                       alt="[Descriptive alt text for contributed components and design tokens]"
+                       loading="lazy"
+                     /> -->
+                                <div class="cs-placeholder cs-placeholder--system" role="img"
+                                    aria-label="[Alt text placeholder: Component specification sheet showing tokens and states]">
+                                    <div class="cs-mock cs-mock--system">
+                                        <div class="cs-mock__chrome">
+                                            <span class="cs-mock__chrome-label">DESIGN SYSTEM ARTIFACT &middot;
+                                                ./assets/images/case-study-design-system.jpg</span>
+                                            <span class="cs-mock__chrome-tag">SPECIFICATION</span>
+                                        </div>
+                                        <div class="cs-mock__system-grid" aria-hidden="true">
+                                            <div class="cs-mock__system-cell">
+                                                <span class="cs-mock__bar cs-mock__bar--accent"></span>
+                                                <div class="cs-mock__swatch-row">
+                                                    <i class="is-ink"></i><i class="is-accent"></i><i
+                                                        class="is-mid"></i>
+                                                </div>
+                                            </div>
+                                            <div class="cs-mock__system-cell">
+                                                <span class="cs-mock__bar cs-mock__bar--ink"></span>
+                                                <div class="cs-mock__btn-row">
+                                                    <span class="cs-mock__pill"></span>
+                                                    <span class="cs-mock__pill cs-mock__pill--outline"></span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <figcaption class="cs-figcaption">
+                                <span class="cs-figcaption__index">FIG. 08</span>
+                                <span class="cs-figcaption__text">[Caption placeholder: Contributed component states,
+                                    semantic tokens, and handoff documentation.]</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+           09 — OUTCOMES & LEARNINGS
+           ================================================================== -->
+            <section id="outcomes" class="cs-section" aria-labelledby="outcomes-heading">
+                <div class="container cs-section__grid">
+                    <div class="cs-section__aside">
+                        <span class="cs-section__index">09</span>
+                        <h2 id="outcomes-heading" class="cs-section__title">Outcomes &amp; Learnings</h2>
+                    </div>
+
+                    <div class="cs-section__body">
+                        <p class="cs-lead">
+                            [Project results summary placeholder: Share verified qualitative and quantitative outcomes
+                            after release, or describe launch status transparently.]
+                        </p>
+
+                        <!-- Measurable Outcomes (Editable Placeholders — Remove unused items or hide block if qualitative only) -->
+                        <div class="cs-outcomes-metrics">
+                            <h3 class="cs-sublabel">Measurable Outcomes</h3>
+                            <dl class="cs-metrics-grid">
+                                <div class="cs-metric">
+                                    <dt class="cs-metric__label">[Outcome Metric Label 01]</dt>
+                                    <dd class="cs-metric__value">[Metric Value]</dd>
+                                    <dd class="cs-metric__context">[Brief factual context and timeframe for this
+                                        verified result.]</dd>
+                                </div>
+                                <div class="cs-metric">
+                                    <dt class="cs-metric__label">[Outcome Metric Label 02]</dt>
+                                    <dd class="cs-metric__value">[Metric Value]</dd>
+                                    <dd class="cs-metric__context">[Brief factual context and timeframe for this
+                                        verified result.]</dd>
+                                </div>
+                                <div class="cs-metric">
+                                    <dt class="cs-metric__label">[Outcome Metric Label 03]</dt>
+                                    <dd class="cs-metric__value">[Metric Value]</dd>
+                                    <dd class="cs-metric__context">[Brief factual context and timeframe for this
+                                        verified result.]</dd>
+                                </div>
+                            </dl>
+                        </div>
+
+                        <!-- Real Results, Lessons Learned & Future Opportunities -->
+                        <div class="cs-reflection-grid">
+                            <div class="cs-block">
+                                <h3 class="cs-block__title">Lessons Learned</h3>
+                                <ul class="cs-list">
+                                    <li>[Lesson 01: What worked particularly well in research, alignment, or systems
+                                        thinking.]</li>
+                                    <li>[Lesson 02: What you would approach differently given the same constraints
+                                        again.]</li>
+                                </ul>
+                            </div>
+
+                            <div class="cs-block">
+                                <h3 class="cs-block__title">Future Opportunities</h3>
+                                <ul class="cs-list">
+                                    <li>[Opportunity 01: Next logical product improvement or post-launch iteration.]
+                                    </li>
+                                    <li>[Opportunity 02: Ongoing Design System or accessibility expansion.]</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================================
+           10 — NEXT PROJECT NAVIGATION
+           ================================================================== -->
+            <nav id="next-project" class="cs-pager" aria-label="Case study pagination">
+                <div class="container cs-pager__container">
+                    <div class="cs-pager__top">
+                        <span class="eyebrow cs-eyebrow">CONTINUE READING</span>
+                        <a class="link cs-pager__all" href="./index.html#work">
+                            <span aria-hidden="true">&#8592;</span>
+                            <span>Back to All Projects</span>
+                        </a>
+                    </div>
+
+                    <!-- Update href paths when duplicating this template for additional case studies -->
+                    <div class="cs-pager__grid">
+                        <a class="cs-pager__card cs-pager__card--prev" href="./case-study-previous.html">
+                            <span class="cs-pager__direction">
+                                <span class="cs-pager__arrow" aria-hidden="true">&#8592;</span>
+                                <span>Previous Project</span>
+                            </span>
+                            <span class="cs-pager__name">[Previous Project Name]</span>
+                            <span class="cs-pager__meta">[Project Category] &middot; [Year]</span>
+                        </a>
+
+                        <a class="cs-pager__card cs-pager__card--next" href="./case-study-next.html">
+                            <span class="cs-pager__direction">
+                                <span>Next Project</span>
+                                <span class="cs-pager__arrow" aria-hidden="true">&#8594;</span>
+                            </span>
+                            <span class="cs-pager__name">[Next Project Name]</span>
+                            <span class="cs-pager__meta">[Project Category] &middot; [Year]</span>
+                        </a>
+                    </div>
+                </div>
+            </nav>
+        </article>
+    </main>
+
+    <!-- Minimal Global Footer -->
+    <footer id="site-footer" class="cs-footer">
+        <div class="container cs-footer__inner">
+            <div class="cs-footer__identity">
+                <p class="cs-footer__name">[Your Name]</p>
+                <p class="cs-footer__role">Product Designer &amp; Design Systems Specialist</p>
+            </div>
+
+            <div class="cs-footer__actions">
+                <a class="cs-footer__link" href="./index.html#work">All Projects</a>
+                <a class="cs-footer__link" href="./index.html#contact">Contact</a>
+                <a class="cs-footer__top" href="#site-header" data-back-to-top>
+                    <span>Back to Top</span>
+                    <span class="cs-footer__top-arrow" aria-hidden="true">&#8593;</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,460 @@
+/* ==========================================================================
+   SECTION 02 — HERO SECTION
+   Scope: Editorial headline stage, positioning copy, primary/secondary CTAs,
+          and modular Design Systems specimen composition.
+   ========================================================================== */
+
+.hero {
+    padding-top: clamp(3.5rem, 7vw, 6.5rem);
+    padding-bottom: clamp(4rem, 8vw, 7rem);
+    border-bottom: 1px solid var(--color-border);
+    overflow-x: clip;
+}
+
+.hero__container {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+/* --------------------------------------------------------------------------
+   Editorial Headline Stage
+   -------------------------------------------------------------------------- */
+.hero__header {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(1.25rem, 2.5vw, 2rem);
+}
+
+.hero__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-3);
+    max-width: 100%;
+    line-height: var(--leading-snug);
+}
+
+.hero__eyebrow::before {
+    content: "";
+    width: 1.5rem;
+    height: 1px;
+    background-color: var(--color-accent);
+    flex-shrink: 0;
+}
+
+.hero__title {
+    font-family: var(--font-display);
+    font-size: clamp(2.5rem, 6.4vw, 5.75rem);
+    font-weight: var(--weight-medium);
+    line-height: 1.03;
+    letter-spacing: var(--tracking-tight);
+    color: var(--color-text-primary);
+    text-wrap: normal;
+}
+
+.hero__title-line {
+    display: block;
+}
+
+.hero__title-line--secondary {
+    color: var(--color-text-primary);
+}
+
+.hero__punctuation {
+    color: var(--color-text-primary);
+}
+
+.hero__punctuation--accent {
+    color: var(--color-accent);
+}
+
+/* --------------------------------------------------------------------------
+   Asymmetric Editorial Lower Grid
+   -------------------------------------------------------------------------- */
+.hero__body {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    gap: clamp(2.5rem, 5vw, 5rem);
+    align-items: start;
+    padding-top: clamp(2rem, 4vw, 3.25rem);
+    border-top: 1px solid var(--color-border);
+}
+
+.hero__intro {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-8);
+    min-width: 0;
+}
+
+.hero__description {
+    font-size: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
+    line-height: var(--leading-normal);
+    color: var(--color-text-secondary);
+    max-width: 46ch;
+}
+
+.hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-3);
+}
+
+.hero__cta {
+    min-height: 3rem;
+    padding-inline: var(--space-6);
+}
+
+.hero__note {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding-top: var(--space-4);
+    border-top: 1px solid var(--color-border);
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+    max-width: 100%;
+}
+
+.hero__note-marker {
+    width: 0.375rem;
+    height: 0.375rem;
+    border-radius: var(--radius-pill);
+    background-color: var(--color-accent);
+    flex-shrink: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Design Systems Specimen Composition
+   -------------------------------------------------------------------------- */
+.hero__specimen {
+    border: 1px solid var(--color-border);
+    background-color: var(--color-bg-primary);
+    min-width: 0;
+    user-select: none;
+}
+
+.hero__specimen-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+    padding: var(--space-3) var(--space-4);
+    background-color: var(--color-bg-secondary);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.hero__specimen-meta {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    font-weight: var(--weight-medium);
+    line-height: var(--leading-none);
+    letter-spacing: var(--tracking-wider);
+    color: var(--color-text-secondary);
+}
+
+.hero__specimen-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1px;
+    background-color: var(--color-border);
+}
+
+.hero__cell {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: var(--space-5);
+    min-width: 0;
+    min-height: 10.5rem;
+    padding: var(--space-4);
+    background-color: var(--color-bg-primary);
+}
+
+.hero__cell-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2);
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    line-height: var(--leading-none);
+    letter-spacing: var(--tracking-wide);
+}
+
+.hero__cell-index {
+    color: var(--color-accent);
+    font-weight: var(--weight-medium);
+}
+
+.hero__cell-label {
+    color: var(--color-text-muted);
+}
+
+/* Cell 01 — Typography Specimen */
+.hero__type-stage {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    padding-bottom: var(--space-2);
+}
+
+.hero__type-glyph {
+    font-family: var(--font-display);
+    font-size: clamp(2.5rem, 3.6vw, 3.25rem);
+    font-weight: var(--weight-medium);
+    line-height: 0.9;
+    letter-spacing: var(--tracking-tight);
+    color: var(--color-text-primary);
+}
+
+.hero__type-baseline {
+    flex: 1;
+    height: 1px;
+    margin-left: var(--space-3);
+    margin-bottom: 0.2rem;
+    border-bottom: 1px dashed var(--color-border-strong);
+    opacity: 0.35;
+}
+
+.hero__cell-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2);
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    line-height: var(--leading-none);
+    color: var(--color-text-muted);
+}
+
+/* Cell 02 — Color Tokens */
+.hero__swatches {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-2);
+}
+
+.hero__swatch {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    min-width: 0;
+}
+
+.hero__swatch-chip {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 0.85;
+    border-radius: var(--radius-xs);
+    border: 1px solid var(--color-border);
+}
+
+.hero__swatch-chip--ink {
+    background-color: var(--color-bg-inverse);
+    border-color: var(--color-bg-inverse);
+}
+
+.hero__swatch-chip--accent {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+}
+
+.hero__swatch-chip--surface {
+    background-color: var(--color-bg-secondary);
+}
+
+.hero__swatch-name {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    line-height: var(--leading-none);
+    color: var(--color-text-secondary);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* Cell 03 — Spacing Scale */
+.hero__scale-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+.hero__scale-row {
+    display: grid;
+    grid-template-columns: 1.5rem minmax(0, 1fr);
+    align-items: center;
+    gap: var(--space-3);
+}
+
+.hero__scale-value {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    line-height: var(--leading-none);
+    color: var(--color-text-muted);
+}
+
+.hero__scale-bar {
+    display: block;
+    height: 0.5rem;
+    background-color: var(--color-bg-secondary);
+    border: 1px solid var(--color-border);
+}
+
+.hero__scale-bar--1 {
+    width: 18%;
+}
+
+.hero__scale-bar--2 {
+    width: 36%;
+}
+
+.hero__scale-bar--3 {
+    width: 64%;
+}
+
+.hero__scale-bar--4 {
+    width: 100%;
+    background-color: var(--color-accent-subtle);
+    border-color: var(--color-accent);
+}
+
+/* Cell 04 — Component Primitives */
+.hero__primitives-stack {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+}
+
+.hero__primitive-row {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+}
+
+.hero__primitive-row--split {
+    justify-content: space-between;
+    gap: var(--space-3);
+}
+
+.hero__mock-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 1.875rem;
+    padding-inline: var(--space-3);
+    border-radius: var(--radius-xs);
+    font-family: var(--font-sans);
+    font-size: var(--text-xs);
+    font-weight: var(--weight-medium);
+    line-height: var(--leading-none);
+}
+
+.hero__mock-btn--solid {
+    background-color: var(--color-bg-inverse);
+    color: var(--color-text-inverse);
+}
+
+.hero__mock-btn--focus {
+    border: 1px solid var(--color-border-strong);
+    color: var(--color-text-primary);
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+}
+
+.hero__mock-field {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    height: 1.875rem;
+    padding-inline: var(--space-2);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xs);
+    background-color: var(--color-bg-secondary);
+}
+
+.hero__mock-field-line {
+    width: 58%;
+    height: 2px;
+    background-color: var(--color-text-muted);
+    opacity: 0.5;
+}
+
+.hero__mock-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: 2.25rem;
+    height: 1.25rem;
+    padding: 2px;
+    border-radius: var(--radius-pill);
+    background-color: var(--color-accent);
+    flex-shrink: 0;
+}
+
+.hero__mock-toggle-thumb {
+    width: 0.875rem;
+    height: 0.875rem;
+    border-radius: var(--radius-pill);
+    background-color: var(--color-bg-primary);
+}
+
+/* --------------------------------------------------------------------------
+   Responsive Behavior
+   -------------------------------------------------------------------------- */
+@media (max-width: 960px) {
+    .hero__body {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-10);
+    }
+
+    .hero__description {
+        max-width: 56ch;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero {
+        padding-top: var(--space-10);
+        padding-bottom: var(--space-12);
+    }
+
+    .hero__eyebrow::before {
+        width: 1rem;
+    }
+
+    .hero__title {
+        font-size: clamp(2.25rem, 10vw, 3rem);
+        line-height: 1.06;
+    }
+
+    .hero__intro {
+        gap: var(--space-6);
+    }
+
+    .hero__specimen-bar {
+        flex-wrap: wrap;
+        gap: var(--space-2);
+    }
+
+    .hero__specimen-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .hero__cell {
+        min-height: 8.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero__actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero__cta {
+        width: 100%;
+    }
+}
